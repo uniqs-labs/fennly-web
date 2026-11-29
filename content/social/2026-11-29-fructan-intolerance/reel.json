@@ -1,0 +1,27 @@
+{
+  "music": "05-lofi-rhodes-abend.mp3",
+  "seconds": 18.5,
+  "slides": 7,
+  "tempo": 1,
+  "lufs": -14.1,
+  "truePeak": -1.9,
+  "bytes": 2974006,
+  "hook": "Bread and onions both bloat you?",
+  "hookQuelle": "slides.json",
+  "hookSeconds": 1.5,
+  "broll": "abend-check/03.mp4",
+  "szene": "abend-check",
+  "ki_inhalt": true,
+  "hookBox": {
+    "x1": 251,
+    "x2": 827,
+    "y1": 545,
+    "y2": 704
+  },
+  "hookCheck": {
+    "frame0": 48.9,
+    "frame30": 49.8,
+    "frame44": 47.3,
+    "frame45": 6.3
+  }
+}
