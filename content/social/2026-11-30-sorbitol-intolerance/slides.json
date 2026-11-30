@@ -1,0 +1,54 @@
+{
+  "lang": "en",
+  "translationKey": "sorbitol-intolerance",
+  "hook": "Sugar-free gum can upset your gut.",
+  "slides": [
+    {
+      "kind": "hook",
+      "kicker": "Sorbitol intolerance",
+      "main": "Bloated after sugar-free gum? 4 sorbitol facts most people miss.",
+      "sub": "Where sorbitol hides, how much matters and how to find your limit."
+    },
+    {
+      "kind": "learning",
+      "kicker": "Where it hides",
+      "main": "Sorbitol (E420) is in sugar-free sweets, gum and drinks.",
+      "sub": "It is also natural in fruit such as apples, cherries, peaches and plums."
+    },
+    {
+      "kind": "learning",
+      "kicker": "The dose counts",
+      "main": "Polyols can cause gas, discomfort and diarrhea, depending on the dose.",
+      "sub": "In small 1980s studies, 10 g in water caused symptoms in about a third to half of healthy adults."
+    },
+    {
+      "kind": "learning",
+      "kicker": "Tests are unclear",
+      "main": "European experts found too little evidence to recommend sorbitol breath tests.",
+      "sub": "Not fully absorbing sorbitol does not always mean symptoms."
+    },
+    {
+      "kind": "learning",
+      "kicker": "Find your limit",
+      "main": "Cut back for a short time, then reintroduce sorbitol step by step.",
+      "sub": "Monash suggests apricots or cherries in increasing amounts, ideally with a dietitian."
+    },
+    {
+      "kind": "warning",
+      "kicker": "See a doctor first",
+      "main": "Get checked before changing your diet if you have:",
+      "items": [
+        "Blood in your stool or black stools",
+        "Weight loss you cannot explain",
+        "Symptoms that wake you up at night",
+        "Severe or worsening pain"
+      ]
+    },
+    {
+      "kind": "cta",
+      "kicker": "Save this",
+      "main": "Full guide with 19 sources: link in bio",
+      "cta": "Find your likely triggers with Fennly."
+    }
+  ]
+}

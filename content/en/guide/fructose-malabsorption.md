@@ -93,7 +93,7 @@ These lists help you spot likely suspects. They are not a list of forbidden food
 | Fruit | Apples, apple juice, pears, mangoes, cherries, figs, nashi pears, watermelon, dried fruit [8] | Cantaloupe, kiwifruit, mandarin, orange, pineapple, blueberries [8] |
 | Sweeteners and sweets | Honey, high fructose corn syrup, sugar-free confectionery [8] | Table sugar, maple syrup, rice malt syrup, dark chocolate [8] |
 
-Watch out for **sorbitol** as well. Like fructose, this sugar alcohol is only partly absorbed [1]. It is common in sugar-free products, and Monash notes that apples and pears contain both fructose and sorbitol [8]. Monash advises reading labels, especially on artificially sweetened drinks and confectionery, and talking to a dietitian before starting a FODMAP diet [8].
+Watch out for **sorbitol** as well. Like fructose, this sugar alcohol is only partly absorbed [1]. It is common in sugar-free products, and Monash notes that apples and pears contain both fructose and sorbitol [8]. Monash advises reading labels, especially on artificially sweetened drinks and confectionery, and talking to a dietitian before starting a FODMAP diet [8]. More on this is in our guide to [sorbitol intolerance](/en/guides/sorbitol-intolerance/).
 
 Monash University measured FODMAP content in its lab and rates foods with a traffic light system in its app [8]. For all FODMAP groups at a glance, see our [FODMAP food list](/en/guides/fodmap-list/).
 

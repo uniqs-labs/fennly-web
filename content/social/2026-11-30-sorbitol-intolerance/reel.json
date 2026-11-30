@@ -1,0 +1,27 @@
+{
+  "music": "06-cineastisch-aufbau.mp3",
+  "seconds": 18.5,
+  "slides": 7,
+  "tempo": 0.9916,
+  "lufs": -14,
+  "truePeak": -2.7,
+  "bytes": 3020504,
+  "hook": "Sugar-free gum can upset your gut.",
+  "hookQuelle": "slides.json",
+  "hookSeconds": 1.5,
+  "broll": "verdaechtige/03.mp4",
+  "szene": "verdaechtige",
+  "ki_inhalt": true,
+  "hookBox": {
+    "x1": 219,
+    "x2": 852,
+    "y1": 545,
+    "y2": 707
+  },
+  "hookCheck": {
+    "frame0": 50,
+    "frame30": 52.9,
+    "frame44": 52.4,
+    "frame45": 6.3
+  }
+}

@@ -101,7 +101,7 @@ Fruchtzucker steckt in Obst, Fruchtsaft und Honig und wird vielen Lebensmitteln 
 
 ### Sorbit und andere Zuckeralkohole
 
-Zuckeralkohole wie Sorbit, Mannit und Xylit stecken in zuckerfreien Süßigkeiten und Kaugummis und können bei manchen Menschen Durchfall auslösen [5]. Sie gelangen unverändert in den Dickdarm und können in größeren Mengen Durchfall verursachen, etwa aus Diätgetränken oder Kaugummi [7]. Die Wirkung ist so bekannt, dass sie auf dem Etikett steht: Lebensmittel mit mehr als 10 Prozent zugesetzten Polyolen müssen in der EU einen Hinweis tragen, dass übermäßiger Verzehr abführend wirken kann [15]. NICE rät Menschen mit Reizdarm und Durchfall, Sorbit zu meiden [10].
+Zuckeralkohole wie Sorbit, Mannit und Xylit stecken in zuckerfreien Süßigkeiten und Kaugummis und können bei manchen Menschen Durchfall auslösen [5]. Sie gelangen unverändert in den Dickdarm und können in größeren Mengen Durchfall verursachen, etwa aus Diätgetränken oder Kaugummi [7]. Die Wirkung ist so bekannt, dass sie auf dem Etikett steht: Lebensmittel mit mehr als 10 Prozent zugesetzten Polyolen müssen in der EU einen Hinweis tragen, dass übermäßiger Verzehr abführend wirken kann [15]. NICE rät Menschen mit Reizdarm und Durchfall, Sorbit zu meiden [10]. Wo Sorbit überall steckt und wie du deine Grenze findest, steht im Ratgeber zur [Sorbitunverträglichkeit](/de/ratgeber/sorbitunvertraeglichkeit/).
 
 ## Kaffee, Alkohol, Fett und scharfes Essen
 

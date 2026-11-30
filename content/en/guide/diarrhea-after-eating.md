@@ -99,7 +99,7 @@ Fruit sugar is found in fruit, fruit juice and honey and is added to many foods 
 
 ### Sorbitol and other sugar alcohols
 
-Sugar alcohols such as sorbitol, mannitol and xylitol are used in sugar-free sweets and chewing gum and may cause diarrhea in some people [2]. They pass into the large intestine unchanged and can cause diarrhea if taken in large quantities, for example in diet drinks or gum [4]. The effect is known well enough to be on labels: in the EU and the UK, foods with more than 10% added polyols must say that excessive consumption may produce laxative effects [14]. In the US, the label must carry a laxative warning if a food could lead to a daily intake of 50 g of sorbitol [13]. NICE advises people with IBS and diarrhea to avoid sorbitol [7].
+Sugar alcohols such as sorbitol, mannitol and xylitol are used in sugar-free sweets and chewing gum and may cause diarrhea in some people [2]. They pass into the large intestine unchanged and can cause diarrhea if taken in large quantities, for example in diet drinks or gum [4]. The effect is known well enough to be on labels: in the EU and the UK, foods with more than 10% added polyols must say that excessive consumption may produce laxative effects [14]. In the US, the label must carry a laxative warning if a food could lead to a daily intake of 50 g of sorbitol [13]. NICE advises people with IBS and diarrhea to avoid sorbitol [7]. Where sorbitol hides and how to find your own limit is covered in our guide to [sorbitol intolerance](/en/guides/sorbitol-intolerance/).
 
 ## Coffee, alcohol, fat and spicy food
 

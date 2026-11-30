@@ -98,7 +98,7 @@ Die folgenden Listen helfen dir, Verdächtige zu erkennen. Sie sind keine Verbot
 | Süßes | Honig, fruktosereicher Maissirup, zuckerfreie Süßigkeiten [9] | Haushaltszucker, Ahornsirup, Reissirup, Zartbitterschokolade [9] |
 | Getränke und Weiteres | Obstsäfte, Nektare, Limonaden, Fruchtsaftgetränke, Eistee, Dicksäfte wie Agavendicksaft, Kompott, Marmelade, Obstkonserven, Müsli mit Trockenobst, Müsliriegel, Fruchtjoghurt [2] | Gemüse: der Fruktosegehalt ist meist niedrig [2]; andere FODMAPs wie Fruktane in Zwiebel und Knoblauch können trotzdem Beschwerden machen [9] |
 
-Achte zusätzlich auf **Sorbit** (E 420). Dieser Zuckeralkohol hemmt die Aufnahme von Fruktose im Dünndarm und kann die Beschwerden verstärken [2]. Sorbit steckt in zuckerfreien und zuckerreduzierten Produkten wie Kaugummis, Bonbons und Getränken, aber auch von Natur aus in Birnen, Zwetschgen und Trockenobst [2]. Äpfel und Birnen enthalten laut Monash sowohl Fruktose als auch Sorbit [9].
+Achte zusätzlich auf **Sorbit** (E 420). Dieser Zuckeralkohol hemmt die Aufnahme von Fruktose im Dünndarm und kann die Beschwerden verstärken [2]. Sorbit steckt in zuckerfreien und zuckerreduzierten Produkten wie Kaugummis, Bonbons und Getränken, aber auch von Natur aus in Birnen, Zwetschgen und Trockenobst [2]. Äpfel und Birnen enthalten laut Monash sowohl Fruktose als auch Sorbit [9]. Mehr dazu steht im Ratgeber zur [Sorbitunverträglichkeit](/de/ratgeber/sorbitunvertraeglichkeit/).
 
 Die Monash University hat die FODMAP-Gehalte im Labor gemessen und bewertet Lebensmittel in ihrer App nach einem Ampelsystem [9]. Eine ausführliche Übersicht über alle FODMAP-Gruppen findest du in unserer [FODMAP-Liste](/de/ratgeber/fodmap-liste/).
 
