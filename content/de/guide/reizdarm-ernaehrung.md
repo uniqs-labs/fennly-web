@@ -64,7 +64,7 @@ Die britische Leitlinie NICE und die BDA empfehlen als ersten Schritt allgemeine
 | Regelmäßig essen | Mahlzeiten nicht auslassen, keine langen Pausen, dir Zeit zum Essen nehmen [1] |
 | Kleinere Portionen | Kleinere Mahlzeiten können die Beschwerden lindern [3] |
 | Genug trinken | Mindestens 8 Tassen am Tag, vor allem Wasser oder koffeinfreie Getränke wie Kräutertee [1] |
-| Koffein begrenzen | Höchstens 3 Tassen Tee oder Kaffee am Tag [1] |
+| Koffein begrenzen | Höchstens 3 Tassen Tee oder Kaffee am Tag [1]; mehr dazu unter [Kaffee nicht vertragen](/de/ratgeber/kaffee-unvertraeglichkeit/) |
 | Alkohol und Kohlensäure reduzieren | Die BDA nennt höchstens zwei Einheiten Alkohol am Tag und mindestens zwei alkoholfreie Tage pro Woche [1] [3] |
 | Weniger fettreiches Essen | Zum Beispiel Frittiertes, Fast Food, Fertiggerichte, Sahnesoßen, Chips, Kuchen und Kekse [3] |
 | Obst begrenzen | Höchstens 3 Portionen frisches Obst am Tag, eine Portion sind etwa 80 Gramm [1] |

@@ -66,7 +66,7 @@ The UK guideline from NICE and the BDA guideline put general healthy eating advi
 | Eat regularly | Don't skip meals or leave long gaps, and take time to eat [1] |
 | Smaller meals | Smaller meal sizes may ease symptoms [3] |
 | Drink enough | At least 8 cups of fluid a day, especially water or non-caffeinated drinks such as herbal tea [1] |
-| Limit caffeine | No more than 3 cups of tea or coffee a day [1] |
+| Limit caffeine | No more than 3 cups of tea or coffee a day [1]; see [coffee and your stomach](/en/guides/coffee-upset-stomach/) |
 | Cut down on alcohol and fizzy drinks | The BDA suggests no more than 2 units of alcohol a day and at least 2 alcohol-free days a week [1] [3] |
 | Less fatty, spicy and processed food | The NHS advises against eating lots of fatty, spicy or processed foods [9] |
 | Limit fruit | No more than 3 portions of fresh fruit a day; a portion is about 80 g [1] |

@@ -105,7 +105,7 @@ Zuckeralkohole wie Sorbit, Mannit und Xylit stecken in zuckerfreien Süßigkeite
 
 ## Kaffee, Alkohol, Fett und scharfes Essen
 
-Die BSG zählt Koffein (in Kaffee, Cola und Energydrinks), zu viel Alkohol und Süßstoffe wie Sorbit zu den Ernährungsursachen für chronischen Durchfall, nach denen Ärztinnen und Ärzte fragen sollten [7]. In der Kaffeestudie von oben regte koffeinhaltiger Kaffee den Dickdarm etwa so stark an wie eine Mahlzeit und 60 Prozent stärker als Wasser [13]. Das waren 12 gesunde Freiwillige: Die Studie erklärt einen Mechanismus, sie sagt aber nicht voraus, wie du reagierst.
+Die BSG zählt Koffein (in Kaffee, Cola und Energydrinks), zu viel Alkohol und Süßstoffe wie Sorbit zu den Ernährungsursachen für chronischen Durchfall, nach denen Ärztinnen und Ärzte fragen sollten [7]. In der Kaffeestudie von oben regte koffeinhaltiger Kaffee den Dickdarm etwa so stark an wie eine Mahlzeit und 60 Prozent stärker als Wasser [13]. Das waren 12 gesunde Freiwillige: Die Studie erklärt einen Mechanismus, sie sagt aber nicht voraus, wie du reagierst. Wie du prüfst, ob Kaffee dein Auslöser ist, steht in unserem Ratgeber [Kaffee nicht vertragen](/de/ratgeber/kaffee-unvertraeglichkeit/).
 
 Beim Reizdarm rät NICE, Tee und Kaffee auf 3 Tassen am Tag zu begrenzen und weniger Alkohol und kohlensäurehaltige Getränke zu trinken [10]. Während einer Durchfallepisode können Kaffee, Fruchtsäfte, Limonaden, Alkohol und fettige Speisen den Darm zusätzlich reizen [2]. Das heißt nicht, dass diese Lebensmittel für immer tabu sind. Sie sind Verdächtige, die du einzeln prüfen kannst.
 

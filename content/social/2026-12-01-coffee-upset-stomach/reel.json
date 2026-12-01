@@ -1,0 +1,27 @@
+{
+  "music": "07-deep-house-ruhig.mp3",
+  "seconds": 18.5,
+  "slides": 7,
+  "tempo": 1,
+  "lufs": -14.1,
+  "truePeak": -1.9,
+  "bytes": 3049616,
+  "hook": "Decaf can still get your gut moving.",
+  "hookQuelle": "slides.json",
+  "hookSeconds": 1.5,
+  "broll": "restaurant/02.mp4",
+  "szene": "restaurant",
+  "ki_inhalt": true,
+  "hookBox": {
+    "x1": 243,
+    "x2": 835,
+    "y1": 545,
+    "y2": 707
+  },
+  "hookCheck": {
+    "frame0": 53.2,
+    "frame30": 54.4,
+    "frame44": 53.5,
+    "frame45": 6.3
+  }
+}

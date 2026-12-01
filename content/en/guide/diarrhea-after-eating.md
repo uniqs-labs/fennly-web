@@ -103,7 +103,7 @@ Sugar alcohols such as sorbitol, mannitol and xylitol are used in sugar-free swe
 
 ## Coffee, alcohol, fat and spicy food
 
-The BSG lists caffeine (in coffee, cola and energy drinks), excess alcohol and artificial sweeteners among the dietary causes of chronic diarrhea that doctors should ask about [4]. In the coffee study above, caffeinated coffee stimulated the large intestine about as much as a meal and 60% more than water [10]. That was 12 healthy volunteers, so it explains a mechanism rather than predicting how you will react.
+The BSG lists caffeine (in coffee, cola and energy drinks), excess alcohol and artificial sweeteners among the dietary causes of chronic diarrhea that doctors should ask about [4]. In the coffee study above, caffeinated coffee stimulated the large intestine about as much as a meal and 60% more than water [10]. That was 12 healthy volunteers, so it explains a mechanism rather than predicting how you will react. How to test whether coffee is your trigger is covered in our guide [why coffee upsets your stomach](/en/guides/coffee-upset-stomach/).
 
 For IBS, NICE advises limiting tea and coffee to 3 cups a day and cutting down on alcohol and fizzy drinks [7]. Spicy and fatty foods are named by the NHS as possible IBS triggers [6], and during a bout of diarrhea it may help to avoid fatty or spicy food and fruit juice or fizzy drinks [1]. None of this means these foods are off limits for good. They are suspects to check, one at a time.
 

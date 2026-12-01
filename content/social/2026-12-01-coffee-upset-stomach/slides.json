@@ -1,0 +1,54 @@
+{
+  "lang": "en",
+  "translationKey": "coffee-stomach",
+  "hook": "Decaf can still get your gut moving.",
+  "slides": [
+    {
+      "kind": "hook",
+      "kicker": "Coffee and your gut",
+      "main": "Coffee upsets your stomach? It's not only the caffeine.",
+      "sub": "What coffee does in your gut and how to test your own limit."
+    },
+    {
+      "kind": "learning",
+      "kicker": "Your colon reacts",
+      "main": "Coffee can stimulate the large bowel within minutes in some people.",
+      "sub": "In a small study, caffeinated coffee worked about as strongly as a large meal."
+    },
+    {
+      "kind": "learning",
+      "kicker": "Not just caffeine",
+      "main": "Decaf also got the bowel moving in some people in a small study.",
+      "sub": "Decaf still contains a little caffeine too."
+    },
+    {
+      "kind": "learning",
+      "kicker": "Heartburn is debated",
+      "main": "Coffee can trigger heartburn for some, but the strength of the link is debated.",
+      "sub": "Your own pattern matters more than a blanket rule."
+    },
+    {
+      "kind": "learning",
+      "kicker": "Check the milk",
+      "main": "Cow's milk is high in lactose. Test coffee and milk separately.",
+      "sub": "Change one thing at a time: amount first, then milk, then decaf."
+    },
+    {
+      "kind": "warning",
+      "kicker": "See a doctor first",
+      "main": "Get checked before changing your diet if you have:",
+      "items": [
+        "Blood in your stool or black stools",
+        "Weight loss you cannot explain",
+        "Symptoms that wake you up at night",
+        "Severe or worsening pain"
+      ]
+    },
+    {
+      "kind": "cta",
+      "kicker": "Save this",
+      "main": "Full guide with 19 sources: link in bio",
+      "cta": "Find your likely triggers with Fennly."
+    }
+  ]
+}
