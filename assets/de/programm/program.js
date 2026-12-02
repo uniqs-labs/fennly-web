@@ -164,7 +164,7 @@
     });
   }
 
-  function apply(a, own) {
+  function apply(a) {
     if (!a || typeof a.seats_left !== 'number') return;
     var before = state.seats_left;
     var after = a.seats_left;
@@ -175,7 +175,6 @@
       for (var i = total - before; i < total - after; i++) newDots.push(i);
     }
     for (var k in a) if (Object.prototype.hasOwnProperty.call(a, k)) state[k] = a[k];
-    if (own) fresh = after < before;
     render();
   }
 
@@ -186,7 +185,7 @@
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (a) {
         if (first && a) { first = false; state.seats_left = a.seats_left; } // Erstladen ist kein Live-Moment
-        if (a) apply(a, false); else render();
+        if (a) apply(a); else render();
       })
       .catch(function () { render(); });
   }
@@ -270,7 +269,7 @@
         if (r === 'ok' || r === 'dupe' || r === 'wait') {
           show(r);
           form.hidden = true;
-          if (d.availability) apply(d.availability, true);
+          if (d.availability) apply(d.availability);
         } else {
           show('err');
         }
