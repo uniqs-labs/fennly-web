@@ -43,7 +43,7 @@ test('A10 opening the link sends nothing (mail scanners); the token leaves the a
   await expect(page.locator('#confirm')).toBeEnabled();
   await page.click('#confirm');
   await expect(page.locator('.msg[data-msg="ok"]')).toBeVisible();
-  expect(new URL(page.url()).hash).toBe('');
+  expect(new URL(page.url()).hash).toBe('#ok');
 });
 
 test('A10 after an error the token stays: reloading and trying again works', async ({ page }) => {
@@ -116,4 +116,24 @@ test('A10 the built page: noindex, no referrer, API address set, not in the site
   expect(html).toContain('<meta name="referrer" content="no-referrer">');
   expect(html).toMatch(/<meta name="fennly-program-api" content="https:\/\/[^"]+">/);
   expect(fs.readFileSync(path.resolve('dist/sitemap.xml'), 'utf8')).not.toContain('bestaetigen');
+});
+
+test('A10 after a final answer, reloading shows the same answer without a request and without the token', async ({ page }) => {
+  const state = { post: { status: 200, body: { result: 'wait' } } };
+  await mockApi(page, state);
+  await page.goto(`${PAGE}#t=${TOKEN}`);
+  await page.click('#confirm');
+  await expect(page.locator('.msg[data-msg="wait"]')).toBeVisible();
+  expect(new URL(page.url()).hash).toBe('#wait');
+  await page.reload();
+  await expect(page.locator('.msg[data-msg="wait"]')).toBeVisible();
+  await expect(page.locator('#ask')).toBeHidden();
+  expect(state.calls.filter((c) => c.method === 'POST')).toHaveLength(1);
+});
+
+test('A10 an unknown answer shows the error text', async ({ page }) => {
+  await mockApi(page, { post: { status: 200, body: { result: 'weird' } } });
+  await page.goto(`${PAGE}#t=${TOKEN}`);
+  await page.click('#confirm');
+  await expect(page.locator('.msg[data-msg="err"]')).toBeVisible();
 });

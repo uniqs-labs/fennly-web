@@ -1,18 +1,7 @@
 # Landingpage fennly.app (DE): Texte für das Programm (v2)
 
-Stand 01.12.2026, v2 nach Rechtsprüfung (`rechtspruefung-programm.md`). Quelle der Wahrheit für die deutsche Startseite und /bauch-reset. Claude Code übernimmt die Texte wörtlich. Platzhalter in {geschweiften Klammern} füllt die Seite aus der Datenbank.
+Schnappschuss der Seitentexte (Abschnitte 1 bis 14) für die Tests in tests/a4-copy.spec.mjs.
 
-**Was sich gegenüber v1 geändert hat und warum**
-- "Reservieren" heißt jetzt "vormerken": kostenlos und unverbindlich, verbindlich wird es erst auf der Bestellseite (§ 312j BGB).
-- Kein "statt 199 €" mehr, sondern der künftige Preis mit Datum (§ 5 UWG, ein nie verlangter Preis darf nicht als "statt"-Preis erscheinen).
-- Keine Einzelwerte und kein "Gesamtwert 1.059 €" auf der Seite (fiktive Werte, § 5 UWG). Der Kassenzettel zeigt nur noch, was drin ist, und echte Preise.
-- Durchzieh-Bonus gestrichen (50 € Guthaben = unzulässige Werbegabe nach § 7 HWG, BGH "Gutscheinwerbung II", 06.11.2025). Antwortzeit-Versprechen jetzt mit festem Geldbetrag.
-- Leistung als persönliche Beratung zu deinen eigenen Daten beschrieben, keine Kurs-, Lern- oder Coach-Wörter (Fernunterrichtsschutzgesetz, BGH III ZR 109/24).
-- Headline ohne Erfolgsversprechen (§ 3 HWG). "Kennst du das?"-Sätze als typische Gedanken gekennzeichnet, nicht als Kundenstimmen (§ 11 HWG).
-- Neu: "Nicht geeignet für", vollständige Alarmzeichen, korrekte Datenschutz- und Kassen-Antworten, Widerruf.
-- Start ist **Dienstag**, 12. Januar 2027 (v1 sagte fälschlich Montag).
-
----
 
 ## Meta
 
