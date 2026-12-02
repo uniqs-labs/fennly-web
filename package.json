@@ -2,9 +2,12 @@
   "name": "fennly-web",
   "private": true,
   "scripts": {
-    "build": "node .content-engine/build.mjs --engine v1.7"
+    "build": "node .content-engine/build.mjs --engine v1.7 && node scripts/program/postbuild.mjs",
+    "program:sync": "node scripts/program/sync.mjs",
+    "test": "node scripts/program/sync.mjs --check && playwright test"
   },
   "devDependencies": {
+    "@playwright/test": "1.63.0",
     "gray-matter": "4.0.3",
     "marked": "18.1.2"
   }
