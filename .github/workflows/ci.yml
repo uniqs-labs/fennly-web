@@ -10,10 +10,10 @@ on:
 permissions:
   contents: read
 
-# A newer push to the same branch or PR cancels the older run.
+# A newer push to the same pull request cancels its older run; runs on master are never cancelled.
 concurrency:
   group: ci-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   build:
