@@ -98,7 +98,7 @@ Ein Hinweis zu den Begriffen: Der NHS fasst Verdauungsbeschwerden eng (Sodbrenne
 
 ## Oberbauch: Reizmagen und Verdauungsbeschwerden
 
-Am häufigsten zeigen sich Beschwerden nach dem Essen im Oberbauch. Ärztinnen und Ärzte sprechen von Dyspepsie: Schmerzen, Brennen oder Druck im Oberbauch, ein frühes Sättigungsgefühl, unangenehme Völle schon nach kleinen Mengen, dazu oft Blähgefühl, Übelkeit oder Aufstoßen [7].
+Am häufigsten zeigen sich Beschwerden nach dem Essen im Oberbauch. Ärztinnen und Ärzte sprechen von Dyspepsie: Schmerzen, Brennen oder Druck im Oberbauch, ein frühes Sättigungsgefühl, unangenehme Völle schon nach kleinen Mengen, dazu oft Blähgefühl, Übelkeit oder Aufstoßen [7]; steht die Übelkeit im Vordergrund, hilft dir unser [Ratgeber zu Übelkeit nach dem Essen](/de/ratgeber/uebelkeit-nach-dem-essen/) weiter.
 
 Findet sich bei der Untersuchung keine körperliche Ursache, heißt das Reizmagen oder funktionelle Dyspepsie. Magen und Zwölffingerdarm sehen gesund aus, arbeiten aber nicht so, wie sie sollen [1]. Laut den internationalen Rom-IV-Kriterien gibt es zwei Formen, die sich überschneiden können: eine, bei der die Beschwerden durch die Mahlzeit ausgelöst werden (Völle, frühes Sattsein), und eine mit Schmerzen oder Brennen im Oberbauch, die nicht nur nach dem Essen auftreten [13].
 
