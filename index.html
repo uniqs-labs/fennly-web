@@ -2,10 +2,37 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>
+// Sprachweiche (Januar-Bauch-Reset), so früh wie möglich, damit nichts flackert: Wer Deutsch hat
+// (?lang=de, gespeicherte Wahl oder Browser), geht auf die deutsche Startseite /de/. Query (utm_*,
+// gclid) und #Anker kommen mit, nur ?lang=de fällt weg. ?lang=en und der EN-Knopf halten Englisch.
+(function(){
+  function toGerman(){
+    var q = location.search.replace(/([?&])lang=de(&|$)/i, '$1').replace(/[?&]$/, '');
+    location.replace('/de/' + q + location.hash);
+  }
+  var lang = null;
+  try { var m = /[?&]lang=(de|en)/i.exec(location.search); if (m) lang = m[1].toLowerCase(); } catch(e){}
+  if (!lang) { try { lang = localStorage.getItem('fennly_lang'); } catch(e){} }
+  if (lang !== 'de' && lang !== 'en') lang = (navigator.language || 'en').toLowerCase().indexOf('de') === 0 ? 'de' : 'en';
+  if (lang === 'de') { toGerman(); return; }
+  // Der DE-Knopf führt auf /de/ (vor dem Knopf-Handler im Seitenskript, Capture-Phase).
+  document.addEventListener('click', function(e){
+    var b = e.target && e.target.closest && e.target.closest('.lang button[data-lang="de"]');
+    if (!b) return;
+    e.preventDefault(); e.stopImmediatePropagation();
+    try { localStorage.setItem('fennly_lang', 'de'); } catch(err){}
+    toGerman();
+  }, true);
+})();
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fennly: Find the food behind your bloating | Food & symptom diary</title>
 <meta name="description" content="Photograph your meal, log how you feel, and Fennly ranks the foods most likely behind your symptoms. Lactose, fructose, histamine, gluten, FODMAPs and more. For bloating, IBS and food intolerance. iOS and Android.">
 <link rel="canonical" href="https://fennly.app/">
+<link rel="alternate" hreflang="en" href="https://fennly.app/">
+<link rel="alternate" hreflang="de" href="https://fennly.app/bauch-reset/">
+<link rel="alternate" hreflang="x-default" href="https://fennly.app/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://fennly.app/">
 <meta property="og:title" content="Fennly: Find the food behind your bloating">
