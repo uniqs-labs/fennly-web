@@ -227,6 +227,11 @@
         "lastmod": "2026-08-31",
         "changefreq": "yearly",
         "priority": 0.2
+      },
+      "/impressum/": {
+        "lastmod": "2026-12-02",
+        "changefreq": "yearly",
+        "priority": 0.3
       }
     },
     "exclude": [

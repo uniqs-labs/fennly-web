@@ -41,8 +41,10 @@ export function jsonLd(html) {
       provider: { '@id': ORG }, areaServed: ['DE', 'AT', 'CH', 'LU'], availableLanguage: 'de',
       description: '30 Tage beobachten, gezielt weglassen und wieder einführen, mit App, persönlichem Plan, Arzt-Report und optional Beratung durch eine zertifizierte Ernährungsfachkraft. Start am 12. Januar 2027. Fennly zeigt Muster im Tagebuch, keine Diagnose.',
       offers: [
-        { '@type': 'Offer', name: 'Begleitet, mit Fachkraft', price: '149', priceCurrency: 'EUR', url: URL, availability: 'https://schema.org/LimitedAvailability', validThrough: until },
-        { '@type': 'Offer', name: 'Selbst, ohne Fachkraft', price: '59', priceCurrency: 'EUR', url: URL, availability: 'https://schema.org/InStock', validThrough: until },
+        { '@type': 'Offer', name: 'Begleitet, mit Fachkraft', price: '149', priceCurrency: 'EUR', url: URL, availability: 'https://schema.org/LimitedAvailability', validThrough: until,
+          priceSpecification: { '@type': 'PriceSpecification', price: '149', priceCurrency: 'EUR', valueAddedTaxIncluded: true } },
+        { '@type': 'Offer', name: 'Selbst, ohne Fachkraft', price: '59', priceCurrency: 'EUR', url: URL, availability: 'https://schema.org/InStock', validThrough: until,
+          priceSpecification: { '@type': 'PriceSpecification', price: '59', priceCurrency: 'EUR', valueAddedTaxIncluded: true } },
       ],
     },
     {

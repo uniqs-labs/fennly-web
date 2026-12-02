@@ -72,10 +72,15 @@ test('A6 store links keep pt, ct and mt (English homepage)', async ({ page }) =>
   expect(new URL(await play.getAttribute('href')).searchParams.get('referrer')).toContain('utm_campaign=web_en');
 });
 
-test('A6 privacy page: no HTML comment ships, the visible TODO placeholder stays', () => {
+test('A6 privacy page: no HTML comment ships; the reservation and topic sections are there, no TODO left', () => {
   const html = fs.readFileSync(path.join(dist, 'privacy/index.html'), 'utf8');
   expect(html.match(/<!--[\s\S]*?-->/g) || []).toEqual([]);
-  expect(html).not.toMatch(/IP-Hash/);
-  expect(html).toContain('<h3 id="programm-vormerkung">Programm-Vormerkung</h3>');
-  expect(html).toContain('<p><strong>TODO (Rick):</strong> Dieser Abschnitt wird vor dem Start der Vormerkung ergänzt.</p>');
+  expect(html).not.toMatch(/TODO/);
+  for (const id of ['programm-vormerkung', 'themen-abo', 'program-reservation', 'topic-updates']) {
+    expect(html, id).toMatch(new RegExp(`<h3 id="${id}">`));
+  }
+  // the AI provider as it runs (Gemini API), honestly including processing outside the EU
+  expect(html).toContain('Google (Gemini API) analysiert Mahlzeiten');
+  expect(html).toContain('außerhalb der EU');
+  expect(html).toContain('outside the EU');
 });

@@ -1,5 +1,6 @@
 // Runs after the content engine (npm run build). Writes the program API address from the build
-// env PROGRAM_API_URL into the built program pages (dist/bauch-reset/, dist/de/). The source HTML
+// env PROGRAM_API_URL into the built program pages (dist/bauch-reset/, dist/de/) and the
+// confirmation page (dist/bauch-reset/bestaetigen/). The source HTML
 // keeps an empty value; without the env the pages show the static state (25 free) and the form
 // stays quietly locked (no submit, no error text). The value is a public endpoint URL, never a key.
 import fs from 'node:fs';
@@ -14,7 +15,7 @@ if (api && !/^https:\/\/[^\s"<>]+$/.test(api)) {
   process.exit(1);
 }
 const EMPTY = '<meta name="fennly-program-api" content="">';
-for (const rel of ['bauch-reset/index.html', 'de/index.html']) {
+for (const rel of ['bauch-reset/index.html', 'de/index.html', 'bauch-reset/bestaetigen/index.html']) {
   const file = path.join(dist, rel);
   const html = fs.readFileSync(file, 'utf8');
   if (!html.includes(EMPTY)) {
