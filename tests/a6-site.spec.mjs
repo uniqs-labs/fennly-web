@@ -1,6 +1,7 @@
-// A6: the built site (dist/) has no Google tag and sets no cookie; robots.txt allows the search
-// and AI crawlers (goal item 6), nothing says noarchive, every sitemap entry has a lastmod; store
-// links keep pt, ct and mt; German visitors reach the German homepage, English stays as it was.
+// A6: the built site (dist/) sets no cookie; robots.txt allows the search and AI crawlers (goal
+// item 6), nothing says noarchive, every sitemap entry has a lastmod; store links keep pt, ct and mt.
+// The Google tag and the language switch have their own spec files (a6-google-tag, a7-sprachweiche),
+// so each change can be reverted together with its test.
 import { test, expect } from '@playwright/test';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -17,11 +18,6 @@ function walk(dir, out = []) {
 const textFiles = () => walk(dist).filter((f) => /\.(html|js|txt|xml|json|css)$/.test(f));
 
 const AGENTS = ['OAI-SearchBot', 'ChatGPT-User', 'PerplexityBot', 'Perplexity-User', 'Claude-SearchBot', 'Claude-User', 'Googlebot', 'Bingbot', 'Applebot'];
-
-test('A6 no Google tag anywhere in dist', () => {
-  const hits = textFiles().filter((f) => /gtag|googletagmanager|AW-18309415304/.test(fs.readFileSync(f, 'utf8')));
-  expect(hits.map((f) => path.relative(dist, f))).toEqual([]);
-});
 
 test('A6 no cookies: no Set-Cookie header configured or served, no document.cookie', async ({ request }) => {
   const vercel = JSON.parse(fs.readFileSync('vercel.json', 'utf8'));
@@ -74,30 +70,4 @@ test('A6 store links keep pt, ct and mt (English homepage)', async ({ page }) =>
   }
   const play = page.locator('a.store[href*="play.google.com"]').first();
   expect(new URL(await play.getAttribute('href')).searchParams.get('referrer')).toContain('utm_campaign=web_en');
-});
-
-test.describe('A6 languages', () => {
-  test.describe('German browser', () => {
-    test.use({ locale: 'de-DE' });
-    test('lands on the German homepage, query kept', async ({ page }) => {
-      await page.goto('/?utm_source=x');
-      await expect(page).toHaveURL(/\/de\/\?utm_source=x$/);
-      await expect(page.locator('h1')).toHaveText('In 30 Tagen deinen Bauch-Auslösern auf die Spur kommen.');
-    });
-    test('?lang=en keeps the English homepage', async ({ page }) => {
-      await page.goto('/?lang=en');
-      await expect(page).toHaveURL(/\/\?lang=en$/);
-      await expect(page.locator('html')).toHaveAttribute('lang', 'en');
-    });
-  });
-  test.describe('English browser', () => {
-    test.use({ locale: 'en-US' });
-    test('stays on the English homepage; ?lang=de goes to /de/', async ({ page }) => {
-      await page.goto('/');
-      await expect(page).toHaveURL(/\/$/);
-      await expect(page.locator('[data-block="en"]')).toBeVisible();
-      await page.goto('/?lang=de');
-      await expect(page).toHaveURL(/\/de\/$/);
-    });
-  });
 });
