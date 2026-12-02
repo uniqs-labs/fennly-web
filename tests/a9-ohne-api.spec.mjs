@@ -9,7 +9,7 @@ import { PAGES, availability, mockApi } from './helpers.mjs';
 const EMPTY = '<meta name="fennly-program-api" content="">';
 
 test('A9 the source pages keep the empty API meta tag (the no-env default)', () => {
-  for (const f of ['bauch-reset/index.html', 'de/index.html']) {
+  for (const f of ['bauch-reset/index.html', 'de/index.html', 'bauch-reset/bestaetigen/index.html']) {
     expect(fs.readFileSync(f, 'utf8'), f).toContain(EMPTY);
   }
 });
@@ -40,3 +40,17 @@ for (const url of PAGES) {
     expect(state.calls).toEqual([]);
   });
 }
+
+test('A9 confirmation page without API: the button is locked, nothing sent, no error text', async ({ page }) => {
+  const state = { post: { status: 200, body: { result: 'ok' } } };
+  await mockApi(page, state);
+  await page.route('**/bauch-reset/bestaetigen/', async (route) => {
+    const res = await route.fetch();
+    const html = (await res.text()).replace(/<meta name="fennly-program-api" content="[^"]*">/, EMPTY);
+    await route.fulfill({ response: res, body: html });
+  });
+  await page.goto('/bauch-reset/bestaetigen/#t=abcDEF0123456789_-abcDEF0123456789_-abcDEF0');
+  await expect(page.locator('#confirm')).toBeDisabled();
+  await expect(page.locator('.msg:visible')).toHaveCount(0);
+  expect(state.calls).toEqual([]);
+});

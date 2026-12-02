@@ -112,16 +112,16 @@ test('A5 poll every 60 s only while visible', async ({ page }) => {
   expect(gets()).toBe(2);
 });
 
+// Double-Opt-in: the form only ever gets "pending" (check your mail) or an error; ok and wait come
+// on the confirmation page after the click (a10-bestaetigen.spec.mjs).
 const FORM = [
-  { result: 'ok', status: 200, text: 'Dein Platz ist vorgemerkt. Wir melden uns innerhalb von 24 Stunden persönlich per Mail bei dir.' },
-  { result: 'dupe', status: 200, text: 'Mit dieser E-Mail-Adresse ist schon ein Platz vorgemerkt. Wir melden uns bei dir.' },
-  { result: 'wait', status: 200, text: 'Die begleiteten Plätze sind gerade vergeben. Du stehst auf der Warteliste und rückst nach, sobald ein Platz frei wird.' },
+  { result: 'pending', status: 200, text: 'Fast geschafft: Wir haben dir eine Mail geschickt. Bitte bestätige deine Vormerkung mit dem Link darin, erst dann ist dein Platz vorgemerkt. Keine Mail da? Schau im Spam-Ordner nach. Bist du schon vorgemerkt, bekommst du keine neue Mail.' },
   { result: 'err', status: 429, text: 'Das hat leider nicht geklappt. Bitte versuch es gleich noch einmal.' },
 ];
 for (const f of FORM) {
   test(`A5 form answer ${f.result}`, async ({ page }) => {
     await page.clock.setFixedTime(NOW);
-    const state = { get: availability({ seats_left: 18 }), post: { status: f.status, body: { result: f.result, ...(f.result === 'err' ? { reason: 'rate' } : { availability: availability({ seats_left: 17 }) }) } } };
+    const state = { get: availability({ seats_left: 18 }), post: { status: f.status, body: { result: f.result, ...(f.result === 'err' ? { reason: 'rate' } : { availability: availability({ seats_left: 18 }) }) } } };
     await mockApi(page, state);
     await page.goto('/bauch-reset/?utm_source=newsletter&utm_campaign=jan');
     await page.fill('input[name=first_name]', 'Test');

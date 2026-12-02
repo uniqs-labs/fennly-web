@@ -9,12 +9,17 @@ import { PAGES, availability, mockApi } from './helpers.mjs';
 // Visible page text that is not copy: navigation, footer, a design heading, a form legend and the
 // store buttons.
 const ALLOW = [
-  'Fragen', 'Ratgeber', 'Datenschutz', 'AGB', 'Kontakt', 'English',
+  'Fragen', 'Ratgeber', 'Datenschutz', 'AGB', 'Impressum', 'Kontakt', 'English',
   'Für wen ist das Programm?', // section 10 has no Überschrift in the copy; design v2 heading
   'Deine Variante', // visually hidden legend of the variant choice (accessibility)
   // Store buttons in the footer: labels from the German block of the homepage (index.html);
   // the small line is uppercase by CSS, innerText returns it that way.
   'Laden im', 'LADEN IM', 'App Store', 'Jetzt bei', 'JETZT BEI', 'Google Play',
+  // DRAFTS until the copy (landingpage-texte.md) has them: the VAT line (decision F5, 2026-12-02)
+  // and the form answer of the Double-Opt-in (decision 7a, 2026-12-02). Remove from here once the
+  // copy carries them; A4 then checks them like every other unit.
+  'Preise inklusive Umsatzsteuer.',
+  'Fast geschafft: Wir haben dir eine Mail geschickt. Bitte bestätige deine Vormerkung mit dem Link darin, erst dann ist dein Platz vorgemerkt. Keine Mail da? Schau im Spam-Ordner nach. Bist du schon vorgemerkt, bekommst du keine neue Mail.',
   'Fennly ist ein Produkt der UNIQS vGmbH, Route de Mersch 140, 7432 Lintgen, Luxemburg. Fennly zeigt Muster in deinem Tagebuch. Das sind Hinweise, keine Diagnose, und sie ersetzen keine ärztliche Abklärung. Die Fotos auf dieser Seite sind mit KI erzeugte Symbolbilder und zeigen keine echten Teilnehmenden.',
 ].map(squash);
 
