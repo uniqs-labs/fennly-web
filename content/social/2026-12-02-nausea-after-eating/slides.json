@@ -1,0 +1,54 @@
+{
+  "lang": "en",
+  "translationKey": "nausea-after-eating",
+  "hook": "Leftover rice can make you feel sick.",
+  "slides": [
+    {
+      "kind": "hook",
+      "kicker": "Nausea after eating",
+      "main": "Feel sick after meals? 4 patterns worth knowing.",
+      "sub": "What the timing and other symptoms can tell you."
+    },
+    {
+      "kind": "learning",
+      "kicker": "Your stomach",
+      "main": "Feeling full too soon with nausea can be a sign of indigestion.",
+      "sub": "In functional dyspepsia, the stomach may not relax and expand normally with food."
+    },
+    {
+      "kind": "learning",
+      "kicker": "Leftover rice",
+      "main": "Sudden nausea a few hours after a meal can be food poisoning.",
+      "sub": "Cool leftover rice quickly, keep it in the fridge no more than a day, reheat once until steaming hot."
+    },
+    {
+      "kind": "learning",
+      "kicker": "Food intolerance",
+      "main": "With an intolerance, symptoms usually start a few hours after eating.",
+      "sub": "So the last meal is not automatically to blame."
+    },
+    {
+      "kind": "learning",
+      "kicker": "Gallstones, slow stomach",
+      "main": "Gallstones or a stomach that empties too slowly can also cause nausea.",
+      "sub": "Often feeling full quickly or being sick after meals is worth a GP visit."
+    },
+    {
+      "kind": "warning",
+      "kicker": "See a doctor first",
+      "main": "Chest pain or breathlessness with nausea: call emergency services. Also see a doctor for:",
+      "items": [
+        "Blood in your stool or black stools",
+        "Weight loss you cannot explain",
+        "Fever",
+        "Severe or worsening pain"
+      ]
+    },
+    {
+      "kind": "cta",
+      "kicker": "Save this",
+      "main": "Full guide with 18 sources: link in bio",
+      "cta": "Find your likely triggers with Fennly."
+    }
+  ]
+}
