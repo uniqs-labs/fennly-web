@@ -71,3 +71,11 @@ test('A6 store links keep pt, ct and mt (English homepage)', async ({ page }) =>
   const play = page.locator('a.store[href*="play.google.com"]').first();
   expect(new URL(await play.getAttribute('href')).searchParams.get('referrer')).toContain('utm_campaign=web_en');
 });
+
+test('A6 privacy page: no HTML comment ships, the visible TODO placeholder stays', () => {
+  const html = fs.readFileSync(path.join(dist, 'privacy/index.html'), 'utf8');
+  expect(html.match(/<!--[\s\S]*?-->/g) || []).toEqual([]);
+  expect(html).not.toMatch(/IP-Hash/);
+  expect(html).toContain('<h3 id="programm-vormerkung">Programm-Vormerkung</h3>');
+  expect(html).toContain('<p><strong>TODO (Rick):</strong> Dieser Abschnitt wird vor dem Start der Vormerkung ergänzt.</p>');
+});
