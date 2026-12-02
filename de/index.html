@@ -254,6 +254,13 @@ footer .wrap{display:grid;grid-template-columns:1fr auto;gap:24px}
 footer nav{display:flex;flex-wrap:wrap;gap:12px 22px;font-weight:600}
 footer nav a{color:var(--ink);text-decoration:none}
 footer .fine{grid-column:1/-1;font-size:13.5px;line-height:1.6;max-width:62em}
+footer .stores{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:12px}
+.store{display:inline-flex;align-items:center;gap:11px;background:var(--ink);color:#fff;text-decoration:none;border-radius:var(--r-btn);padding:11px 20px 11px 17px;transition:transform .15s ease,opacity .15s ease}
+.store:hover{transform:translateY(-2px);opacity:.93}
+.store svg{width:24px;height:24px;flex:none;fill:#fff}
+.store span{display:block;line-height:1.15}
+.store .s{font-size:10.5px;opacity:.8;letter-spacing:.4px;text-transform:uppercase}
+.store .b{font-size:16px;font-weight:600;letter-spacing:-.2px}
 
 /* Mobile Leiste */
 .bar{position:fixed;left:0;right:0;bottom:0;z-index:40;background:rgba(251,247,242,.97);backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom));display:none;align-items:center;gap:14px;transform:translateY(110%);transition:transform .3s cubic-bezier(.2,.8,.2,1)}
@@ -617,6 +624,16 @@ footer .fine{grid-column:1/-1;font-size:13.5px;line-height:1.6;max-width:62em}
   <div class="wrap">
     <a class="logo" href="/de/">fennly</a>
     <nav aria-label="Rechtliches"><a href="/de/ratgeber/">Ratgeber</a><a href="/privacy/">Datenschutz</a><a href="/terms/">AGB</a><a href="mailto:support@fennly.app">Kontakt</a><a href="/?lang=en" hreflang="en" lang="en">English</a></nav>
+    <div class="stores">
+      <a class="store" data-ios href="https://apps.apple.com/de/app/id6790508044">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.54c.02-2.3 1.88-3.4 1.96-3.45-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.83-.81-3.01-.79-1.55.02-2.98.9-3.77 2.29-1.61 2.79-.41 6.92 1.15 9.19.76 1.11 1.67 2.35 2.86 2.31 1.15-.05 1.58-.74 2.97-.74 1.39 0 1.78.74 2.99.72 1.24-.02 2.02-1.13 2.78-2.24.87-1.28 1.23-2.53 1.25-2.59-.03-.01-2.4-.92-2.42-3.65zM14.79 5.6c.63-.77 1.06-1.83.94-2.9-.91.04-2.02.61-2.67 1.37-.58.68-1.09 1.77-.96 2.81 1.02.08 2.06-.52 2.69-1.28z"/></svg>
+        <span><span class="s">Laden im</span><span class="b">App Store</span></span>
+      </a>
+      <a class="store" data-android href="https://play.google.com/store/apps/details?id=lu.uniqs.fennly&amp;hl=de">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.4c-.3.3-.5.8-.5 1.4v16.4c0 .6.2 1.1.5 1.4l.1.1 9.2-9.2v-.2L3.6 2.4zM16.3 15.1l-3.1-3.1v-.2l3.1-3.1.1.1 3.6 2.1c1 .6 1 1.6 0 2.2l-3.6 2.1-.1-.1zM15.6 15.8L12.4 12.6 3.2 21.8c.3.4.9.4 1.5.1l10.9-6.1M15.6 8.2L4.7 2.1c-.6-.3-1.2-.3-1.5.1l9.2 9.2 3.2-3.2z"/></svg>
+        <span><span class="s">Jetzt bei</span><span class="b">Google Play</span></span>
+      </a>
+    </div>
     <p class="fine">Fennly ist ein Produkt der UNIQS vGmbH, Route de Mersch 140, 7432 Lintgen, Luxemburg. Fennly zeigt Muster in deinem Tagebuch. Das sind Hinweise, keine Diagnose, und sie ersetzen keine ärztliche Abklärung. Die Fotos auf dieser Seite sind mit KI erzeugte Symbolbilder und zeigen keine echten Teilnehmenden.</p>
   </div>
 </footer>

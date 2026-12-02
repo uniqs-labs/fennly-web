@@ -100,6 +100,41 @@
 
   window.FennlyProgram = { stage: stage, mainText: mainText, deadline: deadline, activity: activity };
 
+  // ── Store-Links wie auf der Startseite ──────────────────────────────────────────────────
+  // Kampagne für App Store Connect (pt, ct, mt) und Play Console (referrer); bezahlt, wenn
+  // gclid, gbraid, wbraid oder utm_medium=cpc in der URL steht. Nichts gespeichert, kein Cookie.
+  (function storeLinks() {
+    var APPLE_PT = '129105472';
+    var PAID = /[?&](gclid|gbraid|wbraid)=/i.test(location.search) ||
+               /[?&]utm_medium=cpc(&|$)/i.test(location.search);
+    var campaign = (PAID ? 'gads_' : 'web_') + 'de';
+    document.querySelectorAll('a.store').forEach(function (a) {
+      var u;
+      try { u = new URL(a.getAttribute('href')); } catch (e) { return; }
+      if (/apps\.apple\.com$/.test(u.hostname)) {
+        u.searchParams.set('pt', APPLE_PT);
+        u.searchParams.set('ct', campaign);
+        u.searchParams.set('mt', '8');
+      } else if (/play\.google\.com$/.test(u.hostname)) {
+        u.searchParams.set('referrer',
+          'utm_source=' + (PAID ? 'google' : 'fennly.app') +
+          '&utm_medium=' + (PAID ? 'cpc' : 'web') +
+          '&utm_campaign=' + campaign);
+      }
+      a.href = u.toString();
+    });
+    // Der passende Store zuerst, wie auf der Startseite.
+    var ua = navigator.userAgent || '';
+    var isIOS = /iPhone|iPad|iPod/.test(ua) || (/Mac/.test(ua) && navigator.maxTouchPoints > 1);
+    var isAndroid = /Android/.test(ua);
+    if (isIOS || isAndroid) {
+      document.querySelectorAll('.stores').forEach(function (row) {
+        var want = row.querySelector(isIOS ? '[data-ios]' : '[data-android]');
+        if (want) row.prepend(want);
+      });
+    }
+  })();
+
   // ── Seite ─────────────────────────────────────────────────────────────────────────────
   var card = document.querySelector('.seat-card');
   if (!card) return;
