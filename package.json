@@ -4,6 +4,7 @@
   "scripts": {
     "build": "node .content-engine/build.mjs --engine v1.7 && node scripts/program/postbuild.mjs",
     "program:sync": "node scripts/program/sync.mjs",
+    "check:merge": "node scripts/check-merge.mjs",
     "test": "node scripts/program/sync.mjs --check && playwright test"
   },
   "devDependencies": {

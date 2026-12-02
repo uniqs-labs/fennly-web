@@ -7,6 +7,7 @@ import { test, expect } from '@playwright/test';
 import fs from 'node:fs';
 import path from 'node:path';
 import { mockApi } from './helpers.mjs';
+import { API } from '../playwright.config.mjs';
 
 const PAGE = '/bauch-reset/bestaetigen/';
 const TOKEN = 'abcDEF0123456789_-abcDEF0123456789_-abcDEF0'; // 43 base64url characters
@@ -33,14 +34,59 @@ for (const a of ANSWERS) {
   });
 }
 
-test('A10 opening the link sends nothing (mail scanners), and the token leaves the address bar', async ({ page }) => {
+test('A10 opening the link sends nothing (mail scanners); the token leaves the address bar after a final answer', async ({ page }) => {
   const state = { post: { status: 200, body: { result: 'ok' } } };
   await mockApi(page, state);
   await page.goto(`${PAGE}#t=${TOKEN}`);
   await page.waitForTimeout(400);
   expect(state.calls).toEqual([]);
-  expect(new URL(page.url()).hash).toBe('');
   await expect(page.locator('#confirm')).toBeEnabled();
+  await page.click('#confirm');
+  await expect(page.locator('.msg[data-msg="ok"]')).toBeVisible();
+  expect(new URL(page.url()).hash).toBe('');
+});
+
+test('A10 after an error the token stays: reloading and trying again works', async ({ page }) => {
+  const state = { post: { status: 500, body: { result: 'err' } } };
+  await mockApi(page, state);
+  await page.goto(`${PAGE}#t=${TOKEN}`);
+  await page.click('#confirm');
+  await expect(page.locator('.msg[data-msg="err"]')).toBeVisible();
+  expect(new URL(page.url()).hash).toBe(`#t=${TOKEN}`);
+  state.post = { status: 200, body: { result: 'wait' } };
+  await page.reload();
+  await page.click('#confirm');
+  await expect(page.locator('.msg[data-msg="wait"]')).toBeVisible();
+});
+
+test('A10 a network failure and an answer without JSON both show the error text', async ({ page }) => {
+  await page.route(`${API}**`, (route) => route.abort('failed'));
+  await page.goto(`${PAGE}#t=${TOKEN}`);
+  await page.click('#confirm');
+  await expect(page.locator('.msg[data-msg="err"]')).toBeVisible();
+  await page.unroute(`${API}**`);
+  await page.route(`${API}**`, (route) => route.fulfill({ status: 502, contentType: 'text/html', body: '<h1>Bad gateway</h1>' }));
+  await page.click('#confirm');
+  await expect(page.locator('.msg[data-msg="err"]')).toBeVisible();
+  await expect(page.locator('.msg:visible')).toHaveCount(1);
+});
+
+test('A10 a double click sends one request', async ({ page }) => {
+  const state = { post: { status: 200, body: { result: 'ok' } } };
+  await mockApi(page, state);
+  await page.goto(`${PAGE}#t=${TOKEN}`);
+  await page.locator('#confirm').dblclick();
+  await expect(page.locator('.msg[data-msg="ok"]')).toBeVisible();
+  expect(state.calls.filter((c) => c.method === 'POST')).toHaveLength(1);
+});
+
+test('A10 a link with extra parameters after the token still works', async ({ page }) => {
+  const state = { post: { status: 200, body: { result: 'ok' } } };
+  await mockApi(page, state);
+  await page.goto(`${PAGE}#t=${TOKEN}&utm_source=mail`);
+  await page.click('#confirm');
+  await expect(page.locator('.msg[data-msg="ok"]')).toBeVisible();
+  expect(JSON.parse(state.calls[0].body)).toEqual({ action: 'confirm', token: TOKEN });
 });
 
 test('A10 no or a malformed token: invalid at once, no request', async ({ page }) => {

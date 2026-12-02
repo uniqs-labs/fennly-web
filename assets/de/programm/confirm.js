@@ -1,8 +1,9 @@
 /* Januar-Bauch-Reset: Bestätigungsseite der Vormerkung (Double-Opt-in).
  * Die Mail verlinkt /bauch-reset/bestaetigen/#t=<token>. Der Token steht im #Hash, damit er weder
- * im Server-Log noch im Referer landet; die Seite nimmt ihn beim Laden aus der Adresszeile.
- * Bestätigt wird erst mit dem Klick auf den Knopf (POST), nie beim bloßen Öffnen: Mail-Scanner, die
- * Links vorab öffnen, bestätigen so nichts. Antworten: ok, wait (§13), expired, invalid, closed, err.
+ * im Server-Log noch im Referer landet. Bestätigt wird erst mit dem Klick auf den Knopf (POST), nie
+ * beim bloßen Öffnen: Mail-Scanner, die Links vorab öffnen, bestätigen so nichts. Nach einer
+ * endgültigen Antwort (ok, wait, expired, invalid, closed) nimmt die Seite den Token aus der
+ * Adresszeile; nach einem Fehler bleibt er, damit Neuladen und ein zweiter Versuch gehen.
  * Ohne API-Adresse (<meta name="fennly-program-api">) ist der Knopf still gesperrt. Kein Cookie,
  * kein Speicher.
  */
@@ -11,18 +12,24 @@
 
   var meta = document.querySelector('meta[name="fennly-program-api"]');
   var API = meta && /^https:\/\//.test(meta.content) ? meta.content : '';
-  var m = /^#t=([A-Za-z0-9_-]{43})$/.exec(location.hash);
+  // #t=<43 Zeichen>, auch mit Anhängseln wie #t=…&utm_source=…
+  var m = /^#(?:.*&)?t=([A-Za-z0-9_-]{43})(?:&.*)?$/.exec(location.hash);
   var token = m ? m[1] : '';
-  if (location.hash) {
-    try { history.replaceState(null, '', location.pathname); } catch (e) { /* alte Browser: Hash bleibt */ }
-  }
+  var FINAL = ['ok', 'wait', 'expired', 'invalid', 'closed'];
 
   var ask = document.getElementById('ask');
   var btn = document.getElementById('confirm');
   var msgs = document.querySelectorAll('.msg');
+  function forget() {
+    if (!location.hash) return;
+    try { history.replaceState(null, '', location.pathname); } catch (e) { /* alte Browser: Hash bleibt */ }
+  }
   function show(k) {
     msgs.forEach(function (el) { el.style.display = el.getAttribute('data-msg') === k ? 'block' : 'none'; });
-    if (k && k !== 'err') ask.hidden = true;
+    if (FINAL.indexOf(k) !== -1) {
+      ask.hidden = true;
+      forget();
+    }
   }
 
   if (!API) {
@@ -36,7 +43,10 @@
     return;
   }
 
+  var busy = false;
   btn.addEventListener('click', function () {
+    if (busy) return;
+    busy = true;
     btn.disabled = true;
     fetch(API, {
       method: 'POST',
@@ -46,9 +56,9 @@
       .then(function (r) { return r.json().catch(function () { return null; }); })
       .then(function (d) {
         var r = d && d.result;
-        show(r === 'ok' || r === 'wait' || r === 'expired' || r === 'invalid' || r === 'closed' ? r : 'err');
+        show(FINAL.indexOf(r) !== -1 ? r : 'err');
       })
       .catch(function () { show('err'); })
-      .then(function () { btn.disabled = false; });
+      .then(function () { busy = false; btn.disabled = false; });
   });
 })();
