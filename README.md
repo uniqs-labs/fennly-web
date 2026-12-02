@@ -5,5 +5,6 @@ Fennly public site (landing + privacy policy). Static, deploys to Vercel → fen
 
 - `bauch-reset/index.html` ist die Quelle, `de/index.html` (deutsche Startseite) eine Kopie. Nach jeder Änderung: `npm run program:sync` (JSON-LD aus den sichtbaren FAQ, Kopie nach `de/`).
 - Texte wörtlich aus `50_Marketing/angebot/landingpage-texte.md` (v2, Schnappschuss in `tests/fixtures/`).
-- Live-Daten: Build-Variable `PROGRAM_API_URL` (Edge Function `program-reserve`, z. B. `https://<ref>.supabase.co/functions/v1/program-reserve`). Ohne sie zeigt die Seite den Stand 25 frei, das Formular meldet den Fehlertext.
-- Prüfungen: `npm test` (baut mit gemockter API und prüft A4 Text, A5 Zustände, A6 Seite; Playwright 1.63, Chromium: `npx playwright install chromium`). Gegen die Original-Kopie: `COPY_FILE=<pfad>/landingpage-texte.md npm test`.
+- Live-Daten: Build-Variable `PROGRAM_API_URL` (Edge Function `program-reserve`, z. B. `https://<ref>.supabase.co/functions/v1/program-reserve`). Ohne sie zeigt die Seite den Stand 25 frei, das Formular ist still gesperrt (kein Absenden, kein Fehlertext; ein ruhiger Hinweis erscheint, sobald `.msg[data-msg="off"]` Text hat).
+- Sprachweiche: erstes Skript im Head von `index.html`, deutsche Besucher gehen mit Query und #Anker auf `/de/`. Google-Tag-Entfernung und Sprachweiche sind getrennte Commits mit eigenen Tests (`a6-google-tag`, `a7-sprachweiche`), einzeln revertierbar.
+- Prüfungen: `npm test` (baut mit gemockter API und prüft A4 Text, A5 Zustände, A6 Seite und Google-Tag, A7 Sprachweiche und hreflang, A8 Store-Links, A9 ohne API; Playwright 1.63, Chromium: `npx playwright install chromium`). Gegen die Original-Kopie: `COPY_FILE=<pfad>/landingpage-texte.md npm test`.
