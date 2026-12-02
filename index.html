@@ -15,15 +15,6 @@
 <meta name="theme-color" content="#3E7C5A">
 <link rel="icon" href="assets/icon.png">
 
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18309415304"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'AW-18309415304');
-</script>
 
 <style>
   :root{
@@ -473,11 +464,6 @@
 
 <script>
 (function(){
-  // Google Ads conversion action "Fennly Store-Klick"
-  // (Zielvorhaben: Klick auf externen Link, einmal pro Nutzer, 30 Tage Klickfenster)
-  var ADS_ID = 'AW-18309415304';
-  var ADS_CONVERSION_LABEL = 'kmGZCIqztOgcEIiDzppE';
-
   // Store attribution. Tags the store links with a campaign so downloads show up
   // per source: App Store Connect > App Analytics > Acquisition > Campaigns (pt/ct)
   // and Play Console > Acquisition > UTM campaigns (referrer).
@@ -531,6 +517,14 @@
   var saved = null;
   try { saved = localStorage.getItem('fennly_lang'); } catch(e){}
   var initial = param || saved || ((navigator.language || 'en').toLowerCase().indexOf('de') === 0 ? 'de' : 'en');
+
+  // German visitors get the German homepage (/de/, the Januar-Bauch-Reset page). The query
+  // (utm_*, gclid) goes along; ?lang=en or the EN button keeps the English page as before.
+  function toGerman(){
+    var q = location.search.replace(/([?&])lang=de(&|$)/i, '$1').replace(/[?&]$/, '');
+    location.replace('/de/' + q);
+  }
+  if (initial === 'de') { toGerman(); return; }
   setLang(initial);
 
   // Anchors for Google sitelinks. Both language blocks have the same section
@@ -550,23 +544,9 @@
   addEventListener('hashchange', scrollToHash);
 
   btns.forEach(function(b){
-    b.addEventListener('click', function(){ setLang(b.dataset.lang); scrollToHash(); });
-  });
-
-  // Measure store button clicks. Uses beacon transport so the hit survives
-  // the navigation to the App Store or Play Store.
-  document.querySelectorAll('a.store').forEach(function(a){
-    a.addEventListener('click', function(){
-      if (typeof gtag !== 'function') return;
-      var store = /apps\.apple\.com/.test(a.href) ? 'ios' : 'android';
-      gtag('event', 'store_click', {
-        store: store,
-        page_language: document.documentElement.lang,
-        transport_type: 'beacon'
-      });
-      if (ADS_CONVERSION_LABEL) {
-        gtag('event', 'conversion', {send_to: ADS_ID + '/' + ADS_CONVERSION_LABEL});
-      }
+    b.addEventListener('click', function(){
+      if (b.dataset.lang === 'de') { try { localStorage.setItem('fennly_lang', 'de'); } catch(e){} toGerman(); return; }
+      setLang(b.dataset.lang); scrollToHash();
     });
   });
 
