@@ -39,6 +39,7 @@
       "Bash(gh api *DELETE*git/refs*)",
       "Bash(gh api *git/refs*DELETE*)",
       "Bash(gh pr merge *--delete-branch*)",
+      "Bash(gh pr merge -d*)",
       "Bash(gh pr merge * -d*)",
 
       "Bash(rm -rf*)",
@@ -70,6 +71,8 @@
 
       "Bash(eas submit*)",
       "Bash(eas build *--auto-submit*)",
+      "Bash(eas build -s*)",
+      "Bash(eas build * -s*)",
       "Bash(npx eas submit*)",
       "Bash(npx eas-cli submit*)",
       "Bash(npx eas-cli@* submit*)",
@@ -77,6 +80,8 @@
       "Bash(npx * eas-cli submit*)",
       "Bash(npx * eas-cli@* submit*)",
       "Bash(npx *eas* build *--auto-submit*)",
+      "Bash(npx *eas* build -s*)",
+      "Bash(npx *eas* build * -s*)",
       "Bash(npm exec *eas* submit*)",
       "Bash(pnpm dlx eas-cli* submit*)",
       "Bash(yarn dlx eas-cli* submit*)",
