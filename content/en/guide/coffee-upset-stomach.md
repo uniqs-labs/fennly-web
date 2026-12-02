@@ -64,6 +64,7 @@ redFlags:
   - "Difficulty swallowing or food getting stuck"
   - "Being sick often, or vomiting blood"
   - "Pain in your chest, jaw, neck or arm: call your emergency number"
+triggers: [caffeine]
 draft: false
 ---
 If coffee upsets your stomach, it is often down to effects coffee has on the gut in some people: it can stimulate the large bowel within minutes, increases stomach acid and promotes reflux into the food pipe [2] [3]. Caffeine alone does not explain these effects [3], and in one small study decaf also got the bowel moving in some people [2]. The NHS lists caffeine as a possible cause of food intolerance [15], and the NICE IBS guideline advises no more than 3 cups of tea or coffee a day [10]. Whether coffee is behind your symptoms, and at what amount, is best worked out with a food and symptom diary and a short, structured test.

@@ -57,6 +57,7 @@ redFlags:
   - "Six or more loose stools a day or diarrhea lasting more than a week"
   - "Mucus or pus in your stool"
   - "Vomiting or low blood sugar after fruit or sweet foods (possible hereditary fructose intolerance)"
+triggers: []
 draft: false
 ---
 Diarrhea after eating is common and often harmless: a stomach bug or food poisoning usually settles within a week, and a food intolerance can cause loose stools a few hours after a meal [1] [2] [5]. If it happens straight after eating again and again, irritable bowel syndrome (IBS) is one possible reason [6]. Food intolerances such as lactose or fructose often show up hours later, and sugar alcohols such as sorbitol, caffeine or alcohol are also worth checking [2] [4] [5]. An often overlooked cause is bile acid diarrhea [4]. Blood in your stool, severe pain, signs of dehydration or diarrhea that lasts 4 weeks or more belong with a doctor [2] [3] [4].

@@ -43,6 +43,7 @@ faq:
 related: [food-diary, histamine-intolerance, fodmap-list]
 redFlags:
   - "Atemnot, Schwellungen an Lippen, Zunge oder Rachen oder Kreislaufprobleme nach dem Essen (sofort 112)"
+triggers: []
 draft: false
 ---
 Eine Lebensmittelunverträglichkeit lässt sich nicht mit einem einzigen Test für alles nachweisen. Aussagekräftig sind nur gezielte Verfahren für eine bestimmte Frage: der Atemtest bei Verdacht auf Laktose- oder Fruktoseunverträglichkeit, ein Bluttest auf Zöliakie, Allergietests auf IgE-Antikörper und für viele Verdachtsfälle das begleitete Weglassen und Wiedereinführen eines verdächtigen Lebensmittels [1] [5] [7] [9]. IgG-Tests, Bioresonanz, Kinesiologie und Haaranalysen sind nicht geeignet, und die Allergie-Fachgesellschaften raten ausdrücklich davon ab [1] [2] [4].

@@ -66,6 +66,7 @@ redFlags:
   - "Schluckbeschwerden oder das Gefühl, dass Essen stecken bleibt"
   - "Häufiges Erbrechen oder Erbrechen von Blut"
   - "Schmerzen in Brust, Kiefer, Hals oder Arm: sofort 112"
+triggers: [caffeine]
 draft: false
 ---
 Wenn du Kaffee nicht verträgst, liegt das oft an Wirkungen, die Kaffee bei manchen Menschen im Magen und Darm auslöst: Er kann schon nach wenigen Minuten den Dickdarm anregen, regt die Magensäure an und begünstigt Rückfluss in die Speiseröhre [2] [3]. Koffein allein erklärt diese Wirkungen nicht [3]; in einer kleinen Studie regte auch entkoffeinierter Kaffee bei manchen den Darm an [2]. Der NHS zählt Koffein zu den möglichen Auslösern einer Nahrungsmittelunverträglichkeit [15], und die Reizdarm-Leitlinie von NICE rät zu höchstens 3 Tassen Tee oder Kaffee am Tag [10]. Ob und ab welcher Menge Kaffee dir Beschwerden macht, findest du am besten mit einem Tagebuch und einem kurzen, gezielten Test heraus.
