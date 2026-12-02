@@ -1,0 +1,37 @@
+# CI for fennly-web: build the static site and check that de/en Ratgeber pairs share their triggers.
+# No secrets, no deploys, nothing at Vercel (Vercel builds and deploys on its own).
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [master]
+
+permissions:
+  contents: read
+
+# A newer push to the same branch or PR cancels the older run.
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: build, triggers check
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          # same as the local toolchain (node -v on the dev machine, 02.12.2026)
+          node-version: 22.18.0
+          cache: npm
+
+      - run: npm ci --no-audit --no-fund
+
+      - run: npm run build
+
+      - name: de/en Ratgeber share their triggers (skipped before content-engine v1.8)
+        run: node .github/scripts/check-triggers.mjs
