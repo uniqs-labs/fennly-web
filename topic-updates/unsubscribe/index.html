@@ -35,6 +35,7 @@ form[data-off] .btn{opacity:.55;cursor:default}
 .micro{font-size:14px;color:var(--muted);margin:14px 0 0}
 .msg{margin:18px 0 0;padding:16px 18px;border-radius:14px;background:var(--warm);font-weight:600}
 .msg a{color:var(--sage)}
+.msg:focus{outline:2px solid var(--sage);outline-offset:2px}
 footer{margin-top:48px;border-top:1px solid var(--line);padding-top:18px;font-size:14px;color:var(--muted)}
 footer nav{display:flex;flex-wrap:wrap;gap:8px 18px;margin-bottom:8px}
 footer a{color:var(--ink);text-decoration:none;font-weight:600}
@@ -51,17 +52,19 @@ footer a{color:var(--ink);text-decoration:none;font-weight:600}
 <h1>Unsubscribe from topic updates</h1>
 <p class="lead">One click unsubscribes you. We then delete your address from the list.</p>
 <form id="guides-form" novalidate>
-<button class="btn" type="submit">Unsubscribe</button>
+<button class="btn" type="submit" disabled>Unsubscribe</button>
 </form>
-<p class="msg" data-msg="ok" role="status" hidden>You're unsubscribed. We won't send you any more articles.</p>
-<p class="msg" data-msg="invalid" role="status" hidden>This link is incomplete. Please use the link from the latest email.</p>
-<p class="msg" data-msg="err" role="status" hidden>That didn't work. Please try again in a moment.</p>
+<div class="msgs" aria-live="polite">
+<p class="msg" id="msg-ok" data-msg="ok" tabindex="-1" hidden>You're unsubscribed. We won't send you any more articles.</p>
+<p class="msg" id="msg-invalid" data-msg="invalid" tabindex="-1" hidden>This link is incomplete. Please use the link from the latest email.</p>
+<p class="msg" id="msg-err" data-msg="err" tabindex="-1" hidden>That didn't work. Please try again in a moment.</p>
+</div>
 </main>
 <footer>
 <nav>
 <a href="/en/guides/">Guides</a>
-<a href="/privacy/#themen-abo">Privacy</a>
-<a href="/impressum/">Imprint</a>
+<a href="/privacy/#topic-updates">Privacy</a>
+<a href="/impressum/#en">Imprint</a>
 <a href="mailto:support@fennly.app">support@fennly.app</a>
 </nav>
 <p>Fennly is a product of UNIQS VGMBH, 140, route de Mersch, 7432 Gosseldange, Luxembourg.</p>

@@ -7,7 +7,8 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
-const dist = path.join(root, 'dist');
+// GUIDES_DIST: another output folder (tests run this script on a copy, never on the served dist)
+const dist = process.env.GUIDES_DIST ? path.resolve(process.env.GUIDES_DIST) : path.join(root, 'dist');
 export const GUIDE_PAGES = [
   'themen-abo/index.html',
   'themen-abo/bestaetigen/index.html',
@@ -29,6 +30,7 @@ for (const rel of GUIDE_PAGES) {
     console.error(`${rel}: guides API meta tag missing`);
     process.exit(1);
   }
-  fs.writeFileSync(file, html.replace(EMPTY, `<meta name="fennly-guides-api" content="${api}">`));
+  // a function as replacement: `$&` or `$'` in the URL stay literal
+  fs.writeFileSync(file, html.replace(EMPTY, () => `<meta name="fennly-guides-api" content="${api}">`));
 }
 console.log(api ? `guide pages: API set (${new URL(api).host})` : 'guide pages: GUIDES_API_URL not set, forms locked');

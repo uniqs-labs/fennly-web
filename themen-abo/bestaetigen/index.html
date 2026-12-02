@@ -35,6 +35,7 @@ form[data-off] .btn{opacity:.55;cursor:default}
 .micro{font-size:14px;color:var(--muted);margin:14px 0 0}
 .msg{margin:18px 0 0;padding:16px 18px;border-radius:14px;background:var(--warm);font-weight:600}
 .msg a{color:var(--sage)}
+.msg:focus{outline:2px solid var(--sage);outline-offset:2px}
 footer{margin-top:48px;border-top:1px solid var(--line);padding-top:18px;font-size:14px;color:var(--muted)}
 footer nav{display:flex;flex-wrap:wrap;gap:8px 18px;margin-bottom:8px}
 footer a{color:var(--ink);text-decoration:none;font-weight:600}
@@ -51,12 +52,14 @@ footer a{color:var(--ink);text-decoration:none;font-weight:600}
 <h1>Themen-Abo bestätigen</h1>
 <p class="lead">Ein Klick noch: Bestätige, dass du neue Ratgeber-Artikel zu deinen Themen per Mail bekommen möchtest.</p>
 <form id="guides-form" novalidate>
-<button class="btn" type="submit">Abo bestätigen</button>
+<button class="btn" type="submit" disabled>Abo bestätigen</button>
 </form>
-<p class="msg" data-msg="ok" role="status" hidden>Danke, dein Themen-Abo ist bestätigt. Neue Artikel zu deinen Themen kommen ab jetzt per Mail.</p>
-<p class="msg" data-msg="expired" role="status" hidden>Dieser Link ist abgelaufen. Fordere das Abo bitte <a href="/themen-abo/">noch einmal an</a>.</p>
-<p class="msg" data-msg="invalid" role="status" hidden>Dieser Link ist ungültig oder wurde durch einen neueren ersetzt. Nimm bitte den Link aus der letzten Mail oder fordere das Abo <a href="/themen-abo/">noch einmal an</a>.</p>
-<p class="msg" data-msg="err" role="status" hidden>Das hat leider nicht geklappt. Bitte versuch es gleich noch einmal.</p>
+<div class="msgs" aria-live="polite">
+<p class="msg" id="msg-ok" data-msg="ok" tabindex="-1" hidden>Danke, dein Themen-Abo ist bestätigt. Neue Artikel zu deinen Themen kommen ab jetzt per Mail.</p>
+<p class="msg" id="msg-expired" data-msg="expired" tabindex="-1" hidden>Dieser Link ist abgelaufen. Fordere das Abo bitte <a href="/themen-abo/">noch einmal an</a>.</p>
+<p class="msg" id="msg-invalid" data-msg="invalid" tabindex="-1" hidden>Dieser Link ist ungültig oder wurde durch einen neueren ersetzt. Nimm bitte den Link aus der letzten Mail oder fordere das Abo <a href="/themen-abo/">noch einmal an</a>.</p>
+<p class="msg" id="msg-err" data-msg="err" tabindex="-1" hidden>Das hat leider nicht geklappt. Bitte versuch es gleich noch einmal.</p>
+</div>
 </main>
 <footer>
 <nav>
