@@ -27,11 +27,25 @@
       if (on) shown = m;
     });
     var fs = form.querySelector('fieldset');
-    if (fs) fs.setAttribute('aria-invalid', key === 'topics' ? 'true' : 'false');
-    if (shown) shown.focus();
+    if (fs) {
+      // the hint describes the topic group only while it is shown
+      fs.setAttribute('aria-invalid', key === 'topics' ? 'true' : 'false');
+      if (key === 'topics') fs.setAttribute('aria-describedby', 'msg-topics');
+      else fs.removeAttribute('aria-describedby');
+    }
+    if (key === 'topics') {
+      // back to the topics: the hint is announced by the live region
+      var first = form.querySelector('input[name="topics"]');
+      if (first) first.focus();
+    } else if (shown) {
+      shown.focus();
+    }
   }
 
   function post(body) {
+    // no answer within 15 s counts as an error (the button comes back)
+    var ctrl = typeof AbortController === 'function' ? new AbortController() : null;
+    var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 15000) : null;
     return fetch(API, {
       method: 'POST',
       headers: { 'content-type': 'application/json' },
@@ -39,7 +53,9 @@
       cache: 'no-store',
       credentials: 'omit',
       referrerPolicy: 'no-referrer',
+      signal: ctrl ? ctrl.signal : undefined,
     }).then(function (r) {
+      if (timer) clearTimeout(timer);
       return r.json().then(function (d) { return { status: r.status, data: d }; }, function () { return { status: r.status, data: null }; });
     });
   }
@@ -81,7 +97,8 @@
     return;
   }
 
-  // confirm (#t=…) / unsubscribe (#u=…)
+  // confirm (#t=…) / unsubscribe (#u=…); a link opened in the same tab only changes the #hash
+  addEventListener('hashchange', function () { location.reload(); });
   var m = (role === 'confirm' ? /[#&]t=([A-Za-z0-9_-]{43})(?:&|$)/ : /[#&]u=([A-Za-z0-9_-]{43})(?:&|$)/).exec(location.hash);
   var token = m ? m[1] : '';
   if (!token) {

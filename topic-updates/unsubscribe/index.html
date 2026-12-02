@@ -34,7 +34,7 @@ legend{font-weight:700;margin-bottom:8px}
 form[data-off] .btn{opacity:.55;cursor:default}
 .micro{font-size:14px;color:var(--muted);margin:14px 0 0}
 .msg{margin:18px 0 0;padding:16px 18px;border-radius:14px;background:var(--warm);font-weight:600}
-.msg a{color:var(--sage)}
+.msg a{color:var(--sage-dark)}
 .msg:focus{outline:2px solid var(--sage);outline-offset:2px}
 footer{margin-top:48px;border-top:1px solid var(--line);padding-top:18px;font-size:14px;color:var(--muted)}
 footer nav{display:flex;flex-wrap:wrap;gap:8px 18px;margin-bottom:8px}
@@ -56,7 +56,7 @@ footer a{color:var(--ink);text-decoration:none;font-weight:600}
 </form>
 <div class="msgs" aria-live="polite">
 <p class="msg" id="msg-ok" data-msg="ok" tabindex="-1" hidden>You're unsubscribed. We won't send you any more articles.</p>
-<p class="msg" id="msg-invalid" data-msg="invalid" tabindex="-1" hidden>This link is incomplete. Please use the link from the latest email.</p>
+<p class="msg" id="msg-invalid" data-msg="invalid" tabindex="-1" hidden>This link is invalid, or you have already unsubscribed. Please use the link from the latest email.</p>
 <p class="msg" id="msg-err" data-msg="err" tabindex="-1" hidden>That didn't work. Please try again in a moment.</p>
 </div>
 </main>

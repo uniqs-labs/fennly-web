@@ -53,6 +53,7 @@ for (const lang of ['de', 'en']) {
       const state = {};
       await mockGuides(page, state);
       await page.goto(P.subscribe);
+      expect(await page.locator('fieldset').getAttribute('aria-describedby')).toBeNull(); // no error text before an error
       const boxes = page.locator('input[name="topics"]');
       await expect(boxes).toHaveCount(8);
       expect(await boxes.evaluateAll((els) => els.map((e) => e.value))).toEqual(TOPICS);
@@ -83,12 +84,15 @@ for (const lang of ['de', 'en']) {
       await page.locator('button[type="submit"]').click();
       await expect(page.locator('.msg[data-msg="topics"]')).toBeVisible();
       await expect(page.locator('fieldset')).toHaveAttribute('aria-invalid', 'true');
+      await expect(page.locator('fieldset')).toHaveAttribute('aria-describedby', 'msg-topics');
+      await expect(page.locator('input[name="topics"]').first()).toBeFocused();
       expect(state.calls).toEqual([]);
 
       await page.locator('input[value="gluten"]').check();
       await page.fill('input[name="email"]', '');
       await page.locator('button[type="submit"]').click();
       await expect(page.locator('.msg[data-msg="topics"]')).toBeHidden(); // no stale note
+      expect(await page.locator('fieldset').getAttribute('aria-describedby')).toBeNull();
       expect(state.calls).toEqual([]);
 
       await page.fill('input[name="email"]', 'anna@example.com');
@@ -166,6 +170,25 @@ for (const lang of ['de', 'en']) {
       state.answer = { status: 200, body: { result: 'invalid' } };
       await page.locator('button[type="submit"]').click();
       await expect(page.locator('.msg[data-msg="invalid"]')).toBeVisible();
+    });
+
+    test('a link opened in the same tab (only the #hash changes) works', async ({ page }) => {
+      const state = { answer: { status: 200, body: { result: 'ok' } } };
+      await mockGuides(page, state);
+      await page.goto(P.confirm);
+      await expect(page.locator('.msg[data-msg="invalid"]')).toBeVisible();
+      await page.goto(`${P.confirm}#t=${TOKEN}`);
+      await expect(page.locator('button[type="submit"]')).toBeVisible();
+      await page.locator('button[type="submit"]').click();
+      await expect(page.locator('.msg[data-msg="ok"]')).toBeVisible();
+    });
+
+    test('a network failure shows the error and the button comes back', async ({ page }) => {
+      await page.route(`${GUIDES_API}**`, (route) => route.abort());
+      await page.goto(`${P.confirm}#t=${TOKEN}`);
+      await page.locator('button[type="submit"]').click();
+      await expect(page.locator('.msg[data-msg="err"]')).toBeVisible();
+      await expect(page.locator('button[type="submit"]')).toBeEnabled();
     });
 
     test('unsubscribe: an invalid answer shows the invalid note, not "try again"', async ({ page }) => {
