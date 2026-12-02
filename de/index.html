@@ -247,6 +247,7 @@ input[type=text]:focus,input[type=email]:focus{outline:none;border-color:var(--c
 .form-h{font-size:24px;font-weight:700;letter-spacing:-.02em;color:#fff;margin-bottom:16px}
 .msg{display:none;padding:22px;border-radius:16px;background:rgba(255,255,255,.1);font-weight:600;font-size:18px;line-height:1.45}
 .msg.err{background:rgba(232,148,107,.18)}
+form[data-off] .btn{opacity:.55;cursor:default}
 
 /* Fuß */
 footer{border-top:1px solid var(--line);padding:40px 0 56px;font-size:15px;color:var(--muted)}
@@ -612,6 +613,7 @@ footer .stores{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:12px}
             <p class="msg" data-msg="dupe">Mit dieser E-Mail-Adresse ist schon ein Platz vorgemerkt. Wir melden uns bei dir.</p>
             <p class="msg" data-msg="wait">Die begleiteten Plätze sind gerade vergeben. Du stehst auf der Warteliste und rückst nach, sobald ein Platz frei wird.</p>
             <p class="msg err" data-msg="err">Das hat leider nicht geklappt. Bitte versuch es gleich noch einmal.</p>
+            <p class="msg" data-msg="off" role="status"></p>
           </div>
         </div>
       </div>

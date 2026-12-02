@@ -1,7 +1,7 @@
 // Runs after the content engine (npm run build). Writes the program API address from the build
 // env PROGRAM_API_URL into the built program pages (dist/bauch-reset/, dist/de/). The source HTML
 // keeps an empty value; without the env the pages show the static state (25 free) and the form
-// answers with the error text. The value is a public endpoint URL, never a key.
+// stays quietly locked (no submit, no error text). The value is a public endpoint URL, never a key.
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';

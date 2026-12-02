@@ -3,7 +3,9 @@
  * Die Seite steht vollständig im HTML (Stand: 25 frei); dieses Skript setzt nur die Live-Werte.
  * Daten: GET {api}?cohort=jan-2027 (program-reserve, liest program.availability), alle 60 s,
  * nur solange die Seite sichtbar ist. Ohne API-Adresse (<meta name="fennly-program-api">) bleibt
- * der Stand aus dem HTML stehen und das Formular meldet den Fehlertext. Kein Cookie, kein Speicher.
+ * der Stand aus dem HTML stehen und das Formular ist still gesperrt (kein Absenden, kein
+ * Fehlertext); ein ruhiger Hinweis erscheint nur, wenn .msg[data-msg="off"] Text hat. Kein Cookie,
+ * kein Speicher.
  */
 (function () {
   'use strict';
@@ -281,10 +283,20 @@
     });
     return out;
   }
+  // Ohne API-Adresse (PROGRAM_API_URL nicht gesetzt: vor dem Start oder nach dem Rückweg) ist das
+  // Formular still: Felder und Button gesperrt, nichts wird gesendet, kein Fehlertext für alle.
+  // Den Hinweis zeigt die Seite nur, wenn .msg[data-msg="off"] Text hat; der Wortlaut fehlt noch
+  // in landingpage-texte.md (Abschnitt 13) und wird nicht erfunden.
+  if (!API) {
+    form.setAttribute('data-off', '');
+    form.querySelectorAll('input, select, textarea, button').forEach(function (el) { el.disabled = true; });
+    var off = document.querySelector('.msg[data-msg="off"]');
+    if (off && off.textContent.trim()) show('off');
+  }
   form.addEventListener('submit', function (e) {
     e.preventDefault();
+    if (!API) return;
     if (!form.reportValidity()) return;
-    if (!API) { show('err'); return; }
     var btn = form.querySelector('button[type="submit"]');
     btn.disabled = true;
     var body = {
