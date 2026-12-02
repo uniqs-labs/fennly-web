@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Confirm topic updates | Fennly</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#3E7C5A">
+<link rel="icon" href="/assets/icon.png">
+<meta name="fennly-guides-api" content="">
+<style>
+:root{--sage:#3E7C5A;--sage-dark:#2F6146;--bg:#FBF7F2;--ink:#2A2622;--muted:#6F675F;--line:#ECE6DD;--warm:#F4EDE3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:640px;margin:0 auto;padding:28px 20px 72px}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:28px}
+.brand{font-weight:800;font-size:22px;color:var(--sage);text-decoration:none;letter-spacing:-.4px}
+.lang{font-size:14px;font-weight:600;color:var(--sage);text-decoration:none;padding:6px 12px;border:1px solid var(--line);border-radius:999px}
+h1{font-size:30px;line-height:1.2;margin:0 0 12px;letter-spacing:-.4px}
+.lead{color:var(--muted);margin:0 0 24px}
+form{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}
+fieldset{border:0;margin:0 0 18px;padding:0}
+legend{font-weight:700;margin-bottom:8px}
+.topics{display:grid;grid-template-columns:1fr 1fr;gap:8px 16px}
+.topics label,.box{display:flex;gap:10px;align-items:flex-start;cursor:pointer}
+.topics input,.box input{margin-top:5px;accent-color:var(--sage);width:18px;height:18px;flex:none}
+.f{display:block;font-weight:700;margin-bottom:16px}
+.f input{display:block;width:100%;margin-top:6px;font:inherit;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+.box{font-size:15px;margin-bottom:18px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.btn{display:inline-block;font:inherit;font-weight:700;color:#fff;background:var(--sage);border:0;border-radius:14px;padding:13px 22px;cursor:pointer}
+.btn:hover{background:var(--sage-dark)}
+form[data-off] .btn{opacity:.55;cursor:default}
+.micro{font-size:14px;color:var(--muted);margin:14px 0 0}
+.msg{margin:18px 0 0;padding:16px 18px;border-radius:14px;background:var(--warm);font-weight:600}
+.msg a{color:var(--sage)}
+footer{margin-top:48px;border-top:1px solid var(--line);padding-top:18px;font-size:14px;color:var(--muted)}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 18px;margin-bottom:8px}
+footer a{color:var(--ink);text-decoration:none;font-weight:600}
+@media (max-width:480px){.topics{grid-template-columns:1fr}h1{font-size:26px}}
+</style>
+</head>
+<body data-guides="confirm">
+<div class="wrap">
+<header>
+<a class="brand" href="/">fennly</a>
+<a class="lang" href="/themen-abo/bestaetigen/" hreflang="de" lang="de">Deutsch</a>
+</header>
+<main>
+<h1>Confirm topic updates</h1>
+<p class="lead">One more click: confirm that you want new guide articles on your topics by email.</p>
+<form id="guides-form" novalidate>
+<button class="btn" type="submit">Confirm</button>
+</form>
+<p class="msg" data-msg="ok" role="status" hidden>Thanks, your topic updates are confirmed. New articles on your topics now come by email.</p>
+<p class="msg" data-msg="expired" role="status" hidden>This link has expired. Please <a href="/topic-updates/">request the updates again</a>.</p>
+<p class="msg" data-msg="invalid" role="status" hidden>This link is invalid or was replaced by a newer one. Please use the link from the latest email or <a href="/topic-updates/">request the updates again</a>.</p>
+<p class="msg" data-msg="err" role="status" hidden>That didn't work. Please try again in a moment.</p>
+</main>
+<footer>
+<nav>
+<a href="/en/guides/">Guides</a>
+<a href="/privacy/#themen-abo">Privacy</a>
+<a href="/impressum/">Imprint</a>
+<a href="mailto:support@fennly.app">support@fennly.app</a>
+</nav>
+<p>Fennly is a product of UNIQS VGMBH, 140, route de Mersch, 7432 Gosseldange, Luxembourg.</p>
+</footer>
+</div>
+<script src="/assets/guides/guides.js" defer></script>
+</body>
+</html>

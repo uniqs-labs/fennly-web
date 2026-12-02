@@ -2,7 +2,7 @@
   "name": "fennly-web",
   "private": true,
   "scripts": {
-    "build": "node .content-engine/build.mjs --engine v1.7 && node scripts/program/postbuild.mjs",
+    "build": "node .content-engine/build.mjs --engine v1.7 && node scripts/program/postbuild.mjs && node scripts/guides/postbuild.mjs",
     "program:sync": "node scripts/program/sync.mjs",
     "test": "node scripts/program/sync.mjs --check && playwright test"
   },
