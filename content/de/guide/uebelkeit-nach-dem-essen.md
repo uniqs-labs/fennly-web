@@ -66,6 +66,7 @@ redFlags:
   - "Steifer Nacken mit Lichtempfindlichkeit oder plötzliche, sehr starke Kopfschmerzen: sofort 112"
   - "Du kannst keine Flüssigkeit bei dir behalten oder erbrichst länger als 2 Tage"
   - "Schluckbeschwerden oder gelbe Haut und gelbes Augenweiß"
+triggers: []
 draft: false
 ---
 Übelkeit nach dem Essen ist häufig und geht meist von selbst weg [1]. Häufig sind Verdauungsbeschwerden oder ein Reizmagen; bei manchen Menschen dehnt sich der Magen nach dem Essen nicht richtig, sodass schnell ein Völlegefühl bis zur Übelkeit entstehen kann [2] [3]. Wird dir plötzlich übel, vielleicht mit Erbrechen und Durchfall, kommt eine Lebensmittelvergiftung in Frage, etwa durch Reis vom Vortag [5] [7]; weitere mögliche Ursachen sind eine Unverträglichkeit, Gallensteine oder ein zu langsam entleerender Magen [8] [9] [10]. Sofort Hilfe brauchst du, wenn die Übelkeit mit Brustschmerz oder Atemnot kommt, und in die Hausarztpraxis gehört sie, wenn sie immer wiederkommt oder nach einigen Tagen nicht besser wird [1].
