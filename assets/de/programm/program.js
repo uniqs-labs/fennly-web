@@ -293,6 +293,8 @@
     var off = document.querySelector('.msg[data-msg="off"]');
     if (off && off.textContent.trim()) show('off');
   }
+  // Cloudflare Turnstile nur mit Site-Key aus dem Build (assets/turnstile.js); ohne Key wie bisher.
+  var captcha = API && window.FennlyTurnstile ? window.FennlyTurnstile.attach(form, { action: 'reserve', language: 'de' }) : null;
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     if (!API) return;
@@ -309,7 +311,11 @@
       website: form.website.value,
       utm: utm(),
     };
-    fetch(API, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) })
+    (captcha ? captcha.token() : Promise.resolve(''))
+      .then(function (token) {
+        if (token) body.turnstile_token = token;
+        return fetch(API, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) });
+      })
       .then(function (r) { return r.json().catch(function () { return null; }); })
       .then(function (d) {
         var r = d && d.result;
