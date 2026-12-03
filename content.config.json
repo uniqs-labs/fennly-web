@@ -213,18 +213,27 @@
       "Applebot-Extended",
       "Bingbot",
       "Amazonbot",
-      "meta-externalagent"
+      "meta-externalagent",
+      "Perplexity-User",
+      "Claude-SearchBot",
+      "Claude-User",
+      "Googlebot"
     ]
   },
   "sitemap": {
     "pages": {
       "/": {
-        "lastmod": "2026-08-31",
+        "lastmod": "2026-12-02",
         "changefreq": "weekly",
         "priority": 1
       },
+      "/bauch-reset/": {
+        "lastmod": "2026-12-02",
+        "changefreq": "daily",
+        "priority": 0.9
+      },
       "/privacy/": {
-        "lastmod": "2026-08-31",
+        "lastmod": "2026-12-02",
         "changefreq": "yearly",
         "priority": 0.3
       },
@@ -237,13 +246,25 @@
         "lastmod": "2026-08-31",
         "changefreq": "yearly",
         "priority": 0.2
+      },
+      "/impressum/": {
+        "lastmod": "2026-12-02",
+        "changefreq": "yearly",
+        "priority": 0.3
       }
     },
     "exclude": [
-      "/openpaywall/"
+      "/openpaywall/",
+      "/de/"
     ]
   },
   "build": {
-    "exclude": []
+    "exclude": [
+      "scripts",
+      "tests",
+      "playwright.config.mjs",
+      "test-results",
+      "playwright-report"
+    ]
   }
 }
