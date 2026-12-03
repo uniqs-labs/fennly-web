@@ -88,7 +88,11 @@
         website: form.fennly_hp.value,
       };
       (captcha ? captcha.token() : Promise.resolve('')).then(function (token) {
-        if (token) body.turnstile_token = token;
+        if (captcha) {
+          // Mit Turnstile geht nie ein POST ohne Token raus, auch nicht bei einem leeren Token.
+          if (typeof token !== 'string' || !token) throw new Error('turnstile');
+          body.turnstile_token = token;
+        }
         return post(body);
       }).then(function (r) {
         if (r.status === 200 && r.data && r.data.result === 'pending') {

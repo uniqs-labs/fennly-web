@@ -31,6 +31,7 @@ window.turnstile = {
     var n = ++window.__ts.executes, p = window.__ts.p;
     setTimeout(function () {
       if (window.__ts.mode === 'error') p['error-callback']('300030');
+      else if (window.__ts.mode === 'empty') p.callback('');
       else p.callback('fake-token-' + n);
     }, 20);
   },
@@ -129,6 +130,20 @@ test('G2 a failed check sends nothing and shows the error note', async ({ page }
   const state = {};
   await mockGuides(page, state);
   await page.goto('/themen-abo/');
+  await fill(page);
+  await page.locator('button[type="submit"]').click();
+  await expect(page.locator('.msg[data-msg="err"]')).toBeVisible();
+  expect(state.calls).toEqual([]);
+  await expect(page.locator('button[type="submit"]')).toBeEnabled();
+});
+
+test('G2 an empty token is refused like a failed check: nothing is sent', async ({ page }) => {
+  await page.addInitScript(() => { window.__tsMode = 'empty'; });
+  await cloudflare(page);
+  await withKey(page, '/topic-updates/');
+  const state = {};
+  await mockGuides(page, state);
+  await page.goto('/topic-updates/');
   await fill(page);
   await page.locator('button[type="submit"]').click();
   await expect(page.locator('.msg[data-msg="err"]')).toBeVisible();
