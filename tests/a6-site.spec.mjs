@@ -83,6 +83,11 @@ test('A6 privacy page: no HTML comment ships, no TODO left; it names the service
   expect(html).toContain('Google (Gemini API) analysiert Mahlzeiten');
   expect(html).toContain('außerhalb der EU');
   expect(html).toContain('outside the EU');
+  // meals as they are entered (photo, voice, text), the feedback notice via Slack
+  expect(html).toContain('Mahlzeiten (als Foto, Sprachaufnahme oder Text)');
+  expect(html).toContain('meals (as a photo, voice recording or text)');
+  expect(html).toContain('Unser Team wird über Slack nur benachrichtigt');
+  expect(html).toContain('Our team is only notified via Slack');
   // the sign-in codes of the app go out through Resend (custom SMTP of Supabase Auth)
   expect(html).toContain('Resend (Plus Five Five, Inc., USA): Versand der Anmelde-Codes der App per Mail.');
   expect(html).toContain('Resend (Plus Five Five, Inc., USA): sending the app\'s sign-in codes by email.');

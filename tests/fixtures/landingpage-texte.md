@@ -1,6 +1,6 @@
 # Landingpage fennly.app (DE): Texte für das Programm (v2)
 
-Schnappschuss der Seitentexte (Abschnitte 1 bis 14) für die Tests in tests/a4-copy.spec.mjs.
+Schnappschuss der Seitentexte (Abschnitte 1 bis 14) für die Tests in tests/a4-copy.spec.mjs, dazu Abschnitt 16 (Programm-Hinweis in den Ratgebern) für tests/a14-ratgeber-kasten.spec.mjs.
 
 
 ## Meta
@@ -262,3 +262,18 @@ Ein iPhone oder ein Android-Handy. Die Fennly-App lädst du kostenlos herunter, 
 - Erscheint, sobald der Hero-Button aus dem Bild scrollt; verschwindet über dem Preisbereich, dem Formular und dem Fuß.
 - Links zweizeilig: "149 € Gründungspreis" / Hauptzeile der Platzanzeige in Kurzform ("Noch 18 von 25 frei", ab 5: "Nur noch 3 frei"), dazu ein dünner Füllbalken. In den letzten 48 Stunden ersetzt die Frist die zweite Zeile.
 - Rechts Button: "Platz vormerken"
+
+## 16. Programm-Hinweis in den deutschen Ratgebern
+
+- **Kennzeichnung oben (Pflicht):** Anzeige · Angebot von Fennly
+- **Platz:** am Ende des Artikels (nach dem Abschnitt "Wann ärztlich abklären") und auf großen Bildschirmen zusätzlich in der Seitenleiste. Nie mitten in der medizinischen Erklärung, keine Programmversprechen im Artikeltext selbst.
+- **Titel (nach Thema des Artikels, Feld `triggers`):**
+  - Laktose: "Du vermutest Laktose?"
+  - Fruktose, Sorbit: "Du vermutest Fruchtzucker?"
+  - Histamin: "Du vermutest Histamin?"
+  - FODMAP, Fruktane, GOS: "Du willst FODMAP nicht allein durchziehen?"
+  - Gluten: "Du überlegst, Gluten wegzulassen?" (Zusatzsatz: "Lass vorher auf Zöliakie testen.")
+  - allgemein (Blähbauch, Bauchschmerzen, Tagebuch): "Du willst wissen, was deinem Bauch zu schaffen macht?"
+- **Text:** Im Januar-Bauch-Reset gehst du 30 Tage lang Schritt für Schritt vor: beobachten, weglassen, wieder einführen. Mit App, persönlichem Plan und, wenn du willst, Beratung durch eine Ernährungsfachkraft. Start am 12. Januar.
+- **Zeile:** {Platzanzeige-Hauptzeile in Kurzform}
+- **Button:** Zum Programm
