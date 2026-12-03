@@ -69,6 +69,9 @@
 
   if (role === 'subscribe') {
     form.querySelectorAll('input, button').forEach(function (el) { el.disabled = false; });
+    // Cloudflare Turnstile only with a site key from the build (assets/turnstile.js); without one
+    // the form sends exactly what it sent before.
+    var captcha = window.FennlyTurnstile ? window.FennlyTurnstile.attach(form, { action: 'subscribe', language: lang }) : null;
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       show(null);
@@ -76,13 +79,17 @@
       if (topics.length === 0) { show('topics'); return; }
       if (!form.reportValidity()) return;
       button.disabled = true;
-      post({
+      var body = {
         action: 'subscribe',
         email: form.email.value.trim(),
         lang: lang,
         topics: topics,
         consent: form.consent.checked,
         website: form.fennly_hp.value,
+      };
+      (captcha ? captcha.token() : Promise.resolve('')).then(function (token) {
+        if (token) body.turnstile_token = token;
+        return post(body);
       }).then(function (r) {
         if (r.status === 200 && r.data && r.data.result === 'pending') {
           form.hidden = true;

@@ -23,6 +23,15 @@ if (api && !/^https:\/\/[^\s"<>]+$/.test(api)) {
   process.exit(1);
 }
 const EMPTY = '<meta name="fennly-guides-api" content="">';
+// TURNSTILE_SITE_KEY: the public Cloudflare Turnstile site key (not the secret), only on the two
+// subscribe pages; without it the form works without Turnstile and nothing loads from Cloudflare.
+const siteKey = (process.env.TURNSTILE_SITE_KEY || '').trim();
+if (siteKey && !/^[0-9A-Za-z_-]{10,100}$/.test(siteKey)) {
+  console.error('TURNSTILE_SITE_KEY must be 10 to 100 letters, digits, "_" or "-"');
+  process.exit(1);
+}
+const EMPTY_KEY = '<meta name="fennly-turnstile-sitekey" content="">';
+const FORM_PAGES = ['themen-abo/index.html', 'topic-updates/index.html'];
 for (const rel of GUIDE_PAGES) {
   const file = path.join(dist, rel);
   const html = fs.readFileSync(file, 'utf8');
@@ -31,6 +40,15 @@ for (const rel of GUIDE_PAGES) {
     process.exit(1);
   }
   // a function as replacement: `$&` or `$'` in the URL stay literal
-  fs.writeFileSync(file, html.replace(EMPTY, () => `<meta name="fennly-guides-api" content="${api}">`));
+  let out = html.replace(EMPTY, () => `<meta name="fennly-guides-api" content="${api}">`);
+  if (FORM_PAGES.includes(rel)) {
+    if (!out.includes(EMPTY_KEY)) {
+      console.error(`${rel}: Turnstile site key meta tag missing`);
+      process.exit(1);
+    }
+    out = out.replace(EMPTY_KEY, () => `<meta name="fennly-turnstile-sitekey" content="${siteKey}">`);
+  }
+  fs.writeFileSync(file, out);
 }
 console.log(api ? `guide pages: API set (${new URL(api).host})` : 'guide pages: GUIDES_API_URL not set, forms locked');
+console.log(siteKey ? 'guide forms: Turnstile site key set' : 'guide forms: TURNSTILE_SITE_KEY not set, no Turnstile');
