@@ -62,6 +62,7 @@ redFlags:
   - "Gelbe Haut oder gelbes Augenweiß, dunkler Urin und heller Stuhl"
   - "Schmerzen beim Schlucken oder Schluckbeschwerden"
   - "Schmerzen in Brust, Kiefer, Hals oder Arm: sofort 112"
+triggers: []
 draft: false
 ---
 Bauchschmerzen nach dem Essen sind nicht immer ein Zeichen für etwas Ernstes, und manche gehen nach einigen Tagen von selbst weg. Häufige Gründe sind Verdauungsbeschwerden, eingeschlossene Winde, Verstopfung und Unverträglichkeiten [5] [9]. Wo es weh tut und wann es anfängt, gibt erste Hinweise: Druck und Brennen im Oberbauch während oder kurz nach dem Essen passen eher zu Verdauungsbeschwerden des Magens, Bauchschmerzen erst einige Stunden später eher zu einer Unverträglichkeit [6] [7] [9]. Hilfe brauchst du sofort bei plötzlichen, sehr starken Schmerzen, Bluterbrechen oder schwarzem Stuhl, und ärztlich abklären lassen solltest du Schmerzen, die nicht weggehen oder immer wiederkommen [5].
@@ -98,7 +99,7 @@ Ein Hinweis zu den Begriffen: Der NHS fasst Verdauungsbeschwerden eng (Sodbrenne
 
 ## Oberbauch: Reizmagen und Verdauungsbeschwerden
 
-Am häufigsten zeigen sich Beschwerden nach dem Essen im Oberbauch. Ärztinnen und Ärzte sprechen von Dyspepsie: Schmerzen, Brennen oder Druck im Oberbauch, ein frühes Sättigungsgefühl, unangenehme Völle schon nach kleinen Mengen, dazu oft Blähgefühl, Übelkeit oder Aufstoßen [7].
+Am häufigsten zeigen sich Beschwerden nach dem Essen im Oberbauch. Ärztinnen und Ärzte sprechen von Dyspepsie: Schmerzen, Brennen oder Druck im Oberbauch, ein frühes Sättigungsgefühl, unangenehme Völle schon nach kleinen Mengen, dazu oft Blähgefühl, Übelkeit oder Aufstoßen [7]; steht die Übelkeit im Vordergrund, hilft dir unser [Ratgeber zu Übelkeit nach dem Essen](/de/ratgeber/uebelkeit-nach-dem-essen/) weiter.
 
 Findet sich bei der Untersuchung keine körperliche Ursache, heißt das Reizmagen oder funktionelle Dyspepsie. Magen und Zwölffingerdarm sehen gesund aus, arbeiten aber nicht so, wie sie sollen [1]. Laut den internationalen Rom-IV-Kriterien gibt es zwei Formen, die sich überschneiden können: eine, bei der die Beschwerden durch die Mahlzeit ausgelöst werden (Völle, frühes Sattsein), und eine mit Schmerzen oder Brennen im Oberbauch, die nicht nur nach dem Essen auftreten [13].
 

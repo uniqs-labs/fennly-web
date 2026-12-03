@@ -56,6 +56,7 @@ redFlags:
   - "Yellow skin or whites of the eyes, dark pee and pale stools"
   - "Difficulty swallowing or painful swallowing"
   - "Pain in your chest, jaw, neck or arm: call your emergency number"
+triggers: []
 draft: false
 ---
 Stomach pain after eating is not always a sign of anything serious, and some of it goes away after a few days on its own. Common reasons are indigestion, trapped wind, constipation and food intolerances [1] [7]. Where it hurts and when it starts give you first clues: burning or fullness in the upper tummy during or soon after a meal points more towards indigestion, tummy pain that starts a few hours later more towards a food intolerance [2] [3] [7]. Get help straight away for sudden severe pain, vomiting blood or black, sticky stools, and see a doctor if the pain does not go away or keeps coming back [1].
@@ -92,7 +93,7 @@ A note on terms: the NHS uses "indigestion" narrowly (heartburn, fullness, feeli
 
 ## Upper stomach pain after eating: indigestion and functional dyspepsia
 
-The upper tummy is where most after-meal discomfort shows up. Doctors call it dyspepsia: pain, burning or discomfort in the upper abdomen, feeling full too soon during a meal or uncomfortably full after a small amount, often with bloating, nausea or belching [3].
+The upper tummy is where most after-meal discomfort shows up. Doctors call it dyspepsia: pain, burning or discomfort in the upper abdomen, feeling full too soon during a meal or uncomfortably full after a small amount, often with bloating, nausea or belching [3]; if nausea is your main problem, see our [guide to nausea after eating](/en/guides/nausea-after-eating/).
 
 When tests find no other cause, it is called functional dyspepsia. NIDDK describes it as a disorder of gut-brain interaction, and most cases of chronic indigestion turn out to be this [3]. The international Rome IV criteria describe two forms that can overlap: one where symptoms are triggered by meals (fullness, feeling full early), and one with upper tummy pain or burning that does not only happen after eating [11]. The British Society of Gastroenterology (BSG) estimates that functional dyspepsia affects about 7% of people in the community [13].
 

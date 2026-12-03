@@ -1,18 +1,7 @@
 # Landingpage fennly.app (DE): Texte für das Programm (v2)
 
-Stand 01.12.2026, v2 nach Rechtsprüfung (`rechtspruefung-programm.md`). Quelle der Wahrheit für die deutsche Startseite und /bauch-reset. Claude Code übernimmt die Texte wörtlich. Platzhalter in {geschweiften Klammern} füllt die Seite aus der Datenbank.
+Schnappschuss der Seitentexte (Abschnitte 1 bis 14) für die Tests in tests/a4-copy.spec.mjs.
 
-**Was sich gegenüber v1 geändert hat und warum**
-- "Reservieren" heißt jetzt "vormerken": kostenlos und unverbindlich, verbindlich wird es erst auf der Bestellseite (§ 312j BGB).
-- Kein "statt 199 €" mehr, sondern der künftige Preis mit Datum (§ 5 UWG, ein nie verlangter Preis darf nicht als "statt"-Preis erscheinen).
-- Keine Einzelwerte und kein "Gesamtwert 1.059 €" auf der Seite (fiktive Werte, § 5 UWG). Der Kassenzettel zeigt nur noch, was drin ist, und echte Preise.
-- Durchzieh-Bonus gestrichen (50 € Guthaben = unzulässige Werbegabe nach § 7 HWG, BGH "Gutscheinwerbung II", 06.11.2025). Antwortzeit-Versprechen jetzt mit festem Geldbetrag.
-- Leistung als persönliche Beratung zu deinen eigenen Daten beschrieben, keine Kurs-, Lern- oder Coach-Wörter (Fernunterrichtsschutzgesetz, BGH III ZR 109/24).
-- Headline ohne Erfolgsversprechen (§ 3 HWG). "Kennst du das?"-Sätze als typische Gedanken gekennzeichnet, nicht als Kundenstimmen (§ 11 HWG).
-- Neu: "Nicht geeignet für", vollständige Alarmzeichen, korrekte Datenschutz- und Kassen-Antworten, Widerruf.
-- Start ist **Dienstag**, 12. Januar 2027 (v1 sagte fälschlich Montag).
-
----
 
 ## Meta
 
@@ -273,33 +262,3 @@ Ein iPhone oder ein Android-Handy. Die Fennly-App lädst du kostenlos herunter, 
 - Erscheint, sobald der Hero-Button aus dem Bild scrollt; verschwindet über dem Preisbereich, dem Formular und dem Fuß.
 - Links zweizeilig: "149 € Gründungspreis" / Hauptzeile der Platzanzeige in Kurzform ("Noch 18 von 25 frei", ab 5: "Nur noch 3 frei"), dazu ein dünner Füllbalken. In den letzten 48 Stunden ersetzt die Frist die zweite Zeile.
 - Rechts Button: "Platz vormerken"
-
-## 15. Vorlagen für Ricks persönliche Mails
-
-**Antwort auf eine Vormerkung**
-- **Betreff:** Dein Platz im Januar-Bauch-Reset ist vorgemerkt
-- **Text:**
-  Hallo {vorname},
-  danke für deine Vormerkung ({variante}). Ich bin Rick, einer der Gründer von Fennly, und melde mich persönlich.
-  So geht es weiter:
-  1. Spätestens am 20. Dezember schicke ich dir den Link zur Bestellseite ({preis}, einmalig, kein Abo). Erst dort wird es verbindlich.
-  2. Am Dienstag, 12. Januar, um 19 Uhr starten wir gemeinsam mit einem Kick-off. Den Link bekommst du vorher.
-  3. Wenn du magst, lade dir die Fennly-App schon jetzt kostenlos herunter und leg dein Bauch-Profil an: [App Store] [Google Play]
-  {nur bei Vormerkung bis 24.12.: Dein Guide „Feiertage ohne Bauchweh“ hängt an.}
-  Hast du Fragen? Antworte einfach auf diese Mail.
-  Rick
-
-## 16. Programm-Hinweis in den deutschen Ratgebern
-
-- **Kennzeichnung oben (Pflicht):** Anzeige · Angebot von Fennly
-- **Platz:** am Ende des Artikels (nach dem Abschnitt "Wann ärztlich abklären") und auf großen Bildschirmen zusätzlich in der Seitenleiste. Nie mitten in der medizinischen Erklärung, keine Programmversprechen im Artikeltext selbst.
-- **Titel (nach Thema des Artikels, Feld `triggers`):**
-  - Laktose: "Du vermutest Laktose?"
-  - Fruktose, Sorbit: "Du vermutest Fruchtzucker?"
-  - Histamin: "Du vermutest Histamin?"
-  - FODMAP, Fruktane, GOS: "Du willst FODMAP nicht allein durchziehen?"
-  - Gluten: "Du überlegst, Gluten wegzulassen?" (Zusatzsatz: "Lass vorher auf Zöliakie testen.")
-  - allgemein (Blähbauch, Bauchschmerzen, Tagebuch): "Du willst wissen, was deinem Bauch zu schaffen macht?"
-- **Text:** Im Januar-Bauch-Reset gehst du 30 Tage lang Schritt für Schritt vor: beobachten, weglassen, wieder einführen. Mit App, persönlichem Plan und, wenn du willst, Beratung durch eine Ernährungsfachkraft. Start am 12. Januar.
-- **Zeile:** {Platzanzeige-Hauptzeile in Kurzform}
-- **Button:** Zum Programm

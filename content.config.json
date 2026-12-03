@@ -1,6 +1,6 @@
 {
-  "generatedBy": "content-engine v1.7 init --app fennly. Everything except robots, sitemap and build is rewritten on every init; change apps/fennly/config.yml in uniqs-labs/content-engine instead.",
-  "engine": "v1.7",
+  "generatedBy": "content-engine v1.8 init --app fennly. Everything except robots, sitemap and build is rewritten on every init; change apps/fennly/config.yml in uniqs-labs/content-engine instead.",
+  "engine": "v1.8",
   "app": "fennly",
   "origin": "https://fennly.app",
   "languages": [
@@ -179,6 +179,25 @@
   "shortLinks": {
     "ig": "/en/guides/?src=ig",
     "tt": "/en/guides/?src=tt"
+  },
+  "knowledge": {
+    "enabled": true,
+    "triggers": [
+      "lactose",
+      "fructose",
+      "sorbitol",
+      "mannitol",
+      "GOS",
+      "fructan",
+      "histamine",
+      "caffeine",
+      "alcohol",
+      "gluten_protein",
+      "egg",
+      "soy",
+      "capsaicin",
+      "additives_sulfites"
+    ]
   },
   "robots": {
     "allow": [

@@ -61,6 +61,7 @@ redFlags:
   - "Keine Besserung nach 48 Stunden oder sechs und mehr flüssige Stühle am Tag"
   - "Schleim oder Eiter auf dem Stuhl"
   - "Erbrechen oder Unterzucker nach Obst oder Süßem (Verdacht auf erbliche Fruktoseintoleranz)"
+triggers: []
 draft: false
 ---
 Durchfall nach dem Essen ist häufig und meist harmlos: Eine Magen-Darm-Infektion ist in der Regel nach wenigen Tagen bis einer Woche überstanden, und eine Nahrungsmittelunverträglichkeit kann einige Stunden nach einer Mahlzeit zu weichem Stuhl führen [1] [8]. Kommt er immer wieder direkt nach dem Essen, ist ein Reizdarm eine mögliche Erklärung [9]. Unverträglichkeiten wie Laktose oder Fruktose zeigen sich oft erst Stunden später, und auch Zuckeralkohole wie Sorbit, Koffein oder Alkohol lohnen einen Blick [5] [7] [8]. Oft übersehen wird ein Gallensäureverlust-Syndrom [7]. Blut im Stuhl, starke Schmerzen, Zeichen von Flüssigkeitsmangel oder Durchfall, der 4 Wochen oder länger anhält, gehören ärztlich abgeklärt [1] [6] [7].

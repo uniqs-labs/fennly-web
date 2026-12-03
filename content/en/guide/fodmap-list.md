@@ -50,6 +50,7 @@ faq:
     a: "Many cheeses are. Monash lists hard cheeses, brie, camembert and feta as low FODMAP because they are naturally low in lactose. Soft cheeses that are high in lactose, milk and yoghurt are high in FODMAPs."
 related: [bloating-after-eating, food-diary]
 redFlags: []
+triggers: []
 draft: false
 ---
 A FODMAP list shows which foods are high in fermentable carbohydrates, such as onion, garlic, apples, milk, legumes and wheat bread, and which are low, such as carrots, oranges, hard cheese, eggs, rice and oats [1] [2]. Serving size often decides: some foods are low FODMAP in a small portion and high in a large one [5]. The list is meant for people with medically diagnosed IBS, as a swap list for a 2 to 6 week phase followed by reintroduction, not as a permanent list of banned foods [2] [3].

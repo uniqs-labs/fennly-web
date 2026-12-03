@@ -61,6 +61,7 @@ faq:
 related: [fodmap-list, gluten-sensitivity, elimination-diet]
 redFlags:
   - "Quaddeln, Schwellungen an Lippen, Zunge oder Rachen oder Atemnot nach einem Lebensmittel (sofort 112)"
+triggers: [fructan]
 draft: false
 ---
 Eine Fruktanunverträglichkeit bedeutet, dass Fruktane, also Ketten aus Fruchtzucker-Bausteinen, bei dir Beschwerden wie Blähbauch, Blähungen, Bauchschmerzen oder Durchfall auslösen. Der Dünndarm nimmt nur einen kleinen Teil der Fruktane auf, der Rest wird im Dickdarm von Bakterien vergoren [1]. Viel davon steckt in Weizen und Roggen, Zwiebel, Knoblauch, Lauch und Artischocke [2]. Einen standardisierten Test gibt es nicht [1]; Klarheit bringt am ehesten eine kurze FODMAP-arme Phase mit geplanter Wiedereinführung, nachdem eine Zöliakie ausgeschlossen ist [7] [13] [14].
