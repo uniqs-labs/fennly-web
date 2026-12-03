@@ -53,7 +53,7 @@ There is no single food intolerance test that checks for everything. The tests t
 Before choosing a test, it helps to get the terms straight, because each test only answers one kind of question.
 
 - **Food intolerance:** your body has difficulty digesting a food or an ingredient. Common symptoms are diarrhoea, bloating, gas and tummy pain, usually a few hours after eating. Your immune system is not involved, so an intolerance cannot cause a serious allergic reaction [9].
-- **Food allergy:** here the immune system reacts. In classic food allergy the body makes IgE antibodies, immune proteins that can trigger fast reactions [1]. Itchy skin, wheezing or swelling of the lips, face and eyes point to an allergy rather than an intolerance [9].
+- **Food allergy:** here the immune system reacts. In classic food allergy the body makes IgE antibodies, immune proteins that can trigger fast reactions [1]. Itchy skin, wheezing or swelling of the lips, face and eyes point to an allergy rather than an intolerance [9]. Our guide to [egg intolerance](/en/guides/egg-intolerance/) shows how to tell the two apart with eggs.
 - **Malabsorption:** a sugar such as lactose or fructose is not fully absorbed in the small intestine and reaches the large intestine. According to the European breath test guideline, this is not in itself abnormal or even unusual in healthy people. It usually only matters if it causes symptoms, and only then is it called an intolerance [5].
 
 That last point is the heart of the matter: an abnormal test result on its own does not prove that a food causes your symptoms. This applies to breath tests just as much as to allergy tests [1] [5].
