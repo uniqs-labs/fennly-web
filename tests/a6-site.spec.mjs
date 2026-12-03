@@ -72,15 +72,24 @@ test('A6 store links keep pt, ct and mt (English homepage)', async ({ page }) =>
   expect(new URL(await play.getAttribute('href')).searchParams.get('referrer')).toContain('utm_campaign=web_en');
 });
 
-test('A6 privacy page: no HTML comment ships; the reservation and topic sections are there, no TODO left', () => {
+test('A6 privacy page: no HTML comment ships, no TODO left; it names the services that run today', () => {
   const html = fs.readFileSync(path.join(dist, 'privacy/index.html'), 'utf8');
   expect(html.match(/<!--[\s\S]*?-->/g) || []).toEqual([]);
   expect(html).not.toMatch(/TODO/);
-  for (const id of ['programm-vormerkung', 'themen-abo', 'program-reservation', 'topic-updates']) {
-    expect(html, id).toMatch(new RegExp(`<h3 id="${id}">`));
-  }
+  // the database where it is (Supabase, eu-west-1)
+  expect(html).toContain('Supabase (Hosting, Datenbank, Auth, Speicher), Server in Irland (EU).');
+  expect(html).toContain('Supabase (hosting, database, auth, storage), servers in Ireland (EU).');
   // the AI provider as it runs (Gemini API), honestly including processing outside the EU
   expect(html).toContain('Google (Gemini API) analysiert Mahlzeiten');
   expect(html).toContain('außerhalb der EU');
   expect(html).toContain('outside the EU');
+  // the sign-in codes of the app go out through Resend (custom SMTP of Supabase Auth)
+  expect(html).toContain('Resend (Plus Five Five, Inc., USA): Versand der Anmelde-Codes der App per Mail.');
+  expect(html).toContain('Resend (Plus Five Five, Inc., USA): sending the app\'s sign-in codes by email.');
+  // the sign-up is closed (decision 2026-12-03): no reservation, topic or form-protection text yet,
+  // so nothing describes processing that does not happen; it comes back with the opening
+  for (const id of ['programm-vormerkung', 'themen-abo', 'formularschutz', 'program-reservation', 'topic-updates', 'form-protection']) {
+    expect(html, id).not.toContain(`id="${id}"`);
+  }
+  for (const w of ['Amazon SES', 'Cloudflare', 'Turnstile', 'Frankfurt']) expect(html, w).not.toContain(w);
 });
