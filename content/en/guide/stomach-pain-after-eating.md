@@ -92,7 +92,7 @@ A note on terms: the NHS uses "indigestion" narrowly (heartburn, fullness, feeli
 
 ## Upper stomach pain after eating: indigestion and functional dyspepsia
 
-The upper tummy is where most after-meal discomfort shows up. Doctors call it dyspepsia: pain, burning or discomfort in the upper abdomen, feeling full too soon during a meal or uncomfortably full after a small amount, often with bloating, nausea or belching [3].
+The upper tummy is where most after-meal discomfort shows up. Doctors call it dyspepsia: pain, burning or discomfort in the upper abdomen, feeling full too soon during a meal or uncomfortably full after a small amount, often with bloating, nausea or belching [3]; if nausea is your main problem, see our [guide to nausea after eating](/en/guides/nausea-after-eating/).
 
 When tests find no other cause, it is called functional dyspepsia. NIDDK describes it as a disorder of gut-brain interaction, and most cases of chronic indigestion turn out to be this [3]. The international Rome IV criteria describe two forms that can overlap: one where symptoms are triggered by meals (fullness, feeling full early), and one with upper tummy pain or burning that does not only happen after eating [11]. The British Society of Gastroenterology (BSG) estimates that functional dyspepsia affects about 7% of people in the community [13].
 

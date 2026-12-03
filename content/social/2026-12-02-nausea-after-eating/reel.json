@@ -1,0 +1,27 @@
+{
+  "music": "05-lofi-rhodes-abend.mp3",
+  "seconds": 18.5,
+  "slides": 7,
+  "tempo": 1,
+  "lufs": -14.1,
+  "truePeak": -1.9,
+  "bytes": 2711261,
+  "hook": "Leftover rice can make you feel sick.",
+  "hookQuelle": "slides.json",
+  "hookSeconds": 1.5,
+  "broll": "abend-check/08.mp4",
+  "szene": "abend-check",
+  "ki_inhalt": true,
+  "hookBox": {
+    "x1": 223,
+    "x2": 848,
+    "y1": 546,
+    "y2": 704
+  },
+  "hookCheck": {
+    "frame0": 90,
+    "frame30": 88.3,
+    "frame44": 89.7,
+    "frame45": 6.4
+  }
+}
