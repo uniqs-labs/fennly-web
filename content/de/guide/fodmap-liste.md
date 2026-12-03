@@ -52,6 +52,7 @@ faq:
     a: "Viele Käsesorten ja. Hartkäse, Brie, Camembert und Feta gelten laut Monash als FODMAP-arm, weil sie von Natur aus wenig Laktose enthalten. Weichkäse mit viel Laktose, Milch und Joghurt dagegen enthalten viel FODMAPs."
 related: [bloating-after-eating, food-diary]
 redFlags: []
+triggers: []
 draft: false
 ---
 Eine FODMAP-Liste zeigt, welche Lebensmittel viele vergärbare Kohlenhydrate enthalten, etwa Zwiebeln, Knoblauch, Äpfel, Milch, Hülsenfrüchte und Weizenbrot, und welche wenig, etwa Karotten, Orangen, Hartkäse, Eier, Reis und Haferflocken [1] [2]. Entscheidend ist oft die Portion: Manche Lebensmittel sind in kleiner Menge FODMAP-arm und in großer nicht [5]. Gedacht ist die Liste für Menschen mit ärztlich festgestelltem Reizdarm, als Tauschliste für eine Phase von 2 bis 6 Wochen mit anschließender Wiedereinführung, nicht als dauerhafte Verbotsliste [2] [3].

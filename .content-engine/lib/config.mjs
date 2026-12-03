@@ -14,6 +14,8 @@ const LANG = /^[a-z]{2}$/;
 const COLOR_KEYS = ['primary', 'primaryDark', 'background', 'surface', 'text', 'muted', 'line', 'soft'];
 // IndexNow key: public by protocol, served as /<key>.txt. 32 lowercase hex characters.
 export const INDEXNOW_KEY = /^[a-f0-9]{32}$/;
+// Trigger id of the knowledge index, the app's own name for a trigger group (e.g. "GOS").
+export const TRIGGER_ID = /^[A-Za-z][A-Za-z0-9_-]{0,39}$/;
 
 /** Release tag of an engine version: 1.0.0 -> v1, 1.1.0 -> v1.1, 1.1.2 -> v1.1.2. */
 export function engineTag(version) {
@@ -135,6 +137,14 @@ export function normalizeConfig(raw) {
   if (c.indexnow !== undefined) {
     need(INDEXNOW_KEY.test(c.indexnow?.key || ''), 'indexnow.key must be 32 lowercase hex characters (content-engine init writes it)');
   }
+  // Knowledge index (v1.8): which trigger ids articles may name, and whether the build
+  // serves /knowledge/. Without the block no article may name a trigger.
+  const k = c.knowledge === undefined ? { enabled: false, triggers: [] } : c.knowledge;
+  need(k && typeof k === 'object' && !Array.isArray(k), 'knowledge must be an object like { "enabled": true, "triggers": ["lactose"] }');
+  need(typeof k?.enabled === 'boolean', 'knowledge.enabled must be true or false');
+  need(Array.isArray(k?.triggers) && k.triggers.every((t) => TRIGGER_ID.test(t)) && new Set(k.triggers).size === k.triggers.length,
+    'knowledge.triggers must be a list of distinct ids like "lactose" (letters, digits, _ and -)');
+  c.knowledge = { enabled: k?.enabled === true, triggers: Array.isArray(k?.triggers) ? [...k.triggers] : [] };
 
   if (problems.length) {
     throw new ConfigError(`${CONFIG_FILE} has problems:\n  - ${problems.join('\n  - ')}`);

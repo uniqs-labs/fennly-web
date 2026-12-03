@@ -45,6 +45,7 @@ faq:
 related: [fodmap-list, food-diary, bloating-after-eating]
 redFlags:
   - "Bowel or ovarian cancer in your family"
+triggers: []
 draft: false
 ---
 There is no single IBS diet that works for everyone [9], but guidelines set out a clear order to try things in [1] [2]. Start with the basics: regular meals, no more than 3 cups of tea or coffee a day, less alcohol, fizzy drinks and fatty food, and no more than 3 portions of fresh fruit a day [1] [9]. Then adjust for your main symptom, for example oats and linseeds for gas and bloating or avoiding sorbitol for diarrhea [1]. Only if that is not enough is a time-limited low FODMAP diet with a dietitian the next step [1] [2] [6] [7].

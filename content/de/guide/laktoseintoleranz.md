@@ -43,6 +43,7 @@ faq:
 related: [food-intolerance-tests, fodmap-list, ibs-diet]
 redFlags:
   - "Schwellungen, Ausschlag oder Atemnot nach Milch oder Milchprodukten (Hinweis auf eine Allergie, im Notfall 112)"
+triggers: [lactose]
 draft: false
 ---
 Bei einer Laktoseintoleranz bekommst du nach Milch oder Milchprodukten Beschwerden wie Blähbauch, Blähungen, Bauchschmerzen oder Durchfall, weil dein Dünndarm den Milchzucker nicht vollständig spaltet [6]. Ganz verzichten musst du meist nicht: Die meisten Erwachsenen mit Laktoseintoleranz vertragen laut einem systematischen Review 12 bis 15 g Laktose auf einmal, das ist etwa ein Glas Milch [1]. Gereifter Käse und Butter enthalten von Natur aus kaum Laktose [3] [8]. Ob wirklich Laktose hinter deinen Beschwerden steckt, lässt sich mit einem Atemtest klären, bei dem auch deine Beschwerden erfasst werden, denn die Selbsteinschätzung liegt oft daneben [3] [4] [6].

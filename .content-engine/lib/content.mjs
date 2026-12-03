@@ -10,7 +10,7 @@ import { SOCIAL_DIR } from './social.mjs';
 export const TITLE_MAX = 60;
 export const DESCRIPTION_MAX = 155;
 const REQUIRED = ['title', 'description', 'lang', 'type', 'translationKey', 'published', 'reviewed', 'author', 'sources'];
-const OPTIONAL = ['reviewer', 'faq', 'related', 'draft', 'redFlags', 'image'];
+const OPTIONAL = ['reviewer', 'faq', 'related', 'draft', 'redFlags', 'image', 'triggers'];
 const KNOWN = new Set([...REQUIRED, ...OPTIONAL]);
 // Leftovers that must never go live.
 const PLACEHOLDER_RE = /\b(placeholder|platzhalter|lorem ipsum|todo|tbd|xxx)\b/i;
@@ -116,6 +116,23 @@ export function parseArticle({ file, lang, type, slug, source, config }) {
     else redFlags.push(...fm.redFlags.map((r) => r.trim()));
   }
 
+  // Trigger groups this article is mainly about (v1.8, knowledge index). Only ids from
+  // knowledge.triggers in content.config.json; an unknown id fails the build, drafts too,
+  // so a typo never reaches the app.
+  const triggers = [];
+  if (fm.triggers !== undefined && fm.triggers !== null) {
+    if (!Array.isArray(fm.triggers) || fm.triggers.some((t) => typeof t !== 'string')) err('triggers must be a list of trigger ids like [lactose], or []');
+    else {
+      const allowed = config.knowledge?.triggers || [];
+      for (const t of fm.triggers) {
+        if (!allowed.includes(t)) {
+          err(`unknown trigger "${t}" (allowed: ${allowed.length ? allowed.join(', ') : 'none, content.config.json has no knowledge.triggers'})`);
+        } else if (triggers.includes(t)) err(`triggers lists "${t}" twice`);
+        else triggers.push(t);
+      }
+    }
+  }
+
   let image = null;
   if (fm.image !== undefined && fm.image !== null) {
     if (typeof fm.image !== 'string' || !fm.image.startsWith('/assets/')) err('image must be a path under /assets/');
@@ -149,6 +166,7 @@ export function parseArticle({ file, lang, type, slug, source, config }) {
       faq,
       related,
       redFlags,
+      triggers,
       image,
       draft,
       body: parsed.content,

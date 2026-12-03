@@ -43,6 +43,7 @@ faq:
 related: [food-intolerance-tests, fodmap-list, food-diary]
 redFlags:
   - "Vomiting or signs of low blood sugar after fruit, juice or sweet foods, especially if you have avoided fruit since childhood (possible hereditary form)"
+triggers: [fructose]
 draft: false
 ---
 In everyday use, fructose intolerance almost always means fructose malabsorption: your small intestine can only absorb so much fruit sugar, and what is left over is fermented by gut bacteria in the large intestine, which can cause gas, bloating, tummy pain or diarrhoea [1] [6]. A doctor can look into it with your history, a food and symptom diary and often a hydrogen breath test [1] [6] [10]. What follows is not a lifelong ban on fruit but a short phase of eating less fructose and then finding out how much you personally tolerate [6]. Keep this apart from hereditary fructose intolerance, a rare inherited condition that shows up in infancy and can damage the liver and kidneys [1] [2].

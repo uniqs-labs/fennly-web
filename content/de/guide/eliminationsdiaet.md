@@ -50,6 +50,7 @@ related: [food-intolerance-tests, fodmap-list, food-diary]
 redFlags:
   - "Quaddeln, Schwellungen an Lippen, Zunge oder Rachen oder Atemnot nach einem Lebensmittel (sofort 112)"
   - "Essen macht dir Angst, oder die Liste deiner sicheren Lebensmittel wird immer kürzer"
+triggers: []
 draft: false
 ---
 Bei einer Eliminationsdiät lässt du ein verdächtiges Lebensmittel oder eine Lebensmittelgruppe für eine kurze, feste Zeit weg, achtest darauf, ob die Beschwerden nachlassen, und isst es danach geplant wieder, um zu sehen, ob sie zurückkommen [1] [4]. Das Weglassen ist meist kurz: bei Verdacht auf eine Nahrungsmittelallergie nach der Allergie-Leitlinie in der Regel 1 bis 2 Wochen, bei der strengen Phase der FODMAP-armen Ernährung höchstens 4 bis 6 Wochen [1] [2]. Die Antwort liefert erst die Wiedereinführung [1] [5], und wenn sich nichts bessert, endet die Diät, statt immer strenger zu werden [2]. Umfangreichere Auslassdiäten gehören in die Begleitung einer Ernährungsfachkraft, und für manche Menschen passen sie ohne ärztliche Betreuung gar nicht [2] [3].
