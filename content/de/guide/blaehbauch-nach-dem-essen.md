@@ -55,6 +55,7 @@ redFlags:
   - "Erbrechen, besonders von Blut oder von Erbrochenem, das wie Kaffeesatz aussieht"
   - "Wenn du keinen Stuhlgang hast oder keine Winde ablassen kannst"
   - "Plötzliche, sehr starke Bauchschmerzen mit aufgetriebenem Bauch: sofort 112"
+triggers: []
 draft: false
 ---
 Ein Blähbauch nach dem Essen ist oft harmlos: Gas im Darm aus geschluckter Luft und aus vergärbaren Kohlenhydraten, die Darmbakterien abbauen, ist normal, besonders während und nach den Mahlzeiten [1] [2]. Häufige Verstärker sind große Mahlzeiten, hastiges Essen, Kaugummi, Kohlensäure und bestimmte Lebensmittel wie Zwiebeln, Hülsenfrüchte oder Äpfel; dazu kommen Verstopfung, Unverträglichkeiten, Zöliakie und Reizdarm [1] [2] [4]. Oft hilft es, die eigenen Auslöser zu finden, statt ohne fachlichen Rat viel wegzulassen, und bei Warnzeichen wie Gewichtsverlust, Blut im Stuhl oder starken Schmerzen ärztlich abklären zu lassen [1] [6].

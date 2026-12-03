@@ -61,6 +61,7 @@ faq:
 related: [fodmap-list, fructose-malabsorption, diarrhea-after-eating]
 redFlags:
   - "Diarrhea that lasts for weeks or keeps coming back without a clear cause"
+triggers: [sorbitol]
 draft: false
 ---
 Sorbitol intolerance means that ordinary amounts of sorbitol, a sugar alcohol found in sugar-free gum and sweets and in fruit such as apples, cherries, peaches and plums [8] [12], give you gas, bloating, tummy cramps or diarrhea [1] [2] [10]. Your gut can only absorb a limited amount of sorbitol, so even healthy people may not fully absorb large doses [7] and can get symptoms [1]. There is no well established test [7]; the most useful approach is to check labels, cut back for a short time and then reintroduce sorbitol in increasing amounts to find your own threshold [11].

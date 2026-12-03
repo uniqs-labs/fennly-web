@@ -39,6 +39,7 @@ faq:
   - q: "Can an app find my food intolerance?"
     a: "No app can diagnose a food intolerance. A diary or app can give you patterns and suspects to discuss with a GP or dietitian. The NHS says you may be asked to keep a food and symptoms diary, and that you should not cut foods out without a GP's or dietitian's advice."
 related: [food-diary, ibs-diet, food-intolerance-tests]
+triggers: []
 draft: false
 ---
 Bearable and Fennly both help you link what you do with how you feel, but they are built for different jobs. Bearable is a broad symptom and mood tracker for any chronic health issue, where you can log almost anything, from medication and sleep to meals, and look for correlations [1] [5]. Fennly is a food and symptom diary: it breaks each meal into ingredients, assigns them to 14 trigger categories and shows likely suspects after a few days. If you track several conditions, mood or medication, Bearable is likely the better fit; if your main question is which foods are behind your gut symptoms, Fennly is built for that.

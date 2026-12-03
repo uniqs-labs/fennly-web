@@ -59,6 +59,7 @@ faq:
 related: [fodmap-list, gluten-sensitivity, elimination-diet]
 redFlags:
   - "Hives, swelling of the lips, tongue or throat, or trouble breathing after a food (call your local emergency number)"
+triggers: [fructan]
 draft: false
 ---
 Fructan intolerance means that fructans, chains of fructose units found in many plant foods, cause symptoms such as bloating, gas, tummy pain or diarrhea for you. Your small intestine absorbs only a small share of fructans, and gut bacteria ferment the rest in the large intestine [1]. Wheat and rye, onion, garlic, leek and artichoke are among the richest sources [2]. There is no standardized test [1]; the most useful approach is a short low FODMAP phase with planned reintroduction, once coeliac disease has been ruled out [7] [13] [14].

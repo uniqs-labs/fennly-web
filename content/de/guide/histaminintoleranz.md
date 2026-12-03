@@ -43,6 +43,7 @@ faq:
 related: [food-diary, bloating-after-eating, fodmap-list]
 redFlags:
   - "Atemnot, Schwellungen an Lippen, Zunge oder Rachen oder Kreislaufprobleme nach dem Essen (sofort 112)"
+triggers: [histamine]
 draft: false
 ---
 Eine Histaminintoleranz ist der Verdacht, dass Histamin aus dem Essen Beschwerden wie Hautrötung, Juckreiz, Übelkeit, Durchfall oder Bauchschmerzen auslöst [1]. Ob und wie oft es sie wirklich gibt, ist unklar [1] [3]: Die Leitlinie der deutschsprachigen Allergie-Fachgesellschaften hält die Beweislage für einen ursächlichen Zusammenhang für begrenzt und widersprüchlich, und einen verlässlichen Test gibt es nicht, auch nicht die Messung des Enzyms DAO im Blut [1]. Statt dauerhaft lange Verbotslisten zu befolgen, empfiehlt sie, zuerst andere Ursachen abzuklären und dann eine begleitete Ernährungsumstellung in drei Phasen mit gezielter Wiedereinführung zu machen [1].

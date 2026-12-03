@@ -46,6 +46,7 @@ related: [food-intolerance-tests, fodmap-list, ibs-diet]
 redFlags:
   - "Iron, vitamin B12 or folate deficiency with no clear cause"
   - "Swelling, a rash or trouble breathing after wheat (a possible allergy; in an emergency call 999 in the UK or 911 in the US)"
+triggers: [gluten_protein]
 draft: false
 ---
 Stomach aches, bloating, wind or diarrhoea after foods made with wheat, barley or rye can come from coeliac disease, a wheat allergy, non-coeliac gluten sensitivity, or another condition such as IBS or lactose intolerance [1] [9] [10]. The single most important step: get tested for coeliac disease before you cut out gluten, because the tests are only accurate while you are still eating it [2] [3]. If coeliac disease is ruled out, look closer. Studies suggest that for many people who feel sensitive to gluten, fermentable carbohydrates in wheat or the expectation that gluten will make them ill play a big part, rather than gluten itself [5] [6].

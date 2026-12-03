@@ -53,6 +53,7 @@ redFlags:
   - "Vomiting, especially vomiting blood or vomit that looks like coffee grounds"
   - "Being unable to poo or pass wind"
   - "Sudden, severe stomach pain with a swollen tummy: call 999 in the UK or your local emergency number"
+triggers: []
 draft: false
 ---
 Bloating after eating is often harmless: some gas from swallowed air and from gut bacteria breaking down undigested carbohydrates is normal, especially during and after meals [1] [2]. It tends to get worse with large meals, eating quickly, chewing gum, fizzy drinks and certain foods such as onion, beans or apples, and it can also come from constipation, food intolerance, coeliac disease or irritable bowel syndrome (IBS) [1] [2] [4]. It often helps to find your own triggers rather than cutting out long lists of foods without advice, and to get checked if you have warning signs such as weight loss, blood in your stool or severe pain [1] [6].

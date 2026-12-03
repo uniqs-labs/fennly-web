@@ -47,6 +47,7 @@ faq:
   - q: "Is a food diary app better than a paper diary?"
     a: "Not automatically. Paper is free and flexible, but entries are easily filled in later from memory. An app adds timestamps and can analyse links across several days, but check where your data is stored and correct any automatic entries."
 related: [bloating-after-eating, food-intolerance-tests, ibs-diet]
+triggers: []
 draft: false
 ---
 A food diary only shows useful patterns if you write things down as they happen: what you ate and drank, how much and when, plus when symptoms started, how strong they were, and how stressed and rested you felt. Food intolerance symptoms usually start a few hours after eating and can last for hours or days [1], so on a bad day you need to look back at yesterday too, not just your last meal. Keep the diary for several weeks and treat what it shows as a lead to check with a doctor or dietitian, not as a diagnosis.

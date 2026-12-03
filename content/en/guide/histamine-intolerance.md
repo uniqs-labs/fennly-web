@@ -43,6 +43,7 @@ faq:
 related: [food-diary, bloating-after-eating, fodmap-list]
 redFlags:
   - "Trouble breathing, swelling of the lips, tongue or throat, or feeling faint after eating (call your emergency number now)"
+triggers: [histamine]
 draft: false
 ---
 Histamine intolerance is the suspicion that histamine in food triggers symptoms such as flushing, itching, nausea, diarrhoea or tummy pain [1]. Whether and how often it really occurs is unclear [1] [3]: the guideline of the German-speaking allergy societies calls the evidence for a causal link limited and contradictory, and there is no reliable test, including the blood test for the enzyme DAO [1]. Rather than following long lists of banned foods for good, the guideline recommends ruling out other causes first and then a supervised three-phase diet change with planned reintroduction [1].
