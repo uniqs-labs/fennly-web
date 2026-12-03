@@ -1,5 +1,6 @@
-// A5: seat card, activity, deadline, buttons and the mobile bar follow copy sections 2, 13 and 14
-// with mocked availability; no horizontal scroll at 390/820/1440.
+// A5: seat card, activity, deadline, buttons and the mobile bar follow copy sections 2 and 14 with
+// mocked availability; the sign-up is closed (the note instead of the form, copy section 13 waits);
+// no horizontal scroll at 390/820/1440.
 import { test, expect } from '@playwright/test';
 import { PAGES, availability, mockApi } from './helpers.mjs';
 
@@ -112,40 +113,31 @@ test('A5 poll every 60 s only while visible', async ({ page }) => {
   expect(gets()).toBe(2);
 });
 
-// Double-Opt-in: the form only ever gets "pending" (check your mail) or an error; ok and wait come
-// on the confirmation page after the click (a10-bestaetigen.spec.mjs).
-const FORM = [
-  { result: 'pending', status: 200, text: 'Fast geschafft: Wir haben dir eine Mail geschickt. Bitte bestätige deine Vormerkung mit dem Link darin, erst dann ist dein Platz vorgemerkt. Keine Mail da? Schau im Spam-Ordner nach. Bist du schon vorgemerkt, bekommst du keine neue Mail.' },
-  { result: 'err', status: 429, text: 'Das hat leider nicht geklappt. Bitte versuch es gleich noch einmal.' },
-];
-for (const f of FORM) {
-  test(`A5 form answer ${f.result}`, async ({ page }) => {
+// The sign-up is closed (decision 2026-12-03): instead of the form the page says
+// "Anmeldung öffnet bald." The seat card keeps polling; nothing can be sent.
+for (const url of PAGES) {
+  test(`A5 ${url} sign-up closed: the note instead of the form, only GETs reach the API`, async ({ page }) => {
+    const errors = [];
+    page.on('pageerror', (e) => errors.push(e.message));
     await page.clock.setFixedTime(NOW);
-    const state = { get: availability({ seats_left: 18 }), post: { status: f.status, body: { result: f.result, ...(f.result === 'err' ? { reason: 'rate' } : { availability: availability({ seats_left: 18 }) }) } } };
+    const state = { get: availability({ seats_left: 18 }), post: { status: 200, body: { result: 'pending' } } };
     await mockApi(page, state);
-    await page.goto('/bauch-reset/?utm_source=newsletter&utm_campaign=jan');
-    await page.fill('input[name=first_name]', 'Test');
-    await page.fill('input[name=email]', 'test@example.test');
-    await page.check('input[name=privacy]');
-    await page.click('#res button[type=submit]');
-    await expect(page.locator(`.msg[data-msg="${f.result}"]`)).toBeVisible();
-    await expect(page.locator(`.msg[data-msg="${f.result}"]`)).toHaveText(f.text);
-    await expect(page.locator('.msg:visible')).toHaveCount(1);
-    const post = JSON.parse(state.calls.find((c) => c.method === 'POST').body);
-    expect(post).toEqual({ cohort: 'jan-2027', first_name: 'Test', email: 'test@example.test', variant: 'guided', privacy: true, opt_in: false, website: '', utm: { source: 'newsletter', campaign: 'jan' } });
+    await page.goto(url);
+    await expect(page.locator('.seat-main')).toHaveText('Noch 18 von 25 begleiteten Plätzen frei');
+    const box = page.locator('#vormerken');
+    await expect(box.locator('.form-h')).toHaveText('Platz vormerken');
+    await expect(box.locator('.soon')).toBeVisible();
+    await expect(box.locator('.soon')).toHaveText('Anmeldung öffnet bald.');
+    await expect(page.locator('form, input, select, textarea, button, .msg')).toHaveCount(0);
+    // the buttons that point here land on the note
+    await page.locator('.hero a.btn[href="#vormerken"]').click();
+    await expect(box.locator('.soon')).toBeInViewport();
+    await page.waitForTimeout(300);
+    expect(state.calls.length).toBeGreaterThan(0);
+    expect(state.calls.filter((c) => c.method !== 'GET')).toEqual([]);
+    expect(errors).toEqual([]);
   });
 }
-
-test('A5 form needs the privacy box before it sends', async ({ page }) => {
-  const state = { get: availability() };
-  await mockApi(page, state);
-  await page.goto('/bauch-reset/');
-  await page.fill('input[name=first_name]', 'Test');
-  await page.fill('input[name=email]', 'test@example.test');
-  await page.click('#res button[type=submit]');
-  await page.waitForTimeout(300);
-  expect(state.calls.filter((c) => c.method === 'POST')).toHaveLength(0);
-});
 
 test.describe('A5 mobile bar at 390 px', () => {
   test.use({ viewport: { width: 390, height: 844 } });
@@ -165,7 +157,7 @@ test.describe('A5 mobile bar at 390 px', () => {
     await expect(bar).not.toHaveClass(/show/);
     await scrollTo('.method', 'start');
     await expect(bar).toHaveClass(/show/);
-    await scrollTo('#res');
+    await scrollTo('#vormerken .soon');
     await expect(bar).not.toHaveClass(/show/);
     await scrollTo('footer', 'end');
     await expect(bar).not.toHaveClass(/show/);

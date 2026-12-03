@@ -19,6 +19,8 @@ const ALLOW = [
   // and the form answer of the Double-Opt-in (decision 7a, 2026-12-02). Remove from here once the
   // copy carries them; A4 then checks them like every other unit.
   'Preise inklusive Umsatzsteuer.',
+  // Sign-up closed (decision 2026-12-03): the note stands where the form will be.
+  'Anmeldung öffnet bald.',
   'Fast geschafft: Wir haben dir eine Mail geschickt. Bitte bestätige deine Vormerkung mit dem Link darin, erst dann ist dein Platz vorgemerkt. Keine Mail da? Schau im Spam-Ordner nach. Bist du schon vorgemerkt, bekommst du keine neue Mail.',
   'Fennly ist ein Produkt der UNIQS vGmbH, Route de Mersch 140, 7432 Lintgen, Luxemburg. Fennly zeigt Muster in deinem Tagebuch. Das sind Hinweise, keine Diagnose, und sie ersetzen keine ärztliche Abklärung. Die Fotos auf dieser Seite sind mit KI erzeugte Symbolbilder und zeigen keine echten Teilnehmenden.',
 ].map(squash);
@@ -46,7 +48,9 @@ for (const url of PAGES) {
       const text = await pageText(page);
       const flat = squash(text);
 
+      // Copy section 13 is the form: while the sign-up is closed only its heading is on the page.
       const missing = copyUnits()
+        .filter((u) => u.section !== 13 || u.text === 'Platz vormerken')
         .filter((u) => (u.template ? !unitRegex(u.text).test(flat) : !flat.includes(squash(u.text))))
         .map((u) => `§${u.section}: ${u.text}`);
       expect(missing, 'copy units missing on the page').toEqual([]);

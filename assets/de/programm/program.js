@@ -5,7 +5,7 @@
  * nur solange die Seite sichtbar ist. Ohne API-Adresse (<meta name="fennly-program-api">) bleibt
  * der Stand aus dem HTML stehen und das Formular ist still gesperrt (kein Absenden, kein
  * Fehlertext); ein ruhiger Hinweis erscheint nur, wenn .msg[data-msg="off"] Text hat. Kein Cookie,
- * kein Speicher.
+ * kein Speicher. Ohne Formular (Anmeldung geschlossen) laufen nur Platzanzeige, Frist und Leiste.
  */
 (function () {
   'use strict';
@@ -270,6 +270,9 @@
 
   // Vormerk-Formular (Abschnitt 13)
   var form = document.getElementById('res');
+  // Solange die Anmeldung geschlossen ist, steht statt des Formulars nur „Anmeldung öffnet bald.“
+  // (kein Formular, nichts zu senden, kein Turnstile). Kommt das Formular zurück, läuft alles wie unten.
+  if (!form) return;
   var msgs = document.querySelectorAll('.msg');
   function show(k) {
     msgs.forEach(function (m) { m.style.display = m.getAttribute('data-msg') === k ? 'block' : 'none'; });
