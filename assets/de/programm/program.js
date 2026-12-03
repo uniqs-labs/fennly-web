@@ -313,7 +313,11 @@
     };
     (captcha ? captcha.token() : Promise.resolve(''))
       .then(function (token) {
-        if (token) body.turnstile_token = token;
+        if (captcha) {
+          // Mit Turnstile geht nie ein POST ohne Token raus, auch nicht bei einem leeren Token.
+          if (typeof token !== 'string' || !token) throw new Error('turnstile');
+          body.turnstile_token = token;
+        }
         return fetch(API, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) });
       })
       .then(function (r) { return r.json().catch(function () { return null; }); })

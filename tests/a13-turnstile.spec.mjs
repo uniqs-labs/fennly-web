@@ -30,6 +30,7 @@ window.turnstile = {
     var n = ++window.__ts.executes, p = window.__ts.p;
     setTimeout(function () {
       if (window.__ts.mode === 'error') p['error-callback']('300030');
+      else if (window.__ts.mode === 'empty') p.callback('');
       else p.callback('fake-token-' + n);
     }, 20);
   },
@@ -131,6 +132,20 @@ test('A13 a failed check sends nothing and shows the error text; the next try wo
   expect(posts(state).map((b) => b.turnstile_token)).toEqual(['fake-token-2']);
 });
 
+test('A13 an empty token is refused like a failed check: nothing is sent, the error text shows', async ({ page }) => {
+  await page.addInitScript(() => { window.__tsMode = 'empty'; });
+  await cloudflare(page);
+  await withKey(page, '/bauch-reset/');
+  const state = { get: availability(), post: PENDING };
+  await mockApi(page, state);
+  await page.goto('/bauch-reset/');
+  await fill(page);
+  await page.click('#res button[type=submit]');
+  await expect(page.locator('.msg[data-msg="err"]')).toBeVisible();
+  expect(posts(state)).toEqual([]);
+  await expect(page.locator('#res button[type=submit]')).toBeEnabled();
+});
+
 test('A13 Cloudflare blocked (e.g. a content blocker): nothing is sent, the error text shows', async ({ page }) => {
   await cloudflare(page, { block: true });
   await withKey(page, '/bauch-reset/');
@@ -188,6 +203,9 @@ test('A13 privacy page names Amazon SES with its region and what Turnstile colle
   expect(html).toContain('Amazon Web Services EMEA SARL, Luxemburg, mit dem Dienst Amazon SES');
   expect(html).toContain('Rechenzentrum in Frankfurt am Main');
   expect(html).toContain('data centre in Frankfurt, Germany');
+  // the English sentence is as complete as the German one: address, content and delivery data
+  expect(html).toContain('deine E-Mail-Adresse, den Inhalt der Mail und Versanddaten wie Zeitpunkt und Zustellstatus');
+  expect(html).toContain('your email address, the content of the email and delivery data such as time and delivery status');
   // Turnstile: the signals from Cloudflare's Turnstile privacy addendum, loaded only on use
   for (const s of ['IP-Adresse, den Fingerabdruck der verschlüsselten Verbindung (TLS), die Kennung deines Browsers (User-Agent)', 'erst, wenn du ein Formular benutzt', 'in eigener Verantwortung']) {
     expect(html).toContain(s);
