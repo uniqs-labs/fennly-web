@@ -43,6 +43,7 @@ faq:
 related: [food-diary, histamine-intolerance, fodmap-list]
 redFlags:
   - "Swelling of the lips, tongue or throat, trouble breathing or feeling faint after eating (call your emergency number now)"
+triggers: []
 draft: false
 ---
 There is no single food intolerance test that checks for everything. The tests that work answer one specific question: a hydrogen breath test for suspected lactose or fructose intolerance, a blood test for coeliac disease, IgE allergy tests, and for many suspicions cutting out a suspected food for a limited time and then reintroducing it with professional support [1] [5] [7] [9]. IgG tests, bioresonance, applied kinesiology and hair analysis are not suitable for diagnosing food intolerance, and allergy societies advise against them [1] [2] [4].

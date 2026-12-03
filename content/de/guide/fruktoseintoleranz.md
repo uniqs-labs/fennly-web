@@ -45,6 +45,7 @@ faq:
 related: [food-intolerance-tests, fodmap-list, food-diary]
 redFlags:
   - "Erbrechen oder Zeichen einer Unterzuckerung nach Obst, Saft oder Süßem, besonders wenn du Obst seit der Kindheit meidest (Verdacht auf die erbliche Form)"
+triggers: [fructose]
 draft: false
 ---
 Fruktoseintoleranz meint im Alltag fast immer eine Fruktosemalabsorption: Der Dünndarm nimmt Fruchtzucker nur begrenzt auf, und was übrig bleibt, vergären Darmbakterien im Dickdarm, mit Blähungen, Bauchschmerzen oder Durchfall als möglichen Folgen [1] [2]. Ob das bei dir dahintersteckt, klärt die Ärztin oder der Arzt mit Gespräch, Ernährungstagebuch und meist einem Wasserstoff-Atemtest [1] [2]. Danach geht es nicht um ein lebenslanges Obstverbot, sondern um eine kurze Phase mit wenig Fruktose und das schrittweise Herantasten an deine persönliche Verträglichkeit [2] [7]. Streng davon zu trennen ist die sehr seltene erbliche Fruktoseintoleranz, die schon im Säuglingsalter auffällt und Leber und Nieren schädigen kann [1] [3].

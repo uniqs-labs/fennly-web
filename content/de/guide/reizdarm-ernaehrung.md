@@ -43,6 +43,7 @@ faq:
 related: [fodmap-list, food-diary, bloating-after-eating]
 redFlags:
   - "Darmkrebs oder Eierstockkrebs in der Familie"
+triggers: []
 draft: false
 ---
 Bei Reizdarm gibt es keine Ernährung, die allen hilft, aber eine klare Reihenfolge: Zuerst kommen einfache Regeln wie regelmäßige Mahlzeiten, höchstens drei Tassen Kaffee oder Tee am Tag, weniger Alkohol, Kohlensäure und fettreiches Essen sowie höchstens drei Portionen frisches Obst täglich [1] [3]. Je nach Beschwerden helfen gezielte Anpassungen, etwa Hafer und Leinsamen bei Blähungen oder kein Sorbit bei Durchfall [1]. Erst wenn das nicht reicht, ist eine zeitlich begrenzte Low-FODMAP-Phase mit Ernährungsfachkraft der nächste Schritt [1] [2] [6] [7].

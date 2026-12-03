@@ -44,6 +44,7 @@ related: [food-intolerance-tests, fodmap-list, ibs-diet]
 redFlags:
   - "Eisen-, Vitamin-B12- oder Folsäuremangel ohne erkennbare Ursache"
   - "Schwellungen, Ausschlag oder Atemnot nach Weizen (mögliche Allergie; im Notfall 112)"
+triggers: [gluten_protein]
 draft: false
 ---
 Wenn du nach Brot, Nudeln oder Pizza Bauchschmerzen, Blähbauch oder Durchfall bekommst, kann eine Zöliakie, eine Weizenallergie oder eine Weizensensitivität dahinterstecken, aber auch eine ganz andere Ursache [1] [2]. Das Wichtigste zuerst: Lass dich auf Zöliakie testen, bevor du Gluten weglässt, denn eine glutenfreie Ernährung kann den Test verfälschen [1] [3]. Ist Zöliakie ausgeschlossen, lohnt sich ein genauer Blick: Studien deuten darauf hin, dass bei vielen Menschen, die sich für glutensensitiv halten, nicht das Gluten selbst, sondern vergärbare Kohlenhydrate im Weizen oder die Erwartung, dass Gluten schadet, eine große Rolle spielen [5] [6].

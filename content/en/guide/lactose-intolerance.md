@@ -45,6 +45,7 @@ faq:
 related: [food-intolerance-tests, fodmap-list, ibs-diet]
 redFlags:
   - "Swelling, a rash or trouble breathing after milk or dairy (a possible allergy; in an emergency call 999 in the UK or 911 in the US)"
+triggers: [lactose]
 draft: false
 ---
 Lactose intolerance means you get symptoms such as bloating, wind, tummy pain or diarrhoea after dairy, because your small intestine cannot break down all the lactose, the natural sugar in milk [6] [7]. You usually do not need to cut out dairy completely: a systematic review found that most adults with lactose intolerance tolerate 12 to 15 g of lactose at once, roughly one cup of milk [1]. Hard cheeses and butter are naturally low in lactose [3] [10]. Whether lactose is really behind your symptoms can be checked with a hydrogen breath test that also records your symptoms, because many people who think they are lactose intolerant digest lactose normally [4] [9].

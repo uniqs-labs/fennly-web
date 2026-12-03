@@ -47,6 +47,7 @@ faq:
   - q: "Ist eine App besser als ein Ernährungstagebuch auf Papier?"
     a: "Nicht automatisch. Papier ist kostenlos und flexibel, wird aber leicht nachträglich aus dem Gedächtnis ausgefüllt. Eine App setzt Zeitstempel und kann Zusammenhänge über mehrere Tage auswerten; prüfe aber, wo deine Daten gespeichert werden, und kontrolliere automatisch erkannte Einträge."
 related: [bloating-after-eating, food-intolerance-tests, ibs-diet]
+triggers: []
 draft: false
 ---
 Ein Ernährungstagebuch zeigt nur dann Muster, wenn du zeitnah notierst, was du wann und wie viel gegessen hast, wann welche Beschwerden wie stark auftraten und wie es dir mit Stress und Schlaf ging. Beschwerden einer Nahrungsmittelunverträglichkeit beginnen meist erst einige Stunden nach dem Essen und können Stunden bis Tage anhalten [1], deshalb gehört bei einem schlechten Tag auch der Vortag in den Blick. Führe das Tagebuch über mehrere Wochen und behandle das Ergebnis als Verdacht, den du mit ärztlicher oder ernährungstherapeutischer Hilfe prüfst, nicht als Diagnose.

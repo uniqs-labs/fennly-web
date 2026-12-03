@@ -35,6 +35,7 @@ faq:
   - q: "Was ist der Unterschied zwischen Cara Care und Fennly?"
     a: "Cara Care ist ein Medizinprodukt und eine digitale Gesundheitsanwendung mit einem 12-wöchigen Therapieprogramm bei diagnostiziertem Reizdarm, dessen Nutzen in einer randomisierten Studie geprüft wurde. Fennly ist kein Medizinprodukt, sondern ein Ernährungs- und Symptomtagebuch, das Mahlzeiten 14 Auslöser-Kategorien zuordnet und nach einigen Tagen Verdächtige zeigt, ausdrücklich ohne Diagnose."
 related: [ibs-diet, food-diary, fodmap-list]
+triggers: []
 draft: false
 ---
 Cara Care und Fennly lösen unterschiedliche Aufgaben. Cara Care für Reizdarm ist eine digitale Gesundheitsanwendung (DiGA), also eine App auf Rezept, mit einem 12-wöchigen Therapieprogramm für Erwachsene mit ärztlich festgestelltem Reizdarm; die gesetzliche Krankenkasse zahlt, und der Nutzen wurde in einer randomisierten Studie geprüft [1] [2] [4]. Fennly ist kein Medizinprodukt, sondern ein Ernährungs- und Symptomtagebuch, das deine Mahlzeiten Auslösern zuordnet und dir Verdächtige zeigt, ohne Diagnose. Hast du einen diagnostizierten Reizdarm und bist zwischen 18 und 70, kann Cara Care eine naheliegende Option sein; ob sie für dich passt, klärst du am besten mit deiner Praxis [2] [4].

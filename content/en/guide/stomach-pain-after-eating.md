@@ -56,6 +56,7 @@ redFlags:
   - "Yellow skin or whites of the eyes, dark pee and pale stools"
   - "Difficulty swallowing or painful swallowing"
   - "Pain in your chest, jaw, neck or arm: call your emergency number"
+triggers: []
 draft: false
 ---
 Stomach pain after eating is not always a sign of anything serious, and some of it goes away after a few days on its own. Common reasons are indigestion, trapped wind, constipation and food intolerances [1] [7]. Where it hurts and when it starts give you first clues: burning or fullness in the upper tummy during or soon after a meal points more towards indigestion, tummy pain that starts a few hours later more towards a food intolerance [2] [3] [7]. Get help straight away for sudden severe pain, vomiting blood or black, sticky stools, and see a doctor if the pain does not go away or keeps coming back [1].

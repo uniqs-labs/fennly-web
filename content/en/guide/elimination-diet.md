@@ -48,6 +48,7 @@ related: [food-intolerance-tests, fodmap-list, food-diary]
 redFlags:
   - "Hives, swelling of the lips, tongue or throat or trouble breathing after eating a food (call your emergency number now)"
   - "Food making you anxious, or your list of safe foods keeps getting shorter"
+triggers: []
 draft: false
 ---
 An elimination diet means cutting out one suspected food or food group for a short, fixed time, checking whether your symptoms improve, and then eating it again in a planned way to see if they come back [1] [4]. The cutting out is usually short: for a suspected food allergy, 1 to 2 weeks in most cases under the German allergy guideline, and no more than 4 to 6 weeks for the strict phase of low FODMAP [1] [2]. The reintroduction is what gives you the answer [1] [5], and if nothing improves, the diet should end rather than grow [2]. Broader exclusion diets work best with a dietitian, and some people should not try them at all without medical support [2] [3].

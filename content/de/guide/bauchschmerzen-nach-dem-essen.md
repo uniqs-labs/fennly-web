@@ -62,6 +62,7 @@ redFlags:
   - "Gelbe Haut oder gelbes Augenweiß, dunkler Urin und heller Stuhl"
   - "Schmerzen beim Schlucken oder Schluckbeschwerden"
   - "Schmerzen in Brust, Kiefer, Hals oder Arm: sofort 112"
+triggers: []
 draft: false
 ---
 Bauchschmerzen nach dem Essen sind nicht immer ein Zeichen für etwas Ernstes, und manche gehen nach einigen Tagen von selbst weg. Häufige Gründe sind Verdauungsbeschwerden, eingeschlossene Winde, Verstopfung und Unverträglichkeiten [5] [9]. Wo es weh tut und wann es anfängt, gibt erste Hinweise: Druck und Brennen im Oberbauch während oder kurz nach dem Essen passen eher zu Verdauungsbeschwerden des Magens, Bauchschmerzen erst einige Stunden später eher zu einer Unverträglichkeit [6] [7] [9]. Hilfe brauchst du sofort bei plötzlichen, sehr starken Schmerzen, Bluterbrechen oder schwarzem Stuhl, und ärztlich abklären lassen solltest du Schmerzen, die nicht weggehen oder immer wiederkommen [5].

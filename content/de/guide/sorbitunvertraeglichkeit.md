@@ -65,6 +65,7 @@ faq:
 related: [fodmap-list, fructose-malabsorption, diarrhea-after-eating]
 redFlags:
   - "Durchfall, der wochenlang anhält oder ohne klaren Grund immer wiederkommt"
+triggers: [sorbitol]
 draft: false
 ---
 Eine Sorbitunverträglichkeit bedeutet, dass dir schon übliche Mengen Sorbit Blähungen, Blähbauch, Bauchkrämpfe oder Durchfall bereiten. Sorbit ist ein Zuckeralkohol, der in zuckerfreien Kaugummis und Bonbons steckt und von Natur aus in Obst wie Äpfeln, Kirschen, Pfirsichen und Pflaumen [8] [12]; typische Beschwerden sind Gas, Blähbauch, Krämpfe und Durchfall [1] [2] [10]. Der Darm kann nur eine begrenzte Menge Sorbit aufnehmen, deshalb nehmen auch Gesunde große Mengen oft nicht vollständig auf [7] und können Beschwerden bekommen [1]. Einen gut etablierten Test gibt es nicht [7]; am meisten bringt es, Etiketten zu lesen, Sorbit kurz zu reduzieren und es dann mit steigenden Mengen wieder einzuführen, um deine eigene Grenze zu finden [11].

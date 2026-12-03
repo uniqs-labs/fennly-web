@@ -64,6 +64,7 @@ redFlags:
   - "A stiff neck with pain looking at bright lights, or a sudden, severe headache: call your emergency number"
   - "You cannot keep fluids down or have been vomiting for more than 2 days"
   - "Difficulty swallowing, or yellow skin or whites of the eyes"
+triggers: []
 draft: false
 ---
 Feeling sick after eating is common and usually goes away on its own [1]. A common cause is indigestion or functional dyspepsia, where the stomach may not relax and expand normally with food, so you feel full too soon and nauseous [2] [3]. Sudden nausea a few hours after a meal, perhaps with vomiting or diarrhea, can point to food poisoning, for example from leftover rice [4] [5]; other possible causes include a food intolerance, gallstones or a stomach that empties too slowly [7] [8] [9]. Get help straight away if the nausea comes with chest pain or shortness of breath, and see a doctor if it keeps coming back or does not get better in a few days [1].
