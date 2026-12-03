@@ -1,0 +1,27 @@
+{
+  "music": "02-piano-pads-puls.mp3",
+  "seconds": 18.5,
+  "slides": 7,
+  "tempo": 0.9824,
+  "lufs": -14,
+  "truePeak": -2,
+  "bytes": 2965634,
+  "hook": "It might not be the eggs.",
+  "hookQuelle": "slides.json",
+  "hookSeconds": 1.5,
+  "broll": "verdaechtige/05.mp4",
+  "szene": "verdaechtige",
+  "ki_inhalt": true,
+  "hookBox": {
+    "x1": 141,
+    "x2": 930,
+    "y1": 589,
+    "y2": 668
+  },
+  "hookCheck": {
+    "frame0": 41.5,
+    "frame30": 46.4,
+    "frame44": 46.6,
+    "frame45": 6.3
+  }
+}
