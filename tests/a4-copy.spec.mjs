@@ -9,10 +9,10 @@ import { PAGES, availability, mockApi } from './helpers.mjs';
 // Visible page text that is not copy: navigation, footer, a design heading, a form legend and the
 // store buttons.
 const ALLOW = [
-  'Fragen', 'Ratgeber', 'Datenschutz', 'AGB', 'Impressum', 'Kontakt', 'English',
+  'Fragen', 'Ratgeber', 'Datenschutz', 'AGB', 'Impressum', 'Kontakt',
   'Für wen ist das Programm?', // section 10 has no Überschrift in the copy; design v2 heading
   'Deine Variante', // visually hidden legend of the variant choice (accessibility)
-  // Store buttons in the footer: labels from the German block of the homepage (index.html);
+  // Store buttons in the footer: labels as on the former German homepage block;
   // the small line is uppercase by CSS, innerText returns it that way.
   'Laden im', 'LADEN IM', 'App Store', 'Jetzt bei', 'JETZT BEI', 'Google Play',
   // DRAFTS until the copy (landingpage-texte.md) has them: the VAT line (decision F5, 2026-12-02)
