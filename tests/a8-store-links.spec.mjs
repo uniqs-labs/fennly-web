@@ -1,5 +1,5 @@
 // A8: /bauch-reset/ and /de/ show the way to the free app: App Store and Google Play buttons with
-// the labels of the German homepage block, tagged like on the homepage (pt, ct, mt for Apple,
+// the labels of the former German homepage block, tagged the same way (pt, ct, mt for Apple,
 // referrer for Play; web_de, or gads_de for a paid click).
 import { test, expect } from '@playwright/test';
 import { PAGES, availability, mockApi } from './helpers.mjs';
