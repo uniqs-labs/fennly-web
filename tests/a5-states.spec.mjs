@@ -167,11 +167,11 @@ test.describe('A5 mobile bar at 390 px', () => {
 });
 
 for (const width of [390, 820, 1440]) {
-  for (const url of [...PAGES, '/']) {
+  for (const url of PAGES) {
     test(`A5 no horizontal scroll at ${width} px on ${url}`, async ({ page }) => {
       await page.setViewportSize({ width, height: 900 });
       await mockApi(page, { get: availability({ seats_left: 3 }) });
-      await page.goto(url === '/' ? '/?lang=en' : url);
+      await page.goto(url);
       const [sw, iw] = await page.evaluate(() => [document.documentElement.scrollWidth, innerWidth]);
       expect(sw).toBeLessThanOrEqual(iw);
     });

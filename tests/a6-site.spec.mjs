@@ -1,6 +1,6 @@
 // A6: the built site (dist/) sets no cookie; robots.txt allows the search and AI crawlers (goal
-// item 6), nothing says noarchive, every sitemap entry has a lastmod; store links keep pt, ct and mt.
-// The Google tag and the language switch have their own spec files (a6-google-tag, a7-sprachweiche),
+// item 6), nothing says noarchive, every sitemap entry has a lastmod (store links: A8).
+// The Google tag and the German-only homepage have their own spec files (a6-google-tag, a7-startseite),
 // so each change can be reverted together with its test.
 import { test, expect } from '@playwright/test';
 import fs from 'node:fs';
@@ -56,20 +56,6 @@ test('A6 sitemap: every entry has a lastmod, the program page is in it', () => {
   expect(urls.length).toBeGreaterThan(5);
   expect(urls.filter((u) => !/<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/.test(u))).toEqual([]);
   expect(xml).toContain('<loc>https://fennly.app/bauch-reset/</loc>');
-});
-
-test('A6 store links keep pt, ct and mt (English homepage)', async ({ page }) => {
-  await page.goto('/?lang=en');
-  const apple = page.locator('a.store[href*="apps.apple.com"]');
-  expect(await apple.count()).toBeGreaterThan(0);
-  for (const a of await apple.all()) {
-    const u = new URL(await a.getAttribute('href'));
-    expect(u.searchParams.get('pt')).toBe('129105472');
-    expect(u.searchParams.get('ct')).toBe('web_en');
-    expect(u.searchParams.get('mt')).toBe('8');
-  }
-  const play = page.locator('a.store[href*="play.google.com"]').first();
-  expect(new URL(await play.getAttribute('href')).searchParams.get('referrer')).toContain('utm_campaign=web_en');
 });
 
 test('A6 privacy page: no HTML comment ships, no TODO left; it names the services that run today', () => {

@@ -12,5 +12,12 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/de/",
+      "permanent": true
+    }
   ]
 }

@@ -222,11 +222,6 @@
   },
   "sitemap": {
     "pages": {
-      "/": {
-        "lastmod": "2026-12-02",
-        "changefreq": "weekly",
-        "priority": 1
-      },
       "/bauch-reset/": {
         "lastmod": "2026-12-02",
         "changefreq": "daily",

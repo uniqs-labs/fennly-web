@@ -18,7 +18,7 @@ test('A11 the imprint has the company details in both languages', () => {
   expect(fs.readFileSync(path.resolve('dist/sitemap.xml'), 'utf8')).toContain('<loc>https://fennly.app/impressum/</loc>');
 });
 
-for (const url of ['/?lang=en', '/bauch-reset/', '/de/', '/privacy/', '/terms/', '/bauch-reset/bestaetigen/']) {
+for (const url of ['/bauch-reset/', '/de/', '/privacy/', '/terms/', '/bauch-reset/bestaetigen/']) {
   test(`A11 footer link to the imprint on ${url}`, async ({ page }) => {
     await mockApi(page, { get: availability() });
     await page.goto(url);
