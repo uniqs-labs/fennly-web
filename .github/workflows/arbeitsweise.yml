@@ -1,0 +1,61 @@
+# How we build here: one short job, only on pull requests that touch these files. Checks that AGENTS.md exists,
+# CLAUDE.md only points to it, docs/standards/bauen.md exists, and every new or changed spec under docs/specs/ has a
+# "Read" section (German: "Gelesen").
+name: How we build
+on:
+  pull_request:
+    paths:
+      - AGENTS.md
+      - CLAUDE.md
+      - docs/standards/**
+      - docs/specs/**
+      - .github/workflows/arbeitsweise.yml
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Check
+        shell: bash
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          set -euo pipefail
+          fail=0
+          test -s AGENTS.md || { echo "::error::AGENTS.md is missing"; fail=1; }
+          if [ ! -e CLAUDE.md ]; then
+            echo "::error::CLAUDE.md is missing (it must contain only @AGENTS.md)"; fail=1
+          elif [ "$(tr -d '[:space:]' < CLAUDE.md)" != "@AGENTS.md" ]; then
+            echo "::error::CLAUDE.md must contain only @AGENTS.md"; fail=1
+          fi
+          test -s docs/standards/bauen.md || { echo "::error::docs/standards/bauen.md is missing"; fail=1; }
+          # same rule as the room's bin/zeige: a "Read" (Gelesen) heading or "Read:" line with real content after it,
+          # outside code blocks
+          files=$(git -c core.quotePath=false diff -z --no-renames --name-only --diff-filter=AM "$BASE" HEAD -- 'docs/specs/*.md' | base64 -w0)
+          python3 - "$files" <<'PY' || fail=1
+          import base64, re, sys
+          head = re.compile(r"^[ \t]*#{1,6}[ \t]+(?:Gelesene?\b|Read(?=[ \t]*(?:$|:|\()))[^\n]*$", re.I | re.M)
+          line = re.compile(r"^[ \t]*(?:[-*+][ \t]+)?(?:\*\*|__)?(?:Gelesene?|Read)(?:[ \t]*:[ \t]*(?:\*\*|__)?|(?:\*\*|__)[ \t]*:)", re.I | re.M)
+          def has_read(text):
+              text = re.sub(r"(?ms)^[ \t]*(```|~~~).*?^[ \t]*\1[^\n]*$", "", text)
+              for m in list(head.finditer(text)) + list(line.finditer(text)):
+                  rest = text[m.end():]
+                  nxt = re.search(r"^[ \t]*#{1,6}[ \t]", rest, re.M)
+                  body = re.sub(r"[\s*_:>\-+.]", "", rest[:nxt.start()] if nxt else rest)
+                  if len(body) >= 3 and body.lower() not in ("todo", "tbd", "folgt", "offen", "nichts", "keine"):
+                      return True
+              return False
+          bad = 0
+          for f in filter(None, base64.b64decode(sys.argv[1]).decode("utf-8", "surrogateescape").split("\0")):
+              if not has_read(open(f, encoding="utf-8", errors="replace").read()):
+                  print(f"::error file={f}::spec without a Read (Gelesen) section with content")
+                  bad = 1
+          sys.exit(bad)
+          PY
+          exit $fail
