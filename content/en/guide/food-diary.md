@@ -1,136 +1,170 @@
 ---
-title: "Food diary: how to keep one that spots likely triggers"
-description: "What a food intolerance diary must record to reveal triggers: timing, amounts, symptoms, stress, sleep. Free template and honest paper vs app comparison."
+title: "Food and symptom diary: free template and how to read it"
+description: "Copy a free food and symptom diary template, use a worked 14-day example to find likely intolerance triggers, and decide between paper and an app."
 lang: en
 type: guide
 translationKey: food-diary
 published: 2026-11-13
-reviewed: 2026-11-20
+reviewed: 2026-12-29
 author: "Fennly editorial team (UNIQS)"
 reviewer: ""
 sources:
   - title: "NHS: Food intolerance (2026)"
     url: "https://www.nhs.uk/conditions/food-intolerance/"
-  - title: "Catassi C et al.: Diagnosis of Non-Celiac Gluten Sensitivity (NCGS): The Salerno Experts' Criteria (2015)"
-    url: "https://doi.org/10.3390/nu7064966"
-  - title: "NICE: Irritable bowel syndrome in adults: diagnosis and management, CG61 (2008, updated 2017)"
-    url: "https://www.nice.org.uk/guidance/cg61/chapter/Recommendations"
-  - title: "Stone AA, Shiffman S, Schwartz JE, Broderick JE, Hufford MR: Patient non-compliance with paper diaries (2002)"
+  - title: "Royal Free London NHS Foundation Trust: Adult food diary, information for patients (PDF)"
+    url: "https://www.royalfree.nhs.uk/application/files/3017/3252/9362/RFL930_adult_food_diary.pdf"
+  - title: "Clevers E et al.: Food-symptom diaries can generate personalized lifestyle advice for managing gastrointestinal symptoms: A pilot study (2020)"
+    url: "https://doi.org/10.1111/nmo.13820"
+  - title: "Clevers E et al.: Relations between food intake, psychological distress, and gastrointestinal symptoms: A diary study (2019)"
+    url: "https://doi.org/10.1177/2050640619839859"
+  - title: "Zia JK et al.: The feasibility, usability, and clinical utility of traditional paper food and symptom journals for patients with irritable bowel syndrome (2017)"
+    url: "https://doi.org/10.1111/nmo.12935"
+  - title: "Zia J et al.: Inter-Rater Reliability of Provider Interpretations of Irritable Bowel Syndrome Food and Symptom Journals (2017)"
+    url: "https://doi.org/10.3390/jcm6110105"
+  - title: "Stone AA et al.: Patient non-compliance with paper diaries (2002)"
     url: "https://doi.org/10.1136/bmj.324.7347.1193"
   - title: "Shaukat A et al.: Systematic review: effective management strategies for lactose intolerance (2010)"
     url: "https://doi.org/10.7326/0003-4819-152-12-201006150-00241"
-  - title: "Vasant DH et al.: British Society of Gastroenterology guidelines on the management of irritable bowel syndrome (2021)"
-    url: "https://doi.org/10.1136/gutjnl-2021-324598"
-  - title: "Monash University: A guide to reintroduction using the Monash University FODMAP Diet App (2026)"
-    url: "https://monashfodmap.com/documents/208/Monash_FODMAP_Resource_-_Step_2_Reintroduction.pdf"
+  - title: "NICE: Irritable bowel syndrome in adults: diagnosis and management, CG61 (2008, updated 2017)"
+    url: "https://www.nice.org.uk/guidance/cg61/chapter/Recommendations"
+  - title: "NHS: Symptoms of IBS (2025)"
+    url: "https://www.nhs.uk/conditions/irritable-bowel-syndrome-ibs/symptoms/"
   - title: "Buchanan DT et al.: Sleep measures predict next-day symptoms in women with irritable bowel syndrome (2014)"
     url: "https://doi.org/10.5664/jcsm.4038"
   - title: "NICE: Coeliac disease: recognition, assessment and management, NG20 (2015)"
     url: "https://www.nice.org.uk/guidance/ng20/chapter/Recommendations"
   - title: "Stapel SO et al.: Testing for IgG4 against foods is not recommended as a diagnostic tool: EAACI Task Force Report (2008)"
     url: "https://doi.org/10.1111/j.1398-9995.2008.01705.x"
-  - title: "NHS: Symptoms of irritable bowel syndrome (IBS) (2026)"
-    url: "https://www.nhs.uk/conditions/irritable-bowel-syndrome-ibs/symptoms/"
-  - title: "NHS: Irritable bowel syndrome (IBS) (2026)"
-    url: "https://www.nhs.uk/conditions/irritable-bowel-syndrome-ibs/"
-  - title: "NHS: Coeliac disease (2026)"
-    url: "https://www.nhs.uk/conditions/coeliac-disease/"
+  - title: "Worm M et al.: Update of the S2k guideline on the management of IgE-mediated food allergies (2021)"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8276640/"
 faq:
-  - q: "How long should you keep a food diary?"
-    a: "The guidelines cited here do not set a fixed length. Plan on several weeks so you have enough good and bad days to compare and can catch symptoms that start late or last a day or two. If you start an elimination diet with a dietitian, keep the diary going through the whole test phase."
+  - q: "How long should you keep a food and symptom diary?"
+    a: "There is no single agreed length. A 2021 German food allergy guideline suggests 2 to 3 weeks for ongoing symptoms, while one NHS hospital asks for 3 days before a dietitian appointment. In the food diary studies we cite, the length ranged from 9 days of logging to a median of about 5 weeks. If you want to compare good and bad days yourself, 2 weeks is a sensible minimum in our view, and longer if your symptoms are infrequent."
   - q: "What should you write in a food and symptom diary?"
-    a: "Record the time, exactly what you ate and drank and how much, and any symptoms with their time and a 0 to 10 severity score. Add your stress level and sleep, plus infections, new medicines and alcohol. List ingredients rather than dish names, for example the onion and garlic in a sauce."
+    a: "Write down the time, what you ate and drank with ingredients and amounts, and each symptom with its start, severity and end. Add bowel movements, medicines, sleep, stress and anything unusual such as an infection. Note good days too, because you need them for comparison."
   - q: "Can a food diary diagnose a food intolerance?"
-    a: "No. A diary gives you patterns and suspects, not a diagnosis. A suspicion is best checked with a doctor and, where it makes sense, a time-limited elimination diet followed by reintroduction under professional guidance."
-  - q: "Are IgG food intolerance tests accurate?"
-    a: "They are not recommended. The European Academy of Allergy and Clinical Immunology advises against IgG4 food tests for food-related complaints, because these antibodies mainly reflect repeated exposure to a food. The NHS also says some tests you can buy that claim to diagnose food intolerances are not recommended, because there is limited evidence that they are accurate."
-  - q: "Is a food diary app better than a paper diary?"
-    a: "Not automatically. Paper is free and flexible, but entries are easily filled in later from memory. An app adds timestamps and can analyse links across several days, but check where your data is stored and correct any automatic entries."
-related: [bloating-after-eating, food-intolerance-tests, ibs-diet]
+    a: "No. A diary shows patterns and suspects, not causes. A GP or dietitian can use it to decide whether tests, or a short period without one food followed by eating it again, make sense."
+  - q: "Is a food diary app better than paper?"
+    a: "Not automatically. In a small study, 17 people with IBS completed every 3-day paper journal they were asked to keep. Paper makes it easier to fill in entries later from memory, while an app can remind you and do the comparing. Choose the one you will really use right after eating."
+related: [elimination-diet, food-intolerance-tests, ibs-diet]
 triggers: []
 draft: false
 ---
-A food diary only shows useful patterns if you write things down as they happen: what you ate and drank, how much and when, plus when symptoms started, how strong they were, and how stressed and rested you felt. Food intolerance symptoms usually start a few hours after eating and can last for hours or days [1], so on a bad day you need to look back at yesterday too, not just your last meal. Keep the diary for several weeks and treat what it shows as a lead to check with a doctor or dietitian, not as a diagnosis.
+A food and symptom diary is a running log of what you eat and drink, when, how much, and what your body does afterwards. Copy the template below, fill it in as you go for at least 2 weeks, then compare your bad days with your good ones. The food worth a closer look is not simply the last one you ate before a flare, but the one that turns up clearly more often before bad days than before good days. That gives you a suspect to discuss with a doctor or dietitian, not a diagnosis.
 
-## What should a food diary include?
+## Free food and symptom diary template
 
-The NHS notes that if a GP suspects a food intolerance, you may be asked to keep a food and symptom diary [1]. To show patterns, every entry needs:
+Copy this blank table into a document or spreadsheet, or print it. Use one row per meal, drink, symptom or bowel movement, and start a new table each day.
 
-- **Time:** for every meal, snack and drink. Without it, you cannot tell what came before a flare.
-- **What exactly, and how much:** not "pasta" but "large bowl of pasta with tomato sauce, onion and garlic". Sauces, dressings, spice mixes, chewing gum and drinks all count.
-- **Symptoms, with time and severity:** a 0 to 10 scale works well. The Salerno criteria for gluten sensitivity use the same idea, with main symptoms rated from 1 to 10 [2].
-- **Bowel habits,** if they change. NICE notes that the Bristol Stool Form Scale, a chart of stool types, can help people describe them [3].
-- **Stress and sleep:** a 0 to 10 stress score, hours slept, and whether the night was good or bad.
-- **Anything else that varies:** infections, new medicines, alcohol, exercise, your period.
+**Date:** ____ **Hours slept:** ____ **Cycle day, if relevant:** ____
 
-Log entries straight after eating, not from memory at bedtime: recall is unreliable and full of inaccuracies and biases [4].
+| Time | Food and drink, with amounts | Symptom (0 to 10) or stool type (1 to 7) | Symptom ended | Stress (0 to 10), medicines, notes |
+|---|---|---|---|---|
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| Day score | | | | |
 
-## Food diary template you can copy
+Here is the same table for a made-up day, so you can see how much detail helps:
 
-Copy this food diary template into a notebook or spreadsheet, one row per meal, drink or symptom. The rows show a made-up example day so you can see how specific entries should be.
+**Date:** Tuesday 12 May **Hours slept:** 6, restless **Cycle day, if relevant:** left blank
 
-| Time | What and how much | Symptoms (0 to 10) | Stress (0 to 10) | Sleep | Notes |
-|---|---|---|---|---|---|
-| 07:30 | 2 slices wheat toast with butter and honey, 1 coffee with milk | 0 | 3 | 6 hours, restless | |
-| 12:45 | 1 bowl lentil salad with red onion, 1 apple | 1 | 6 | | work deadline |
-| 16:15 | | bloating 6, cramps 4 | 6 | | lasted about 3 hours |
-| 19:30 | rice, chicken, zucchini (1 plate), 1 glass of water | 2 | 3 | | |
-| 22:00 | daily score | 5 | 5 | | |
+| Time | Food and drink, with amounts | Symptom (0 to 10) or stool type (1 to 7) | Symptom ended | Stress (0 to 10), medicines, notes |
+|---|---|---|---|---|
+| 07:30 | 2 slices wheat toast, butter, honey; 1 coffee with a splash of milk | none | | 3 |
+| 08:10 | | stool type 4 | | |
+| 12:45 | 1 bowl lentil salad with half a red onion; 1 apple | none | | 6, work deadline |
+| 16:15 | | bloating 6, cramps 4 | 19:00 | 6 |
+| 19:30 | 1 plate rice, chicken, courgette; water | none | | 3 |
+| Day score | | 5 | | |
 
-The evening score lets you spot good and bad days at a glance when you review the diary.
+The day score is one number from 0 (no trouble) to 10 (very bad) for how much your gut bothered you overall. You will need it later to sort good days from bad.
 
-## Why amounts matter more than yes or no
+## What to write down, and what people forget
 
-With many intolerances, the amount matters [5] [7]. Lactose is the classic example: a systematic review found moderate-quality evidence that most adults with presumed lactose intolerance tolerate 12 to 15 g of lactose, about one cup of milk [5]. If your diary only says "milk: yes", a splash in your coffee and a large milkshake look the same, and the pattern disappears.
+- **Ingredients, not dish names.** The Royal Free Hospital's diary leaflet gives a good example: instead of "chicken salad", write "lettuce, tomato, onions, croutons" [2]. Sauces, chewing gum and drinks count too.
+- **Amounts.** A splash of milk and a large milkshake are different events. In a systematic review, most people with presumed lactose intolerance or malabsorption could handle 12 to 15 g of lactose, roughly one cup of milk [8]. "Milk: yes" hides that.
+- **When symptoms start and stop.** Food intolerance symptoms usually appear a few hours after eating and can last for hours or days [1]. Your last meal is often not the only candidate.
+- **Bowel movements.** Note the time and the type from 1 (hard lumps) to 7 (liquid) on the Bristol Stool Form Scale, a picture chart that NICE says may help people describe their stools [9]. Also note whether stomach pain eases afterwards, as it usually does in irritable bowel syndrome (IBS) [10].
+- **Medicines.** Write down what you took and when. A German food allergy guideline also wants them in the diary [14].
+- **Stress and sleep.** The NHS lists stress and anxiety among possible triggers of IBS flare-ups, next to alcohol, caffeine and certain foods [10]. In a small study of 24 women with IBS, a night of poorer self-rated sleep was followed by more abdominal pain the next day [11].
+- **Good days.** They look boring, but without them you have nothing to compare with.
 
-The same logic applies to FODMAPs (fermentable oligosaccharides, disaccharides, monosaccharides and polyols) [3], found in foods such as mango, cow's milk, apricots and beans [7]. During reintroduction after a low FODMAP phase, Monash University has people eat one test food for three days in increasing amounts and record symptoms, to learn how much they tolerate [7]. For fructans, Monash even suggests separate tests with different food groups, because people often tolerate fructans from some foods but not from others [7].
+Keep the diary within reach and write straight away. The Royal Free leaflet warns that waiting can mean forgetting important details [2].
 
-So log ingredients and portions, not just dish names, and include the small stuff. The same goes if you suspect histamine; our guide to [histamine intolerance](/en/guides/histamine-intolerance/) explains how to approach it.
+## How long should you keep a food diary?
 
-## Why symptoms can start hours later and last for days
+There is no single agreed length. The closest thing to a recommendation we found is in a 2021 German food allergy guideline: 2 to 3 weeks, particularly for ongoing symptoms [14]. Other numbers depend on what the diary is for:
 
-An easy mistake is to blame only the last thing you ate. The NHS says food intolerance symptoms usually appear a few hours after eating and can last a few hours or days [1]. For non-coeliac gluten sensitivity, the Salerno criteria describe a gap of hours or days between eating gluten and symptoms [2]. And Monash builds a 2 to 3 day break into reintroduction after each test so symptoms can settle [7].
+| Purpose | Length | Where the number comes from |
+|---|---|---|
+| Preparing for a dietitian appointment | 3 days, ideally with one weekend day | Royal Free Hospital leaflet [2] |
+| Ongoing symptoms, suspected food allergy | 2 to 3 weeks | German food allergy guideline, 2021 [14] |
+| Describing patterns in people with IBS | 9 days, spread over 15 days | Small paper diary study, 17 people [5] |
+| Looking for personal food links | Around 2 to 5 weeks | Typical (median) lengths in three patient groups: 17, 24 and 38 days [3] |
 
-Two practical rules follow:
+Our practical rule: log for 2 weeks, then count. If you have fewer than four or five bad days, keep going, because a pattern built on two bad days can easily be chance. If you have symptoms almost daily, compare your worst days with your mildest ones.
 
-1. On a bad day, look back over the previous 24 to 48 hours, not just at the meal right before.
-2. Write down when symptoms stop, too. Bloating that lasts two days is a different pattern from an hour of discomfort after breakfast. Our guide to [bloating after eating](/en/guides/bloating-after-eating/) explains what can be behind it.
+**Do not wait for the diary to be finished** if you have lost a lot of weight for no reason, are bleeding from your bottom or have bloody diarrhoea, find a hard lump or swelling in your tummy, or have shortness of breath, palpitations and paler skin than usual. The NHS advises asking for an urgent GP appointment or contacting NHS 111 for these [10]. Symptoms that keep coming back are also a reason to see a GP [1].
 
-To be honest about the limits: none of these sources gives one time window for everyone and every food. Your own window only shows up over many days of logging.
+## How to read your diary: a worked example
 
-## Stress and sleep: the columns most people skip
+The numbers here are made up, but you can use the same method with your own diary.
 
-Food matters, but it is rarely the whole story. The NHS says irritable bowel syndrome (IBS) flare-ups can be triggered by alcohol, caffeine and certain foods, but also by stress and anxiety, and sometimes happen for no obvious reason [11]. The British Society of Gastroenterology (BSG) guideline describes IBS, one of the most common gut disorders, as a disorder of gut-brain interaction [6]. The NHS also suggests that people with IBS keep a diary of what they eat and any symptoms they get [12].
+After 14 days, someone has 5 bad days (day score 5 or higher) and 9 good days. For each suspect, they count how often it turned up on the day itself before symptoms began, or on the day before. For good days, they count that day and the day before. For day 1, they noted the day before from memory.
 
-Track sleep too. In a small study of 24 women with IBS, poorer self-rated sleep predicted more abdominal pain, anxiety and fatigue the next day, though not other gut symptoms [8]. That does not prove a general rule, but it is reason enough to log it.
+| Suspect | Before the 5 bad days | Before the 9 good days | What it tells you |
+|---|---|---|---|
+| Onion or garlic | 4 of 5 (80%) | 2 of 9 (22%) | Largest gap: first suspect to check |
+| Bread | 5 of 5 (100%) | 8 of 9 (89%) | Eaten almost daily: the diary cannot tell |
+| Large glass of milk | 1 of 5 (20%) | 1 of 9 (11%) | Too rare to judge |
+| Less than 6 hours of sleep | 3 of 5 (60%) | 2 of 9 (22%) | Possible second factor |
 
-Why this matters: if you ate a lot of bread during a stressful week with little sleep, bread will look guilty even if stress made the difference. Only when stress and sleep are logged can you tell those days apart.
+Four lessons from this table:
 
-## Paper food diary or app: an honest comparison
+1. **"It was there every time" proves nothing.** Bread came before every bad day, but also before almost every good one. That does not clear bread either. A food you eat daily has no comparison days, so a diary alone cannot judge it.
+2. **Look for the gap, not the total.** Onion and garlic stand out because of the difference between 80% and 22%.
+3. **Check what travels together.** If the onion days were also the short nights, you cannot separate the two yet. Look for days with one but not the other.
+4. **Small numbers can fool you.** Even 4 of 5 against 2 of 9 can be chance, especially if you check many foods. Log two more weeks and see whether the same suspect comes out on top again.
 
-Both can work if you log close to the moment, and that is where paper has a known weakness. In a study of 80 adults with chronic pain, people using paper diaries reported making 90% of their entries on time. Hidden light sensors in the binders showed the real figure was 11%, and on 32% of days the binder was never opened even though entries existed for those days [4]. An electronic diary with audible prompts reached 94% [4]. The caveats: the study dates from 2002, it was about pain rather than food, and several authors were linked to an electronic diary company [4].
+Then check amounts. If small portions of onion were followed by good days and large ones by bad days, that is more useful than a plain yes or no.
 
-**Paper** is free, needs no account and keeps your data with you. Its weak spots: back-filling from memory, vague times and slow analysis across 48 hours.
+## How reliable is a food and symptom diary?
 
-**An app** timestamps entries and can look for links across several days. Check where your data is stored, double-check automatically recognised ingredients, and do not expect a diagnosis. How a general symptom tracker differs from a food-focused diary is shown in our [Bearable vs Fennly comparison](/en/compare/bearable-vs-fennly/).
+Useful, but not proof. Three studies show the limits:
 
-If you go the app route, look for one that handles delayed reactions, portion sizes, stress and sleep. Our own app, Fennly, is built that way: you log meals by photo, voice or text, and for the slow triggers gluten, fructans and GOS (galacto-oligosaccharides) it looks back up to 48 hours. After a few days it shows suspects with a rating of how confident it is, and it is explicitly not a diagnosis.
+- **Personal links can show up.** Researchers analysed diaries that 163 users had kept in the app mySymptoms for a median of five weeks. Among those who logged the symptom, they estimated food links for 53% when it came to bloating (86 people), but only 33% for abdominal pain (110 people) [4]. The users were anonymous and their diagnoses unknown [4].
+- **Predictions are modest.** In a pilot study of 209 diaries, triggers found in one part of a diary did predict symptoms in the rest, but only weakly on average [3]. It worked better for some people than for others [3].
+- **Experts disagree.** When eight health professionals read the same 17 IBS diaries, their agreement on the likely trigger foods was poor [6]. They could not talk to the patients, which may have affected the result [6].
 
-## How to read your food diary (and what to do next)
+None of these studies shows that a diary can prove an intolerance. Treat your first suspect as a question to test, and be wary of any person or app that sounds certain after a few days.
 
-After a few weeks:
+## Paper or app: which food diary works better?
 
-1. **Mark the bad days:** any day whose overall score is clearly above your usual level.
-2. **Look back 24 to 48 hours:** what did you eat, and how much?
-3. **Compare with good days:** if the same suspect shows up in similar amounts on good days, it is less likely to be your trigger.
-4. **Check the confounders:** were the bad days also the ones with high stress, poor sleep, an infection or a new medicine?
+The better diary is the one you fill in on time. In the small IBS study, all 17 people completed their paper journals [5]. But completed is not the same as completed on time. In a 2002 study of 80 adults with chronic pain, the paper group reported 90% of entries as on time, while hidden sensors in the binders put the real figure at 11% [7]. An electronic diary with sound prompts reached 94% [7]. That study was about pain, not food, and several authors had ties to an electronic diary company [7].
 
-You end up with a suspicion, not proof, and it is best tested with professional help, for example with a short [elimination diet](/en/guides/elimination-diet/) followed by reintroduction. For IBS, NICE recommends that advice on exclusion diets (diets that cut out single foods or food groups, such as low FODMAP) only comes from a healthcare professional with expertise in dietary management [3]. Monash also treats reintroduction as a fixed step: each FODMAP group is tested separately while you otherwise stay on the low FODMAP diet [7]. In the Monash approach, the strict phase lasts 2 to 6 weeks and reintroduction can take 8 to 12 weeks [7]. Do not cut foods out without advice from a doctor or dietitian, because you could miss out on vitamins and minerals [1]. If food already feels tied up with anxiety or control for you, talk to your doctor before restricting anything.
+**Paper suits you** if you want 3 days of notes for an appointment, or prefer to keep health data off your phone. **An app suits you** if you want to log for weeks and would rather not count by hand. For an intolerance, check that a food diary app:
 
-### What to know before you cut anything out
+- records ingredients and amounts, not just calories
+- looks beyond the last meal
+- includes stress and sleep
+- counts good days as well as bad ones
+- tells you how sure it is, and does not claim to diagnose
+- says where your data is stored and lets you export and delete it
 
-Coeliac disease is an autoimmune condition: the immune system reacts to substances in gluten and damages the lining of the small bowel [13]. Tests for it are only accurate while you are eating gluten: NICE advises eating some gluten in more than one meal every day for at least 6 weeks before testing, and not starting a gluten-free diet until a specialist has confirmed the diagnosis [9]. Going gluten free first can make the result unreliable.
+We make such an app, so judge us by the same list. Fennly takes meals by photo, voice or text, includes amounts, stress and sleep, and looks back up to 48 hours for slow triggers such as fructans. It shows suspects with a confidence rating, not a diagnosis, and can compare days with and without a suspect. Your data is stored in the EU, and you can export or delete it in the settings. The app is free to download, but the full report and that comparison are part of the paid version. For a look at a broader symptom tracker, see [Bearable vs Fennly](/en/compare/bearable-vs-fennly/).
 
-Skip IgG4 blood tests for food intolerance. According to the European Academy of Allergy and Clinical Immunology (EAACI), these antibodies mainly show that your body has been exposed to a food repeatedly, not that you are intolerant to it, and the tests should not be done for food-related complaints [10]. The NHS also says some tests you can buy that claim to diagnose food intolerances are not recommended, because there is limited evidence that they give accurate results [1]. Our guide to [food intolerance tests](/en/guides/food-intolerance-test/) covers which tests are worth doing instead.
+## You have a suspect: what next?
 
-Finally, if symptoms keep coming back, see a doctor [1]. A diary does not replace that appointment, but it makes the conversation far more specific.
+Take the diary to your doctor or dietitian. Bring one summary line per suspect, such as "onion: 4 of 5 bad days, 2 of 9 good days". That is quicker to discuss than 14 pages of meals.
+
+- **Do not cut out foods on your own.** The NHS advises against removing foods without advice from a GP or dietitian, because you could miss out on vitamins and minerals [1]. For IBS, NICE says advice on exclusion diets should only come from a professional with expertise in dietary management [9].
+- **Keep eating gluten until coeliac disease has been confirmed or ruled out.** Coeliac disease tests are only accurate if gluten is part of your diet. NICE advises some gluten in more than one meal a day for at least 6 weeks beforehand [12].
+- **Once your GP or dietitian agrees, test one thing at a time.** The usual route is a few weeks without the food, then eating it again to see whether symptoms return [1]. Our guide to the [elimination diet](/en/guides/elimination-diet/) covers each step, including reintroduction.
+- **Skip IgG4 blood tests.** European allergy experts say these antibodies show that you have eaten a food repeatedly, not that you cannot tolerate it [13]. See [which food intolerance tests are worth doing](/en/guides/food-intolerance-test/).
+
+If you suspect an allergy, a diary is not enough on its own: see a doctor, who can use it alongside allergy tests [14]. If your lips, mouth, throat or tongue suddenly swell or you struggle to breathe, call 999, 911 or your local emergency number immediately [1]. And if tracking food makes you anxious or leads you to eat less and less, stop and talk to your doctor.
