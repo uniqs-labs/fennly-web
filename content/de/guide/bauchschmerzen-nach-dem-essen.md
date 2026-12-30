@@ -121,7 +121,7 @@ Etwa 50 von 100 Menschen, die schon einmal eine Kolik hatten, bekommen innerhalb
 
 ### Unverträglichkeiten melden sich oft erst Stunden später
 
-Bei einer Nahrungsmittelunverträglichkeit beginnen die Beschwerden laut NHS meist einige Stunden nach dem Essen und können Stunden bis Tage anhalten. Typisch sind Durchfall, Blähbauch, Blähungen und Bauchschmerzen; die häufigste Form ist die Laktoseintoleranz [9]. Die letzte Mahlzeit ist also nicht automatisch schuld: Der Schmerz nach dem Abendessen kann vom Mittagessen kommen. Wie du einen aufgeblähten Bauch von Schmerzen unterscheidest und was dagegen hilft, liest du im [Ratgeber zum Blähbauch nach dem Essen](/de/ratgeber/blaehbauch-nach-dem-essen/).
+Bei einer Nahrungsmittelunverträglichkeit beginnen die Beschwerden laut NHS meist einige Stunden nach dem Essen und können Stunden bis Tage anhalten. Typisch sind Durchfall, Blähbauch, Blähungen und Bauchschmerzen; die häufigste Form ist die Laktoseintoleranz [9]. Die letzte Mahlzeit ist also nicht automatisch schuld: Der Schmerz nach dem Abendessen kann vom Mittagessen kommen. Wie du richtig zurückrechnest, zeigt der Ratgeber [Beschwerden Stunden nach dem Essen](/de/ratgeber/beschwerden-stunden-nach-dem-essen/). Wie du einen aufgeblähten Bauch von Schmerzen unterscheidest und was dagegen hilft, liest du im [Ratgeber zum Blähbauch nach dem Essen](/de/ratgeber/blaehbauch-nach-dem-essen/).
 
 ### Reizdarm: Schmerzen, die nach dem Stuhlgang besser werden
 

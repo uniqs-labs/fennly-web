@@ -1,0 +1,14 @@
+{
+  "lang": "en",
+  "translationKey": "delayed-food-reactions",
+  "hook": "Bloated after dinner? It might be lunch.",
+  "slides": [
+    { "kind": "hook", "kicker": "Food intolerance timing", "main": "Why your stomach can react hours after you eat.", "sub": "And how to count back to the meal worth checking." },
+    { "kind": "learning", "kicker": "The time windows", "main": "Food intolerance symptoms usually start a few hours after eating.", "sub": "Sources name 1 to 4 hours for sugars like lactose, and 4 to 8 hours or longer for FODMAP gas." },
+    { "kind": "learning", "kicker": "Cramps right away", "main": "Symptoms within 15 minutes may come from an earlier meal.", "sub": "Eating sets the gut in motion and pushes older contents along." },
+    { "kind": "learning", "kicker": "Count back", "main": "Note when symptoms began, then list everything from the last 48 hours.", "sub": "Write the gap in hours next to each food. Our rule of thumb: repeat for four or five episodes." },
+    { "kind": "learning", "kicker": "What we couldn't find", "main": "We found no good study on how often reactions start a day later.", "sub": "But symptoms can last for days, so a bad morning can be the tail of yesterday." },
+    { "kind": "warning", "kicker": "See a doctor first", "main": "Throat swelling or trouble breathing: call emergency services. Also see a doctor for:", "items": ["Blood in your stool or black stools", "Weight loss you cannot explain", "Symptoms that wake you up at night", "Severe or worsening pain"] },
+    { "kind": "cta", "kicker": "Save this", "main": "Full guide with 22 sources: link in bio", "cta": "Find your likely triggers with Fennly." }
+  ]
+}

@@ -115,7 +115,7 @@ The NHS advises an urgent GP appointment for tummy pain lasting longer than 30 m
 
 ### Food intolerance often shows up hours later
 
-With a food intolerance, the NHS says you usually get symptoms a few hours after eating, and they can last for hours or days. Common symptoms are diarrhoea, bloating, farting and tummy pain, and lactose intolerance is the most common type [7]. So the meal you ate last is not always the one to blame: pain after dinner can come from lunch. If bloating is your main problem, our guide to [bloating after eating](/en/guides/bloating-after-eating/) covers it in detail.
+With a food intolerance, the NHS says you usually get symptoms a few hours after eating, and they can last for hours or days. Common symptoms are diarrhoea, bloating, farting and tummy pain, and lactose intolerance is the most common type [7]. So the meal you ate last is not always the one to blame: pain after dinner can come from lunch. Our guide to [symptom timing](/en/guides/how-long-after-eating-food-intolerance-symptoms/) shows how to count back. If bloating is your main problem, our guide to [bloating after eating](/en/guides/bloating-after-eating/) covers it in detail.
 
 ### IBS: pain that eases after a bowel movement
 

@@ -1,0 +1,27 @@
+{
+  "music": "03-modern-elektronisch.mp3",
+  "seconds": 18.5,
+  "slides": 7,
+  "tempo": 0.959,
+  "lufs": -14.1,
+  "truePeak": -1.8,
+  "bytes": 3029786,
+  "hook": "Bloated after dinner? It might be lunch.",
+  "hookQuelle": "slides.json",
+  "hookSeconds": 1.5,
+  "broll": "abend-check/06.mp4",
+  "szene": "abend-check",
+  "ki_inhalt": true,
+  "hookBox": {
+    "x1": 194,
+    "x2": 883,
+    "y1": 545,
+    "y2": 707
+  },
+  "hookCheck": {
+    "frame0": 64.7,
+    "frame30": 50.9,
+    "frame44": 51.3,
+    "frame45": 6.4
+  }
+}

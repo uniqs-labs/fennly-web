@@ -88,7 +88,7 @@ The day score is one number from 0 (no trouble) to 10 (very bad) for how much yo
 
 - **Ingredients, not dish names.** The Royal Free Hospital's diary leaflet gives a good example: instead of "chicken salad", write "lettuce, tomato, onions, croutons" [2]. Sauces, chewing gum and drinks count too.
 - **Amounts.** A splash of milk and a large milkshake are different events. In a systematic review, most people with presumed lactose intolerance or malabsorption could handle 12 to 15 g of lactose, roughly one cup of milk [8]. "Milk: yes" hides that.
-- **When symptoms start and stop.** Food intolerance symptoms usually appear a few hours after eating and can last for hours or days [1]. Your last meal is often not the only candidate.
+- **When symptoms start and stop.** Food intolerance symptoms usually appear a few hours after eating and can last for hours or days [1]. Your last meal is often not the only candidate; see [how long after eating symptoms start](/en/guides/how-long-after-eating-food-intolerance-symptoms/).
 - **Bowel movements.** Note the time and the type from 1 (hard lumps) to 7 (liquid) on the Bristol Stool Form Scale, a picture chart that NICE says may help people describe their stools [9]. Also note whether stomach pain eases afterwards, as it usually does in irritable bowel syndrome (IBS) [10].
 - **Medicines.** Write down what you took and when. A German food allergy guideline also wants them in the diary [14].
 - **Stress and sleep.** The NHS lists stress and anxiety among possible triggers of IBS flare-ups, next to alcohol, caffeine and certain foods [10]. In a small study of 24 women with IBS, a night of poorer self-rated sleep was followed by more abdominal pain the next day [11].
