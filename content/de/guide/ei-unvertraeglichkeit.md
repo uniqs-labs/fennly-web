@@ -1,126 +1,189 @@
 ---
-title: "Ei-Unverträglichkeit: Symptome, Tests und Allergie"
-description: "Bauchweh oder Übelkeit nach Ei? Wie du Allergie und Unverträglichkeit unterscheidest, welche Tests taugen und wie du vorsichtig vorgehst."
+title: "Ei-Unverträglichkeit oder Allergie? Symptome und Test"
+description: "Bauchweh oder Übelkeit nach Ei? Was für eine Allergie oder Unverträglichkeit spricht, welcher Test etwas taugt und warum Kuchen oft geht, Spiegelei nicht."
 lang: de
 type: guide
 translationKey: egg-intolerance
 published: 2026-12-03
-reviewed: 2026-12-03
+reviewed: 2026-12-31
 author: "Fennly-Redaktion (UNIQS)"
 reviewer: ""
 sources:
-  - title: "Worm M et al.: Leitlinie zum Management IgE-vermittelter Nahrungsmittelallergien, S2k-Leitlinie der DGAKI mit AeDA, GPA, ÖGAI, SGAI u. a. (Allergo J Int, 2015)"
-    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4792347/"
-  - title: "Santos AF et al.: EAACI guidelines on the diagnosis of IgE-mediated food allergy, Leitlinie der Europäischen Akademie für Allergologie und Klinische Immunologie (Allergy, 2023)"
+  - title: "Worm M et al.: Update of the S2k guideline on the management of IgE-mediated food allergies (Leitlinie, 2021)"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8276640/"
+  - title: "Santos AF et al.: EAACI guidelines on the diagnosis of IgE-mediated food allergy (europäische Leitlinie, Allergy, 2023)"
     url: "https://pubmed.ncbi.nlm.nih.gov/37815205/"
   - title: "Stapel SO et al.: Testing for IgG4 against foods is not recommended as a diagnostic tool, EAACI Task Force Report (Allergy, 2008)"
     url: "https://pubmed.ncbi.nlm.nih.gov/18489614/"
-  - title: "Kelso JM: Unproven Diagnostic Tests for Adverse Reactions to Foods (J Allergy Clin Immunol Pract, 2018)"
-    url: "https://pubmed.ncbi.nlm.nih.gov/29524991/"
-  - title: "Tedner SG et al.: Food allergy and hypersensitivity reactions in children and adults, Review (J Intern Med, 2022)"
-    url: "https://pubmed.ncbi.nlm.nih.gov/34875122/"
   - title: "Nolting A et al.: Hen's egg white allergy in adults leading to strong impairment of quality of life, Befragung von 16 Erwachsenen (Sci Rep, 2024)"
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11599923/"
   - title: "Hemmer W, Klug C, Swoboda I: Update on the bird-egg syndrome and genuine poultry meat allergy (Allergo J Int, 2016)"
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4861744/"
-  - title: "Ahmed M et al.: Adult Food Protein-Induced Enterocolitis Syndrome: A Review of Emerging Evidence and Clinical Considerations (Dig Dis, 2025)"
+  - title: "Ahmed M et al.: Adult Food Protein-Induced Enterocolitis Syndrome, Übersichtsarbeit (Dig Dis, 2025)"
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12490835/"
-  - title: "Monash University: High and low FODMAP foods (2026)"
-    url: "https://www.monashfodmap.com/about-fodmap-and-ibs/high-and-low-fodmap-foods/"
-  - title: "Allergy UK: Egg Allergy Factsheet (2021)"
-    url: "https://www.allergyuk.org/resources/egg-allergy-factsheet/"
-  - title: "Verordnung (EU) Nr. 1169/2011 betreffend die Information der Verbraucher über Lebensmittel, Anhang II (legislation.gov.uk)"
-    url: "https://www.legislation.gov.uk/eur/2011/1169/annex/II"
-  - title: "Verordnung (EU) Nr. 1169/2011, Artikel 21: Kennzeichnung bestimmter Stoffe, die Allergien oder Unverträglichkeiten auslösen (legislation.gov.uk)"
-    url: "https://www.legislation.gov.uk/eur/2011/1169/article/21"
-  - title: "Verordnung (EU) Nr. 1169/2011, Artikel 44: nicht vorverpackte Lebensmittel (legislation.gov.uk)"
-    url: "https://www.legislation.gov.uk/eur/2011/1169/article/44"
+  - title: "gesund.bund.de (Bundesministerium für Gesundheit, mit dem IQWiG): Nahrungsmittelallergie (2024)"
+    url: "https://gesund.bund.de/nahrungsmittelallergie"
+  - title: "Gesundheitsportal (Österreichisches Gesundheitsministerium): Allergie auf Ei (2023)"
+    url: "https://www.gesundheit.gv.at/krankheiten/allergie/nahrungsmittelallergie/eier.html"
   - title: "NHS: Food allergy (2026)"
     url: "https://www.nhs.uk/conditions/food-allergy/"
   - title: "NHS: Food intolerance (2026)"
     url: "https://www.nhs.uk/conditions/food-intolerance/"
-  - title: "gesund.bund.de (Bundesministerium für Gesundheit, mit dem IQWiG): Nahrungsmittelallergie (2024)"
-    url: "https://gesund.bund.de/nahrungsmittelallergie"
+  - title: "Allergy UK: Egg Allergy factsheet"
+    url: "https://www.allergyuk.org/resources/egg-allergy-factsheet/"
+  - title: "Monash University: High and low FODMAP foods"
+    url: "https://www.monashfodmap.com/about-fodmap-and-ibs/high-and-low-fodmap-foods/"
+  - title: "NHS: Indigestion (2026)"
+    url: "https://www.nhs.uk/conditions/indigestion/"
+  - title: "Comas-Basté O et al.: Histamine Intolerance: The Current State of the Art (Biomolecules, 2020)"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7463562/"
+  - title: "Reese I et al.: Guideline on management of suspected adverse reactions to ingested histamine (Leitlinie, 2021)"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8511827/"
+  - title: "Verordnung (EU) Nr. 1169/2011, Anhang II: Stoffe, die Allergien oder Unverträglichkeiten auslösen (legislation.gov.uk)"
+    url: "https://www.legislation.gov.uk/eur/2011/1169/annex/II"
+  - title: "Verordnung (EU) Nr. 1169/2011, Artikel 44: nicht vorverpackte Lebensmittel (legislation.gov.uk)"
+    url: "https://www.legislation.gov.uk/eur/2011/1169/article/44"
+  - title: "Monash University: About FODMAP and IBS"
+    url: "https://www.monashfodmap.com/about-fodmap-and-ibs/"
+  - title: "NHS: Coeliac disease, Diagnosis"
+    url: "https://www.nhs.uk/conditions/coeliac-disease/diagnosis/"
+  - title: "Robert Koch-Institut: RKI-Ratgeber Salmonellose"
+    url: "https://www.rki.de/DE/Aktuelles/Publikationen/RKI-Ratgeber/Ratgeber/Ratgeber_Salmonellose.html"
 faq:
-  - q: "Wie merke ich, ob ich Eier nicht vertrage?"
-    a: "Achte darauf, wann und wie die Beschwerden kommen. Juckreiz im Mund, Quaddeln, Schwellungen oder Atemnot kurz nach dem Essen sprechen für eine Allergie und gehören ärztlich abgeklärt. Beschwerden wie Blähbauch oder Bauchweh einige Stunden später sind typisch für Unverträglichkeiten. Ein Ernährungs- und Beschwerdetagebuch über zwei bis drei Wochen hilft, ein Muster zu erkennen."
   - q: "Gibt es einen Test für eine Ei-Unverträglichkeit?"
-    a: "Einen anerkannten Labortest für eine Ei-Unverträglichkeit ohne Allergie gibt es nicht. Bei Verdacht auf eine Eiallergie prüft die Ärztin oder der Arzt zuerst die Vorgeschichte und testet dann auf IgE-Antikörper, per Hauttest oder Blutuntersuchung; im Zweifel folgt ein Provokationstest unter ärztlicher Aufsicht. IgG-Tests auf Nahrungsmittel sind dafür nicht geeignet."
+    a: "Einen anerkannten Labortest für eine Ei-Unverträglichkeit ohne Allergie haben wir nicht gefunden. Bei Verdacht auf eine Eiallergie helfen die Vorgeschichte, ein Hauttest oder ein IgE-Bluttest und bei unklarem Ergebnis ein Provokationstest unter ärztlicher Aufsicht. IgG-Tests zeigen weder eine Allergie noch eine Unverträglichkeit."
+  - q: "Wie schnell kommen Beschwerden nach Ei?"
+    a: "Bei einer Eiallergie meist innerhalb von Minuten bis zwei Stunden, verzögerte Reaktionen sind bis zu zwei Tage später möglich. Beschwerden durch eine Unverträglichkeit beginnen meist einige Stunden nach dem Essen."
+  - q: "Was kann ich statt Ei nehmen?"
+    a: "Das hängt davon ab, was das Ei im Rezept tun soll. Allergy UK nennt Ei-Ersatzpulver für Kuchen, Muffins und Kekse, Seidentofu oder Kichererbsenmehl für Quiche, Pfannkuchen oder als Rührei-Ersatz. Aquafaba, die Flüssigkeit aus der Kichererbsendose, lässt sich für Baiser und Mousse aufschlagen."
   - q: "Kann man als Erwachsener plötzlich eine Eiallergie bekommen?"
-    a: "Das ist selten, kommt aber vor. Eine Eiallergie beginnt meist in der frühen Kindheit und verschwindet oft bis zum Schulalter. Bei Erwachsenen wird ihre Häufigkeit auf etwa 0,1 Prozent geschätzt, und neu im Erwachsenenalter auftretende Fälle sind beschrieben."
-  - q: "Vertrage ich hart gekochte Eier besser als rohe?"
-    a: "Das kann sein, ist aber kein Freibrief. Erhitzen verändert Eiweiße im Ei, und manche Menschen mit Eiallergie vertragen durchgebackenes Ei, andere reagieren auf jede Form. Welche Form du verträgst, solltest du bei Allergieverdacht nur mit ärztlicher Begleitung herausfinden."
-  - q: "Ist Ei ein FODMAP-Lebensmittel?"
-    a: "Nein. Die Monash University zählt Eier zu den Lebensmitteln mit wenig FODMAPs. Bekommst du von einem Eiergericht Blähbauch, kann es auch an anderen Zutaten liegen, etwa an Milch, Zwiebeln oder Knoblauch."
+    a: "Ja, aber selten. Eine Allergie gegen Eiklar haben schätzungsweise etwa 0,1 Prozent der Erwachsenen. In einer kleinen Schweizer Befragung von 16 Betroffenen war sie bei 11 erst im Erwachsenenalter entstanden."
+  - q: "Kann man nur Eigelb nicht vertragen?"
+    a: "Es gibt eine Allergie, die vor allem das Eigelb betrifft: das Vogel-Ei-Syndrom. Es kommt vor allem bei Erwachsenen vor, die durch Ziervögel sensibilisiert wurden. Rohes oder weich gekochtes Eigelb kann dann Beschwerden machen, hart gekochtes wird gut vertragen. Die Reaktion kann den ganzen Körper betreffen, lass das deshalb ärztlich abklären."
 related: [food-intolerance-tests, elimination-diet, food-diary]
 redFlags:
-  - "Schwellung von Lippen, Zunge oder Rachen, Atemnot oder plötzlicher starker Schwindel nach dem Essen: sofort 112"
+  - "Schwellung von Lippen, Mund, Zunge oder Rachen, Atemnot, Schluckprobleme oder Ohnmacht nach dem Essen: sofort 112"
   - "Juckreiz im Mund oder Quaddeln nach Speisen mit Ei"
-  - "Wiederholtes Erbrechen ein bis vier Stunden nach dem Essen"
+  - "Wiederholtes Erbrechen in den Stunden nach dem Essen"
 triggers: [egg]
 draft: false
 ---
-Eine "Ei-Unverträglichkeit" ist keine feste Diagnose: Hinter Beschwerden nach Ei kann eine Eiallergie stecken, eine seltene verzögerte Allergieform, ein Problem mit anderen Zutaten des Gerichts oder eine Unverträglichkeit, für die es keinen anerkannten Test gibt [1] [8] [9] [15]. Allergische Sofortreaktionen setzen meist innerhalb einer halben Stunde ein, spätestens nach einigen Stunden, zum Beispiel mit Juckreiz, Quaddeln, Schwellungen, Übelkeit oder Durchfall [16]; manche Allergieformen zeigen sich auch erst Stunden bis Tage später [14] [8]; Unverträglichkeiten machen eher Blähbauch, Bauchweh oder Durchfall einige Stunden nach dem Essen [15]. Weil eine Allergie gefährlich werden kann, gilt: erst ärztlich abklären lassen, dann selbst beobachten. IgG-Tests auf Nahrungsmittel helfen dabei nicht [3].
+Geht es dir nach Eiern schlecht, kann eine Eiallergie dahinterstecken oder etwas, das du dazu gegessen hast, zum Beispiel Milch oder Zwiebeln. Quaddeln, Schwellungen oder Atemprobleme sprechen für eine Allergie [7] [9]. Blähbauch und Bauchweh einige Stunden später passen eher zu einer Unverträglichkeit [10]. Bauchschmerzen können aber auch bei einer Eiallergie das schlimmste Symptom sein [4], frag deshalb ärztlich nach, bevor du Eier selbst austestest.
 
-## Allergie oder Unverträglichkeit: Was ist der Unterschied?
+## Wann du nach Ei sofort die 112 rufen musst
 
-Bei einer Nahrungsmittelallergie reagiert das Immunsystem auf eigentlich harmlose Eiweiße, als wären sie Fremdkörper; schon kleine Mengen können reichen [16]. Hühnerei gehört zu den häufigsten Auslösern einer Nahrungsmittelallergie [14]. Bei einer Unverträglichkeit dagegen ist das Immunsystem nicht beteiligt. Der Körper kann ein Lebensmittel oder einen Bestandteil davon schlecht verdauen, und eine schwere allergische Reaktion ist dabei nicht möglich [15].
+Ruf die 112, wenn nach dem Essen eines davon auftritt [9]:
 
-Diese Unterscheidung ist bei Ei besonders wichtig. Als Beispiele für Unverträglichkeiten nennt der britische Gesundheitsdienst NHS Stoffe wie Laktose, Gluten, Histamin, Koffein, Alkohol oder Sulfite; Ei steht nicht darunter, auch wenn man laut NHS grundsätzlich auf jedes Lebensmittel unverträglich reagieren kann [15]. Die Eiweiße im Ei sind dagegen gut bekannte Allergene, zum Beispiel Ovomukoid und Ovalbumin aus dem Eiklar [1] [6]. In den Quellen, die wir für diesen Artikel geprüft haben, fanden wir keine Studie, die eine Ei-Unverträglichkeit ohne Beteiligung des Immunsystems als eigenes Krankheitsbild beschreibt. Das heißt nicht, dass es sie nicht gibt; die Studienlage ist hier schlicht dünn.
+- Lippen, Mund, Rachen oder Zunge schwellen plötzlich an
+- du atmest sehr schnell oder bekommst schlecht Luft
+- dein Hals fühlt sich eng an oder du kannst kaum schlucken
+- Haut, Zunge oder Lippen werden blau, grau oder blass
+- du bist plötzlich sehr verwirrt, benommen oder schwindelig
+- jemand wird ohnmächtig und ist nicht zu wecken
+- ein Kind ist schlaff oder reagiert nicht wie sonst
 
-Die Symptome können sich überschneiden. Zu den häufigen Zeichen einer Allergie zählt der NHS neben Juckreiz, Quaddeln und Schwellungen auch Übelkeit, Bauchschmerzen und Durchfall [14]. Unverträglichkeiten zeigen sich typischerweise mit Durchfall, Blähbauch, Blähungen und Bauchschmerzen, manchmal auch mit Kopfschmerzen, Müdigkeit oder Übelkeit [15]. Am Bauch allein lässt sich die Ursache deshalb nicht ablesen.
+Hattest du nach Ei schon einmal Quaddeln, Schwellungen, Juckreiz im Mund oder Atemprobleme? Dann lass die Selbstbeobachtung weiter unten aus und geh in die Hausarztpraxis oder zur Allergologie. Dasselbe gilt, wenn du nach Eiern wiederholt erbrichst.
 
-## Welche Symptome nach Ei sprechen wofür?
+## Symptome: Woran erkennst du Allergie oder Unverträglichkeit?
 
-Der wichtigste Hinweis ist die Kombination aus Zeitpunkt und Art der Beschwerden. Diese Übersicht ersetzt keine Untersuchung, zeigt aber, worauf Ärztinnen und Ärzte achten:
+Bei einer Allergie reagiert das Immunsystem auf Eiweiße, die eigentlich unschädlich sind [7]. Bei einer Unverträglichkeit hat der Körper Mühe, etwas zu verdauen. Eine schwere allergische Reaktion kann daraus nicht entstehen [10]. Die besten ersten Hinweise sind Zeitpunkt und Art der Beschwerden:
 
-| Was du bemerkst | Was dahinterstecken kann |
+| Was du bemerkst | Worauf das hindeuten kann |
 |---|---|
-| Juckreiz im Mund, Quaddeln, Schwellung, Husten oder Atemnot, meist innerhalb einer halben Stunde | Eiallergie (IgE-vermittelt) [14] [16] |
-| Wiederholtes Erbrechen, Bauchschmerzen oder Durchfall 1 bis 4 Stunden nach dem Essen, ohne Haut- oder Atemzeichen | Seltene verzögerte Allergieform (FPIES) [8] |
-| Beschwerden vor allem nach rohem oder weich gekochtem Eigelb, oft bei Menschen mit Ziervögeln | Vogel-Ei-Syndrom [7] |
-| Blähbauch, Bauchweh oder Durchfall einige Stunden nach einem Gericht mit Ei und anderen Zutaten | Unverträglichkeit gegenüber einer anderen Zutat, zum Beispiel Laktose aus Milch oder Fruktanen aus Zwiebeln und Weizen [9] [15] |
+| Quaddeln, Juckreiz, Schwellung, Husten oder Atemnot, meist innerhalb von Minuten bis zwei Stunden | Eiallergie vom Soforttyp [8] [9] |
+| Bauchkrämpfe, Durchfall, Übelkeit oder wiederholtes Erbrechen, typischerweise 1 bis 4 Stunden später | FPIES, eine seltene verzögerte Allergie [6] [11] |
+| Beschwerden nach rohem oder weichem Eigelb, nach hart gekochtem nicht, oft bei Kontakt zu Ziervögeln | Vogel-Ei-Syndrom, eine Allergie, die mit Federn und Kot beginnt [5] |
+| Blähbauch, Blähungen, Durchfall oder Bauchweh einige Stunden später | Unverträglichkeit, aber nicht unbedingt gegen das Ei [10] |
 
-**Eiallergie bei Erwachsenen.** Eine Eiallergie beginnt meist in der frühen Kindheit und verschwindet oft bis zum Schulalter; bei Erwachsenen ist sie selten, mit einer geschätzten Häufigkeit von etwa 0,1 Prozent [6]. Es gibt aber Menschen, bei denen sie bleibt, und Fälle, in denen sie erst im Erwachsenenalter auftritt [6] [10]. In einer kleinen Schweizer Befragung von 16 Erwachsenen mit Allergie gegen Eiklar nannten je 7 Juckreiz oder Schwellungen im Mund und Bauchschmerzen als ihre schlimmsten Beschwerden, 6 hatten Atemnot [6]. Eine Eiallergie bei Erwachsenen kann sich also auch vor allem am Bauch zeigen.
+**Am Bauch allein erkennst du es nicht.** Bei der Eiallergie sind Bauchschmerzen und Durchfall laut österreichischem Gesundheitsportal zwar selten [8]. In einer kleinen Schweizer Befragung von 16 Erwachsenen mit Eiklarallergie nannten aber 7 Bauchschmerzen als schlimmste Beschwerde, genauso viele wie Juckreiz oder Schwellung im Mund [4]. Auch FPIES übersieht man leicht. Bis zu ein Viertel der betroffenen Erwachsenen erbricht nicht, und in einer Studie begannen die Beschwerden zwischen einer und mehr als 48 Stunden nach dem Essen [6]. Ausgelöst wird FPIES bei Erwachsenen allerdings meist durch Fisch und Meeresfrüchte, seltener durch Ei [6].
 
-**FPIES.** Das "nahrungsmittelproteininduzierte Enterokolitis-Syndrom" ist eine Allergie, die ohne IgE-Antikörper abläuft. Typisch sind Bauchschmerzen, Durchfall, wiederholtes Erbrechen und Übelkeit 1 bis 4 Stunden nach dem Essen [8]. Bekannt ist es vor allem bei Säuglingen und Kindern; inzwischen sind auch neue Fälle bei Erwachsenen beschrieben, meist durch Fisch und Meeresfrüchte, seltener durch Ei, Weizen oder Kuhmilch [8]. Einen spezifischen Bluttest dafür gibt es nicht: Die Diagnose stützt sich auf die Vorgeschichte, den Ausschluss anderer Ursachen und im Zweifel auf einen Provokationstest unter ärztlicher Aufsicht [8].
+**Nur ein einziges Mal krank geworden?** Dann kommt auch eine Infektion infrage. Der in Deutschland vorherrschende Salmonellen-Typ wird laut Robert Koch-Institut vor allem über nicht genug erhitzte Eier und Speisen mit Ei übertragen, besonders mit rohem Ei. Durchfall, Bauchschmerzen und oft leichtes Fieber beginnen meist 12 bis 36 Stunden später [20].
 
-**Vogel-Ei-Syndrom.** Manche Erwachsene werden über die Atemwege gegen Eiweiße aus Federn und Kot von Ziervögeln sensibilisiert, meist von Wellensittichen [7]. Weil ein sehr ähnliches Eiweiß im Eigelb vorkommt, können sie nach rohem oder weich gekochtem Eigelb Beschwerden bekommen, von Mund- und Magen-Darm-Beschwerden bis zu Quaddeln oder Atemnot; hart gekochtes Eigelb wird meist vertragen, weil dieses Eiweiß hitzeempfindlich ist [7].
+**Gibt es die Ei-Unverträglichkeit überhaupt?** Laut dem britischen Gesundheitsdienst NHS kann man auf jedes Lebensmittel mit einer Unverträglichkeit reagieren [10], unter seinen Beispielen stehen Eier aber nicht. Wir haben keine Studie gefunden, die eine Ei-Unverträglichkeit ohne Beteiligung des Immunsystems als eigenes Krankheitsbild beschreibt. Deine Beschwerden sind deshalb nicht eingebildet. Der Name erklärt sie nur noch nicht.
 
-## Liegt es wirklich am Ei? Die anderen Zutaten
+## Kuchen geht, Spiegelei nicht: Was steckt dahinter?
 
-Ei selbst enthält praktisch keine FODMAPs, also keine der vergärbaren Kohlenhydrate, die bei manchen Menschen Blähbauch auslösen können. Die Monash University führt Eier ausdrücklich bei den Lebensmitteln mit wenig FODMAPs [9]. Für Bauchbeschwerden nach einem Eiergericht lohnt deshalb ein Blick auf den Rest des Tellers:
+Wie das Ei zubereitet war, ist ein Hinweis, den man leicht übersieht. Im Eiklar stecken zwei wichtige Allergene: Ovalbumin wird durch Erhitzen zerstört, Ovomukoid bleibt auch nach dem Kochen allergen [8]. Zutaten wie Mehl können das Eiweiß für das Immunsystem außerdem schlechter erreichbar machen [11]. Ein großer Teil der Menschen mit Eiallergie verträgt Ei in gebackener Form, laut deutscher Leitlinie selbst dann, wenn ihr Körper Antikörper gegen Ovomukoid gebildet hat [1]. Allergy UK spricht von rund 80 Prozent bei gut durchgebackenem Ei im Kuchen und teilt Speisen so ein [11]:
 
-- **Milch**, zum Beispiel im Rührei, in Quiche oder Pfannkuchen: Kuhmilch gehört bei Monash zu den Lebensmitteln mit viel FODMAPs, ihr wichtigstes FODMAP ist Laktose [9].
-- **Zwiebeln und Knoblauch** in Omelett, Füllungen oder Saucen: Beide sind laut Monash besonders reich an Fruktanen [9].
-- **Brot und Nudeln aus Weizen**, mit denen Ei oft zusammen gegessen wird: Brot aus Weizen oder Roggen steht bei Monash ebenfalls bei den Lebensmitteln mit viel FODMAPs [9].
+| Zubereitung | Beispiele nach Allergy UK [11] |
+|---|---|
+| Durchgebacken oder gut durcherhitzt | Kuchen, Muffins, Brioche, Kekse, Nudeln mit Ei |
+| Leicht erhitzt | Rührei, hart gekochtes Ei, durchgebratenes Spiegelei, Omelett, Quiche, selbst gemachte Pfannkuchen |
+| Roh oder fast roh | Spiegelei oder gekochtes Ei mit flüssigem Eigelb, Mayonnaise, frische Mousse, weiches Baiser, Cocktails mit Eiweiß |
 
-Wenn keine Allergiezeichen bestehen, teste solche Zutaten deshalb getrennt und für eine begrenzte Zeit, bevor du Ei verdächtigst. Ein Tagebuch, in dem du nicht nur "Rührei" notierst, sondern "Rührei mit Milch und Zwiebeln, dazu Toast", macht diese Unterschiede sichtbar.
+Das hart gekochte Ei steht in der mittleren Gruppe, nicht in der ersten. Machen dir nur die unteren beiden Zeilen Probleme, Kuchen aber nicht, dann erzähl das in der Praxis genau so. Arbeite dich nicht selbst von oben nach unten vor: Bei einer Allergie kann jede Stufe eine ernste Reaktion auslösen, und laut Allergy UK gehört das in fachliche Begleitung [11].
 
-## Welche Tests sind sinnvoll und welche nicht?
+## Ist es das Ei oder der Rest auf dem Teller?
 
-Für eine Eiallergie gibt es einen klaren Weg. Die Leitlinie der Europäischen Akademie für Allergologie (EAACI) beginnt mit einer ausführlichen, auf Allergien ausgerichteten Vorgeschichte, gefolgt von Tests auf IgE-Antikörper: einem Hauttest (Prick-Test) oder einer Blutuntersuchung [2]. Ein positiver IgE-Befund allein zeigt nur eine Sensibilisierung und sagt ohne passende Vorgeschichte nicht voraus, ob du wirklich reagierst [1]; umgekehrt schließt ein negativer Test eine Allergie nicht immer aus [10]. Der Maßstab für die Diagnose ist der orale Provokationstest, bei dem du das Lebensmittel unter ärztlicher Aufsicht isst [2] [16]. Dabei spielt auch die Form eine Rolle, denn rohes und gekochtes Ei können unterschiedlich stark allergen sein [1].
+Eier enthalten wenig FODMAPs [12], also wenig von den Kohlenhydraten, die Darmbakterien zu Gas vergären [18]. Ein pures Ei ist deshalb als Auslöser für diese Art von Blähbauch unwahrscheinlich. Bei den üblichen Begleitern sieht das anders aus:
 
-Für eine Unverträglichkeit ohne Allergie nennt der NHS als Vorgehen vor allem das zeitweise Weglassen und Wiedereinführen eines Lebensmittels, dazu je nach Verdacht Bluttests oder einen Atemtest bei Laktose, oft begleitet von einer Ernährungsfachkraft [15]. Einen eigenen Labortest für eine Ei-Unverträglichkeit nennt der NHS nicht [15], und IgG-Tests taugen dafür nicht [3].
+- **Milch** in Rührei oder Pfannkuchen enthält Laktose [12].
+- **Zwiebeln und Knoblauch** in Omelett oder Soße sind besonders reich an Fruktanen [12].
+- **Brot und Nudeln aus Weizen** enthalten viele FODMAPs [12]. Bevor du Weizen weglässt, lass dich ärztlich auf Zöliakie testen, denn ohne Gluten kann der Bluttest falsch ausfallen [19].
+- **Fett** beim Spiegelei mit Speck: Der NHS nennt fettiges Essen als mögliche Ursache für Verdauungsbeschwerden im Oberbauch [13].
 
-**Nicht geeignet sind IgG-Tests auf Nahrungsmittel.** Die Europäische Akademie für Allergologie hält fest, dass IgG4-Antikörper gegen Lebensmittel keine Allergie und keine Unverträglichkeit anzeigen, sondern nur, dass du das Lebensmittel gegessen hast; sie rät von solchen Tests bei Beschwerden nach dem Essen ab [3]. Ein Ei, das du regelmäßig isst, taucht in so einem Test also oft auf. Auch elektrodermale Tests, Haaranalysen oder angewandte Kinesiologie haben keinen belegten Nutzen [4]. Der NHS warnt, dass manche gekauften Heimtests ungenau sein können und dazu verleiten, unnötig viele Lebensmittel wegzulassen [15]. Mehr zu den einzelnen Verfahren findest du im Ratgeber [Lebensmittelunverträglichkeit testen](/de/ratgeber/lebensmittelunvertraeglichkeit-testen/).
+**Und Histamin?** Eier stehen auf manchen Listen für eine histaminarme Ernährung [14]. Begründet werden solche Verbote teils damit, dass bestimmte Lebensmittel im Körper Histamin freisetzen. Laut der deutschsprachigen Leitlinie gibt es keine verlässlichen Belege, dass solche „Histaminliberatoren“ in Lebensmitteln existieren [15].
 
-## So gehst du bei Verdacht auf Ei vor
+### Ein Rechenbeispiel
 
-**1. Warnzeichen zuerst.** Schwellen Lippen, Mund, Zunge oder Rachen an, bekommst du schwer Luft oder wirst du plötzlich sehr benommen oder schwindelig, ruf sofort den Notruf 112 [14]. Hattest du nach Ei schon einmal Juckreiz im Mund, Quaddeln, Schwellungen oder Atemnot, teste nichts auf eigene Faust, sondern lass dich in der Hausarztpraxis oder allergologisch untersuchen [14] [16]; außerhalb der Sprechzeiten hilft der ärztliche Bereitschaftsdienst 116 117.
+Diese Notizen sind erfunden. Die Person hat keines der Allergiezeichen von oben und hat nur aufgeschrieben, was sie ohnehin gegessen hat:
 
-**2. Zwei bis drei Wochen genau mitschreiben.** Die deutsche Allergie-Leitlinie empfiehlt in der Fassung von 2015 ein Ernährungs- und Beschwerdetagebuch über 2 bis 3 Wochen, mit allen Speisen, Getränken, Süßigkeiten und Kaugummis und den Beschwerden, die zeitlich dazu passen [1]. Bei Ei lohnt sich zusätzlich: Wie war es zubereitet (roh, weich, hart gekocht, gebacken), wie viel war es, und was war noch im Gericht [10]? Wie das Tagebuch aufgebaut sein sollte, steht im Ratgeber zum [Ernährungstagebuch](/de/ratgeber/ernaehrungstagebuch/). Fennly ordnet deine Mahlzeiten Auslöser-Kategorien zu, darunter Ei, und zeigt dir nach einigen Tagen, welche Lebensmittel am ehesten verdächtig sind und wie sicher diese Einschätzung ist; eine Diagnose ist das ausdrücklich nicht.
+| Mahlzeit | Ei | Milch | Danach |
+|---|---|---|---|
+| Rührei mit Milch, Toast | ja | ja | Blähbauch nach 3 Stunden |
+| Hart gekochte Eier, Kartoffeln | ja | nein | Alles gut |
+| Omelett mit Milch und Zwiebeln | ja | ja | Krämpfe nach 2 Stunden |
+| Großes Glas Milch, nichts dazu | nein | ja | Blähbauch nach 2 Stunden |
+| Spiegelei, Reis | ja | nein | Alles gut |
+| Pfannkuchen | ja | ja | Blähbauch nach 3 Stunden |
 
-**3. Weglassen nur zeitlich begrenzt und mit Rückweg.** Gibt es keine Allergiezeichen und hält deine Ärztin oder dein Arzt das für sinnvoll, kannst du Ei für eine begrenzte Zeit weglassen und danach wieder einführen. Der NHS beschreibt das so: einige Wochen ohne das verdächtige Lebensmittel, dann wieder essen und beobachten, ob die Beschwerden zurückkommen [15]. Bei Verdacht auf eine Allergie ist die diagnostische Weglassphase laut deutscher Leitlinie (Fassung 2015) kürzer, zum Beispiel bei Neurodermitis 1 bis höchstens 2 Wochen (bei Reaktionen ohne IgE auch 3 bis 4 Wochen), und der Provokationstest danach gehört unter ärztliche Aufsicht [1]. Die Leitlinie weist darauf hin, dass langes Weglassen bei einer IgE-vermittelten Allergie das Risiko für Sofortreaktionen beim Wiedereinführen erhöhen kann [1]. Lass Lebensmittel außerdem nicht ohne Rat einer Ärztin, eines Arztes oder einer Ernährungsfachkraft dauerhaft weg [15].
+Zählt man nur die Mahlzeiten mit Ei, gingen 3 von 5 schief. Das Ei wirkt schuldig. Jetzt getrennt: Ei ohne Milch 0 von 2, Ei mit Milch 3 von 3, Milch ohne Ei 1 von 1. Die Milch ist der bessere Verdacht. Auch Weizen und Zwiebeln lagen nur bei den schlechten Mahlzeiten auf dem Teller, sie bleiben also auf der Liste. Sechs Mahlzeiten beweisen nichts, aber daraus wird eine klare Frage für die Praxis: Liegt es an der Milch, und wenn ja an der Laktose, oder doch an Weizen oder Zwiebeln?
 
-**4. Ergebnis ehrlich auswerten.** Bessern sich die Beschwerden trotz konsequentem Weglassen nicht, spricht das gegen eine Eiallergie [1]. Kommen sie nach dem Wiedereinführen zuverlässig zurück, hast du einen begründeten Verdacht, den du mit deiner Ärztin oder deinem Arzt besprechen solltest.
+Am meisten hilft oft der Eintrag, den man sich sonst spart: Ei gegessen, nichts passiert.
 
-## Ei vermeiden: Etiketten, Restaurant, versteckte Quellen
+## Welcher Test bei Ei-Unverträglichkeit etwas taugt
 
-Ist eine Eiallergie bestätigt, hilft die Kennzeichnungspflicht. Eier stehen in der EU auf der Liste der 14 Stoffe, die Allergien oder Unverträglichkeiten auslösen können und angegeben werden müssen [11]. In der Zutatenliste müssen sie hervorgehoben sein, etwa fett gedruckt [12]. Auch bei unverpackten Lebensmitteln, zum Beispiel in der Bäckerei, an der Theke oder im Restaurant, ist diese Angabe Pflicht [13].
+**Für die Allergie gibt es einen klaren Weg.** Die europäische Leitlinie beginnt mit der Vorgeschichte, dann folgt ein Hauttest (Prick-Test) oder ein Bluttest auf IgE-Antikörper. Bleibt es unklar, isst du das Lebensmittel unter ärztlicher Aufsicht. Dieser Provokationstest ist der Maßstab [2]. Ein genauerer IgE-Test kann auch zeigen, ob das hitzestabile Ovomukoid eine Rolle spielt. Das ist wichtig für die Frage, was du noch essen kannst [8].
 
-Ei steckt oft dort, wo man es nicht sofort erwartet. Allergy UK nennt unter anderem frische Nudeln und Eiernudeln, Mayonnaise und Saucen auf Mayonnaise-Basis, Glasuren auf Gebäck sowie Ei als Bindemittel in Frikadellen, Burgern und vegetarischen Produkten [10]. Manche Hartkäse wie Grana Padano oder Parmesan enthalten oft Lysozym, ein Eiweiß aus dem Eiklar, das als Konservierungsstoff zugesetzt wird [10]. In der kleinen Schweizer Befragung beschrieben Erwachsene mit Eiallergie gerade das Essen im Restaurant und unvollständige Angaben als belastend [6]. Frag deshalb nach, wenn du unsicher bist.
+**Für eine Ei-Unverträglichkeit gibt dir kein Labortest die Antwort.** Der NHS nennt Bluttests, bei Verdacht auf Laktose einen Atemtest sowie Weglassen und Wiedereinführen [10]. Beim Ei hilft vor allem das Letzte. Wie es geht, steht unten in Schritt 4.
 
-Bei einer bestätigten Allergie legt deine Ärztin oder dein Arzt fest, welche Formen von Ei du meiden musst. Viele Menschen mit Eiallergie vertragen gut durchgebackenes Ei, etwa in Kuchen, die empfindlichsten müssen dagegen jede Form meiden [10]. Probier das nicht selbst aus, sondern nur nach ärztlicher Absprache.
+**Selbsttests: Schau nach, welcher Antikörper gemessen wird.**
 
-Die Sorge vor Reaktionen auf Lebensmittel kann zu einer sehr strengen Ernährung führen [5], und viele Lebensmittel wegzulassen kann schaden [15]. Wenn du merkst, dass deine Liste immer länger wird, sprich das offen an, damit eine Ernährungsfachkraft mit dir prüft, was du wirklich weglassen musst. Wie eine begrenzte Weglassphase gut abläuft, erklärt der Ratgeber zur [Eliminationsdiät](/de/ratgeber/eliminationsdiaet/).
+- **IgG oder IgG4:** Diese Werte zeigen nur, dass du ein Lebensmittel wiederholt gegessen hast. Die deutsche Leitlinie rät von beiden ab, wenn es um Allergie oder Unverträglichkeit geht [1], und die europäische Fachgesellschaft EAACI sagt dasselbe über IgG4 [3]. Isst du oft Eier, ist ein positives Ergebnis keine Überraschung.
+- **IgE:** Diesen Antikörper nutzen auch Arztpraxen, aber der Wert allein sagt wenig. Als Faustregel geht nur etwa die Hälfte der Sensibilisierungen, die man in der Bevölkerung findet, mit Beschwerden einher [1]. Und ein negatives Ergebnis schließt eine Allergie nicht immer aus [11].
+
+Der NHS rät außerdem von manchen käuflichen Unverträglichkeitstests ab: Es gibt kaum Belege, dass sie stimmen, und sie können dir nahelegen, viele Lebensmittel zu meiden, was schaden kann [10]. Mehr dazu im Ratgeber [Lebensmittelunverträglichkeit testen](/de/ratgeber/lebensmittelunvertraeglichkeit-testen/).
+
+## So findest du heraus, ob es am Ei liegt
+
+**1. Zuerst die Warnzeichen.** Passt eines der Zeichen von oben, ist hier Schluss. Mach einen Termin in der Praxis.
+
+**2. Schreib 2 bis 3 Wochen lang mit, was du normal isst.** Diesen Zeitraum nennt die deutsche Leitlinie bei anhaltenden Beschwerden [1]. Notier die Uhrzeit, wie das Ei zubereitet war, wie viel es war und was sonst auf dem Teller lag. Eine Vorlage findest du im Ratgeber zum [Ernährungstagebuch](/de/ratgeber/ernaehrungstagebuch/). Das Sortieren kann dir Fennly abnehmen: Die App zerlegt Mahlzeiten in Zutaten, ordnet sie Auslösern wie Ei oder Laktose zu und zeigt dir Verdächtige, keine Diagnose.
+
+**3. Vergleiche und frag dann nach.** Das können deine Notizen zeigen:
+
+| Dein Muster | Sinnvoller nächster Schritt |
+|---|---|
+| Pures Ei geht, gemischte Gerichte nicht | Zuerst Milch, Zwiebeln, Knoblauch, Weizen und Fett anschauen |
+| Pures Ei macht immer wieder Beschwerden | Allergie abklären lassen, bevor du Eier weglässt |
+| Keine Allergie gefunden, pures Ei macht weiter Beschwerden | Schritt 4 mit Hausarztpraxis oder Ernährungsfachkraft. Frag auch nach FPIES, denn das ist keine IgE-Allergie [6]. Ist es eine Unverträglichkeit, reicht vielleicht schon weniger Ei: Der NHS rät dann, das Lebensmittel zu meiden oder weniger davon zu essen [10] |
+| Kuchen geht, leicht erhitztes oder flüssiges Ei nicht | Allergie abklären lassen und genau dieses Muster nennen |
+| Kein Muster | Eier sind vielleicht nicht die Ursache. Kommen die Beschwerden wieder, geh in die Hausarztpraxis |
+
+**4. Lass Eier nur mit Rat und nur auf Zeit weg.** Bei einer Unverträglichkeit beschreibt der NHS einige Wochen ohne das Lebensmittel, danach isst du es wieder und achtest darauf, ob die Beschwerden zurückkommen [10]. Bei Verdacht auf eine Allergie ist es strenger: Die deutsche Leitlinie begrenzt die Testphase meist auf 1 bis 2 Wochen, bei verzögerten Formen können 4 bis 6 Wochen nötig sein. Das Wiedereinführen gehört dann unter ärztliche Aufsicht [1]. Längeres Weglassen kann nach hinten losgehen: Bei manchen Menschen mit Allergie kann das erste Ei danach eine Sofortreaktion auslösen [1].
+
+Wird ohne Eier nichts besser, ist auch das ein Ergebnis. Streich dann nicht das nächste Lebensmittel, sondern hol die Eier zurück. Stand eine Allergie im Raum, dann nur so, wie es ärztlich abgesprochen ist. Wie du von den Beschwerden auf die richtige Mahlzeit zurückrechnest, steht im Ratgeber [Beschwerden Stunden nach dem Essen](/de/ratgeber/beschwerden-stunden-nach-dem-essen/).
+
+## Wenn es eine Allergie ist: Wo Ei drinsteckt
+
+Welche Formen du meiden musst, legt deine Ärztin oder dein Arzt fest, denn nicht alle müssen auf jedes Ei verzichten [11]. Das Etikett hilft: Ei gehört in der EU zu den 14 Stoffgruppen, die angegeben werden müssen [16]. Das gilt auch für lose Ware beim Bäcker und für Essen im Restaurant [17].
+
+Laut Allergy UK lohnt sich der genaue Blick vor allem hier [11]:
+
+- frische Nudeln und manche getrockneten Lasagneplatten
+- Glasur auf Gebäck und Panade
+- Frikadellen, Burger und manche vegetarischen Produkte, in denen Ei bindet
+- manche Sorten Grana Padano, Parmesan, Pecorino oder Manchego mit Lysozym aus Ei als Konservierungsstoff
+- Cocktails mit Eiweißschaum, der nicht immer auf der Karte steht
+
+Frag im Restaurant nach. In der Schweizer Befragung gehörten unvollständige Angaben zu den Dingen, die Erwachsene mit Eiallergie am meisten belasteten [4].
