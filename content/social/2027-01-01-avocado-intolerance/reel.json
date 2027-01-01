@@ -1,0 +1,27 @@
+{
+  "music": "04-akustik-gitarre-morgen.mp3",
+  "seconds": 18.5,
+  "slides": 7,
+  "tempo": 0.9641,
+  "lufs": -14,
+  "truePeak": -1.9,
+  "bytes": 3004282,
+  "hook": "Bloated after guacamole? Check the onion.",
+  "hookQuelle": "slides.json",
+  "hookSeconds": 1.5,
+  "broll": "abend-check/09.mp4",
+  "szene": "abend-check",
+  "ki_inhalt": true,
+  "hookBox": {
+    "x1": 119,
+    "x2": 959,
+    "y1": 545,
+    "y2": 693
+  },
+  "hookCheck": {
+    "frame0": 48.5,
+    "frame30": 50.4,
+    "frame44": 50.3,
+    "frame45": 6.3
+  }
+}

@@ -101,7 +101,7 @@ Monash University names apples, cherries, nashi pears, peaches and plums as frui
 
 Sorbitol is often not the only polyol. Monash lists these common sugar polyols used as additives: sorbitol (E420), mannitol (E421), isomalt (E953), maltitol (E965), lactitol (E966) and xylitol (E967) [10]. Mannitol is found mainly in vegetables such as mushrooms and celery [8].
 
-**The avocado surprise.** For years avocado was listed as a rich source of sorbitol. In 2024 Monash reported that re-testing showed the peak in its data was actually perseitol, a different sugar polyol found in avocados [9]. Because perseitol probably behaves similarly in the gut, Monash still rates avocado with serving limits and suggests testing it separately rather than using it to test sorbitol [9].
+**The avocado surprise.** For years avocado was listed as a rich source of sorbitol. In 2024 Monash reported that re-testing showed the peak in its data was actually perseitol, a different sugar polyol found in avocados [9]. Because perseitol probably behaves similarly in the gut, Monash still rates avocado with serving limits and suggests testing it separately rather than using it to test sorbitol [9]. Our guide to [avocado intolerance](/en/guides/avocado-intolerance/) shows how to do that.
 
 ## Sugar-free products and labels
 

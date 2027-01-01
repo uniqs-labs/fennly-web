@@ -1,0 +1,14 @@
+{
+  "lang": "en",
+  "translationKey": "avocado-intolerance",
+  "hook": "Bloated after guacamole? Check the onion.",
+  "slides": [
+    { "kind": "hook", "kicker": "Avocado intolerance", "main": "Stomach ache after avocado toast? It might be the toast.", "sub": "What is really in avocado, and how to compare the two." },
+    { "kind": "learning", "kicker": "Not sorbitol", "main": "Avocado's supposed sorbitol turned out to be another sugar alcohol: perseitol.", "sub": "What it does in the human gut is largely unknown." },
+    { "kind": "learning", "kicker": "Ripeness matters", "main": "Hard avocados had about twelve times as much perseitol as ready-to-eat ones.", "sub": "That is one lab study of Hass fruit. We found no study on whether it causes more symptoms." },
+    { "kind": "learning", "kicker": "Check the plate", "main": "Guacamole brings onion and garlic. Toast brings wheat.", "sub": "All three are rich in fructans, a fermentable fibre that can cause gas hours later." },
+    { "kind": "learning", "kicker": "The cross-check", "main": "On another day, eat the same meal without avocado.", "sub": "Still bloated? Then something else on the plate is the better suspect. Repeat it, one evening can be chance." },
+    { "kind": "warning", "kicker": "See a doctor first", "main": "Do not test avocado at home if you have:", "items": ["A latex allergy", "Itching or hives after avocado", "Violent vomiting 1 to 4 hours later", "Swelling or trouble breathing: call emergency services"] },
+    { "kind": "cta", "kicker": "Save this", "main": "Full guide with 21 sources: link in bio", "cta": "Find your likely triggers with Fennly." }
+  ]
+}

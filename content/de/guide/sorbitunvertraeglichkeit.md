@@ -105,7 +105,7 @@ Besonders reich an Sorbit sind laut Monash University Äpfel, Kirschen, Nashi-Bi
 
 Sorbit kommt selten allein. Monash nennt diese häufigen Zuckeralkohole als Zusatzstoffe: Sorbit (E 420), Mannit (E 421), Isomalt (E 953), Maltit (E 965), Lactit (E 966) und Xylit (E 967) [10]. Mannit steckt vor allem in Gemüse wie Pilzen und Sellerie [8].
 
-**Die Avocado-Überraschung.** Jahrelang galt Avocado als reich an Sorbit. 2024 berichtete Monash, dass neue Messungen zeigten: Was in den Daten als Sorbit erschien, ist tatsächlich Perseitol, ein anderer Zuckeralkohol, den es in Avocados gibt [9]. Weil sich Perseitol im Darm wahrscheinlich ähnlich verhält, bewertet Monash Avocado weiter mit Portionsgrenzen und rät, sie getrennt zu testen, statt sie für den Sorbit-Test zu verwenden [9].
+**Die Avocado-Überraschung.** Jahrelang galt Avocado als reich an Sorbit. 2024 berichtete Monash, dass neue Messungen zeigten: Was in den Daten als Sorbit erschien, ist tatsächlich Perseitol, ein anderer Zuckeralkohol, den es in Avocados gibt [9]. Weil sich Perseitol im Darm wahrscheinlich ähnlich verhält, bewertet Monash Avocado weiter mit Portionsgrenzen und rät, sie getrennt zu testen, statt sie für den Sorbit-Test zu verwenden [9]. Wie das geht, steht im Ratgeber zur [Avocado-Unverträglichkeit](/de/ratgeber/avocado-unvertraeglichkeit/).
 
 ## Zuckerfreie Produkte und Etiketten
 
